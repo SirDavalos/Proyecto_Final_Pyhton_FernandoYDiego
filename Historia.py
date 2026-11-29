@@ -115,7 +115,7 @@ def ejecutar_historia(stdscr):
     dialogos, opciones = conseguir_dialogo()
 
     #Clave para enseñar la siguiente escena
-    clave_escena = "Capitulo 1 introduccion"
+    clave_escena = "Capitulo 1"
 
     #NOTA PARA DIEGO:
     #LO DE ABAJO SON EJEMPLOS. EN EL CODIGO FINAL, SE HARA COPIA Y PEGA DE LAS DECISIONES, ASI QUE ESTA PARTE VA A SER LARGA
@@ -134,10 +134,10 @@ def ejecutar_historia(stdscr):
     #COMPROBAR LA DECISION
     stdscr.erase()
     if eleccion.id == "opcA":
-        conocimiento += 2
+        conocimiento += 1
         mostrar_consecuencia(stdscr, eleccion, "Obtienes información sobre su tripulación\n\nConocimiento aumenta en 2")
     else:
-        reputacion += 2
+        reputacion += 1
         mostrar_consecuencia(stdscr, eleccion, "Elegiste investigar desde el agua\n\nReputación aumenta en 2")
 
     #Cambiar de escena
@@ -147,11 +147,11 @@ def ejecutar_historia(stdscr):
 
     #Mostrar la consecuencia
     if eleccion.id == "opcA":
-        humanidad += 3
-        mostrar_consecuencia(stdscr, eleccion, "Elegiste curarlo y preguntarle qué sucedió\n\nHumanidad aumenta en 3")
+        humanidad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Elegiste curarlo y preguntarle qué sucedió\n\nHumanidad aumenta en 1")
     else:
-        reputacion += 3
-        mostrar_consecuencia(stdscr, eleccion, "Interrogarlo bajo presión\n\nReputación aumenta en 3")
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Interrogarlo bajo presión\n\nReputación aumenta en 1")
 
     #Aqui me salte hasta las decisiones 1.16 y 1.17, para probar los objetos
 
