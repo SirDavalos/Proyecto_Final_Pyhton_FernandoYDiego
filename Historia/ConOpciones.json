@@ -1,0 +1,68 @@
+[
+  {
+    "dialogo": "Decision 1.1",
+    "titulo": "El barco desconocido",
+    "texto": "Mientras la Jackdaw se acercaba al barco abandonado, Edward observó que sus velas estaban desgarradas y que no había señales de actividad en cubierta. Algunos miembros de la tripulación aseguraron haber visto movimiento en el interior. Adewale recomendó actuar con precaución, pues podría tratarse de una trampa preparada por los soldados británicos o españoles. ",
+    "pregunta": "¿Qué debería hacer Edward para descubrir qué ocurrió con el barco?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Abordarlo y registrar sus habitaciones"
+      },
+      {
+        "id": "opcB",
+        "texto": "Investigar los restos del barco desde el agua"
+      }
+
+    ]
+  },
+  {
+    "dialogo": "Decision 1.2",
+    "titulo": "Un superviviente",
+    "texto": "Durante la investigación, Edward escuchó unos gritos procedentes de una pequeña\nembarcación destruida. Entre los restos encontró a un marinero gravemente herido\nque todavía conservaba fuerzas para hablar.\nEl hombre aseguró que su barco había sido atacado por desconocidos que buscaban\nuna caja con documentos antiguos. Antes de continuar hablando, pidió agua y ayuda.\nEdward comprendió que aquel hombre podía conocer información importante sobre\nel ataque.",
+    "pregunta": "¿Cómo debería actuar Edward ante el superviviente?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Curarlo y preguntarle qué sucedió"
+      },
+      {
+        "id": "opcB",
+        "texto": "Interrogarlo bajo presión."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.3",
+    "titulo": "Una caja misteriosa",
+    "texto": "Al registrar la zona inferior del barco, Edward descubrió una caja de madera reforzada\ncon piezas metálicas. Estaba cerrada y tenía grabado un símbolo que no parecía\npertenecer a ninguna compañía comercial conocida.\nAdewale sospechó que podía tratarse de un objeto relacionado con los Templarios. Sin\nembargo, Edward también sabía que cualquier documento comercial podía venderse\npor una buena cantidad de dinero.",
+    "pregunta": "¿Qué debería hacer Edward con la misteriosa caja?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Forzarla con herramientas."
+      },
+      {
+        "id": "opcB",
+        "texto": "Guardarla para abrirla después."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.3",
+    "titulo": "",
+    "texto": "",
+    "pregunta": "",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": ""
+      },
+      {
+        "id": "opcB",
+        "texto": ""
+      }
+
+    ]
+  }
+]

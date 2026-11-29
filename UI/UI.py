@@ -138,7 +138,7 @@ def menu_seleccion(stdscr, titulo, opciones):
         elif tecla == curses.KEY_RESIZE:
             pass  # el bucle redibuja con el nuevo tamaño
 
-def mostrar_dialogo(stdscr, texto, y = 2, x = 2, velocidad = 0.03, attr = 0):
+def mostrar_dialogo(stdscr, texto, y = 2, x = 2, velocidad = 0.03, attr = 0, instantaneo = False):
     curses.flushinp()
     alto, ancho = stdscr.getmaxyx()
     ancho_util = ancho - x - 2
@@ -159,7 +159,7 @@ def mostrar_dialogo(stdscr, texto, y = 2, x = 2, velocidad = 0.03, attr = 0):
     pausas = {".": 0.25, "!": 0.25, "?": 0.25, ",": 0.12, ":": 0.12, ";": 0.12}
 
     stdscr.nodelay(True) #Evitar que el usuario bloquee la impresion del dialogo
-    saltar = False
+    saltar = instantaneo
 
     for i, linea in enumerate(lineas):
         if y + i >= alto - 1:
@@ -195,7 +195,7 @@ def mostrar_decision(stdscr, titulo, texto, opciones,  velocidad = 0.03):
 
         #Mostrar el dialogo
         stdscr.addstr(0, 2, titulo[:ancho - 4], colores["CIAN"] | curses.A_BOLD)
-        fila_fin = mostrar_dialogo(stdscr, texto, y = 2, velocidad= velocidad)
+        fila_fin = mostrar_dialogo(stdscr, texto, y = 2, velocidad= velocidad, instantaneo = instantaneo)
 
         instantaneo = True
 
@@ -209,20 +209,23 @@ def mostrar_decision(stdscr, titulo, texto, opciones,  velocidad = 0.03):
             elif idx >= offset + visibles:
                  offset = idx - visibles + 1
 
+            stdscr.move(inicio, 0)
+            stdscr.clrtobot()
+
             # Dibujar opciones
             for i in range(offset, min(offset + visibles, len(opciones))):
-                fila = 3 + (i - offset)
-                texto = f" {opciones[i]} "[:ancho - 4]
+                fila = inicio + (i - offset)
+                texto_op = f" {opciones[i]} "[:ancho - 4]
 
                 if i == idx:
                     attr = colores["NEGRO_VERDE"] if curses.has_colors() else curses.A_REVERSE
-                    stdscr.addstr(fila, 2, "❯" + texto, attr)
+                    stdscr.addstr(fila, 2, "❯" + texto_op, attr)
                 else:
-                    stdscr.addstr(fila, 2, " " + texto)
+                    stdscr.addstr(fila, 2, " " + texto_op)
 
             # Indicadores de scroll
             if offset > 0:
-                stdscr.addstr(2, ancho - 3, "▲")
+                stdscr.addstr(inicio, ancho - 3, "▲")
             if offset + visibles < len(opciones):
                 stdscr.addstr(alto - 1, ancho - 3, "▼")
 
