@@ -49,7 +49,41 @@
     ]
   },
   {
-    "dialogo": "Decision 1.3",
+    "dialogo": "Decision 1.4",
+    "titulo": "El mensaje",
+    "texto": "Entre los restos de una mesa, Edward encontró un mensaje parcialmente quemado. El documento mencionaba una reunión secreta que tendría lugar en Nassau durante los siguientes días. También aparecían referencias a una mercancía que debía permanecer oculta y a un hombre que trabajaba para una organización desconocida. Edward decidió que aquella reunión podía conducirlo hasta los responsables del ataque.",
+    "pregunta": "¿Qué debería hacer Edward con la información del mensaje?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscar al mensajero"
+      },
+      {
+        "id": "opcB",
+        "texto": "Vender la información a un pirata"
+      }
+
+    ]
+  },
+  {
+    "dialogo": "Decision 1.5",
+    "titulo": "La reunion",
+    "texto": "Después de llegar a Nassau, Edward siguió las indicaciones del mensaje hasta una construcción cercana al puerto. El lugar parecía ser una casa comercial, pero varios hombres armados vigilaban sus alrededores.Edward observó que algunos comerciantes entraban y salían sin llamar la atención. Todo indicaba que aquella reunión escondía algo más importante que un simple intercambio de mercancías.",
+    "pregunta": "¿Cómo debería infiltrarse Edward en el edificio?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Entrar por la puerta principal. "
+      },
+      {
+        "id": "opcB",
+        "texto": "Entrar por los tejados. "
+      }
+
+    ]
+  },
+  {
+    "dialogo": "Decision 1.6",
     "titulo": "",
     "texto": "",
     "pregunta": "",
