@@ -3,9 +3,13 @@ import curses
 from UI import UI
 
 class Opcion:
-    def __init__(self, id , texto):
+    def __init__(self, id , texto, requiere = None):
         self.id = id
         self.texto = texto
+        self.requiere = requiere
+
+    def bloqueada(self):
+        return self.requiere is not None and not tiene_objeto(self.requiere)
 
 class Dialogos:
     def __init__(self, dialogo, titulo, texto):
@@ -21,6 +25,21 @@ class Opciones:
         self.pregunta = pregunta
         self.opciones = opciones
 
+#Diccionario para objetos
+objetos = {
+    "Llave de cobre": False,
+    "Mapa fragmentado": False,
+    "Brujula templaria": False,
+    "Daga ceremonial": False,
+    "Medallón pirata": False,
+    "Pólvora especial": False,
+    "Carta cifrada": False,
+    "Amuleto de jade": False,
+    "Lente de cristal": False,
+    "Diario de la tripulación": False,
+    "Amuleto ceremonial": False
+}
+
 def conseguir_dialogo():
     with open("Historia/SinOpciones.json", "r", encoding="utf-8") as archivo:
         datosDialogos = json.load(archivo)
@@ -35,7 +54,8 @@ def conseguir_dialogo():
         dialogos[d["dialogo"]] = Dialogos(d["dialogo"], d["titulo"], d["texto"])
 
     for d in datosOpciones:
-        decisiones = [Opcion(o["id"], o["texto"]) for o in d["opciones"]]
+        #o.get("requiere") devuelve el objeto necesario, o None si la opcion no pide ninguno
+        decisiones = [Opcion(o["id"], o["texto"], o.get("requiere")) for o in d["opciones"]]
         opcion[d["dialogo"]] = Opciones(d["dialogo"], d["titulo"], d["texto"], d["pregunta"], decisiones)
 
     return dialogos, opcion
@@ -48,8 +68,16 @@ def mostrar_escena(stdscr, clave, dialogos, opciones):
     if clave in opciones:
         e = opciones[clave]
         texto = f"{e.texto}\n{e.pregunta}"
-        textos_opciones = [o.texto for o in e.opciones]
-        elegido = UI.mostrar_decision(stdscr, e.titulo, texto, textos_opciones)
+        etiquetas = []
+        bloqueadas = set()
+        for i, o in enumerate(e.opciones):
+            if o.bloqueada():
+                bloqueadas.add(i)
+                etiquetas.append(f"[Bloqueado]: requiere {o.requiere}")
+            else:
+                etiquetas.append(o.texto)
+
+        elegido = UI.mostrar_decision(stdscr, e.titulo, texto, etiquetas, bloqueadas = bloqueadas)
 
         if elegido is None:
             return None
@@ -75,6 +103,11 @@ def mostrar_consecuencia(stdscr, eleccion, mensaje):
     fila = UI.mostrar_dialogo(stdscr, f"Decision tomada: {eleccion.texto}", attr=curses.A_BOLD)
     fila = UI.mostrar_dialogo(stdscr, mensaje, y = fila + 1)
     UI.esperar_tecla(stdscr, fila + 1)
+
+def tiene_objeto(nombre):
+    if nombre not in objetos:
+        raise KeyError(f"El objeto '{nombre}' no existe en el diccionario de objetos")
+    return objetos[nombre]
 
 def ejecutar_historia(stdscr):
     lealtad, reputacion, conocimiento, humanidad = 0, 0, 0, 0
@@ -119,3 +152,35 @@ def ejecutar_historia(stdscr):
     else:
         reputacion += 3
         mostrar_consecuencia(stdscr, eleccion, "Interrogarlo bajo presión\n\nReputación aumenta en 3")
+
+    #Aqui me salte hasta las decisiones 1.16 y 1.17, para probar los objetos
+
+    clave_escena = "Decision 1.16"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion is None:
+        return None
+
+    if eleccion.id == "opcA":
+        humanidad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes la llave de cobre\n\nHumanidad aumenta en 1")
+        objetos["Llave de cobre"] = True
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "NO Obtienes la llave de cobre\n\nReputación aumenta en 1")
+
+    clave_escena = "Decision 1.17"
+
+    #En el JSON, la opcion que necesita la llave lleva: "requiere": "Llave de cobre"
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion is None:
+        return None
+
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Descubres una inscripción\n\nConocimiento aumenta en 1")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Encuentras otra pista\n\nReputación aumenta en 1")

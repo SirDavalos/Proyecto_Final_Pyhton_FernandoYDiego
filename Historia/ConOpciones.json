@@ -64,5 +64,40 @@
       }
 
     ]
+  },
+  {
+    "dialogo": "Decision 1.16",
+    "titulo": "El ladrón",
+    "texto": "Después de seguir varias pistas, Edward encontró al ladrón escondido en una cueva.\nEl hombre aseguró que había robado la llave para evitar que los exploradores abrieran\nuna cámara peligrosa.\nAunque parecía asustado, estaba dispuesto a defenderse si Edward intentaba\nquitársela por la fuerza.\nLa llave podía ser fundamental para continuar la expedición",
+    "pregunta": "¿Cómo debería Edward recuperar la llave de cobre?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Negociar con él."
+      },
+      {
+        "id": "opcB",
+        "texto": "Recuperar la llave por la fuerza."
+      }
+
+    ]
+  },
+  {
+    "dialogo": "Decision 1.17",
+    "titulo": "La puerta antigua",
+    "texto": "Con la llave en su poder, Edward llegó hasta una enorme puerta de piedra cubierta de\nsímbolos antiguos. La construcción parecía mucho más antigua que cualquier\nasentamiento conocido del Caribe.\nAdewale observó que los símbolos se parecían a algunos de los encontrados en los\ndocumentos templarios.\nEdward sospechó que aquella puerta protegía información relacionada con la\nexpedición desaparecida.",
+    "pregunta": "¿Qué debería hacer Edward ante la antigua puerta?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Usar la llave de cobre.",
+        "requiere": "Llave de cobre"
+      },
+      {
+        "id": "opcB",
+        "texto": "Abandonar la puerta y explorar el exterior."
+      }
+
+    ]
   }
 ]

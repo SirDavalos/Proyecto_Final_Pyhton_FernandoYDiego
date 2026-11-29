@@ -178,14 +178,17 @@ def mostrar_dialogo(stdscr, texto, y = 2, x = 2, velocidad = 0.03, attr = 0, ins
     curses.flushinp()
     return y + len(lineas)
 
-def mostrar_decision(stdscr, titulo, texto, opciones,  velocidad = 0.03):
+def mostrar_decision(stdscr, titulo, texto, opciones, velocidad = 0.03, bloqueadas = None):
     curses.flushinp()
     curses.curs_set(0)
     stdscr.keypad(True)
 
     colores = inicializar_colores()
 
-    idx = 0
+    bloqueadas = bloqueadas or set()  # indices de las opciones que no se pueden elegir
+    aviso = ""
+    # empezar en la primera opcion disponible
+    idx = next((i for i in range(len(opciones)) if i not in bloqueadas), 0)
     offset = 0
     instantaneo = False
 
@@ -195,7 +198,7 @@ def mostrar_decision(stdscr, titulo, texto, opciones,  velocidad = 0.03):
 
         #Mostrar el dialogo
         stdscr.addstr(0, 2, titulo[:ancho - 4], colores["CIAN"] | curses.A_BOLD)
-        fila_fin = mostrar_dialogo(stdscr, texto, y = 2, velocidad= velocidad, instantaneo = instantaneo)
+        fila_fin = mostrar_dialogo(stdscr, texto, y = 2, velocidad = velocidad, instantaneo = instantaneo)
 
         instantaneo = True
 
@@ -220,6 +223,8 @@ def mostrar_decision(stdscr, titulo, texto, opciones,  velocidad = 0.03):
                 if i == idx:
                     attr = colores["NEGRO_VERDE"] if curses.has_colors() else curses.A_REVERSE
                     stdscr.addstr(fila, 2, "❯" + texto_op, attr)
+                elif i in bloqueadas:
+                    stdscr.addstr(fila, 2, " " + texto_op, curses.A_DIM)
                 else:
                     stdscr.addstr(fila, 2, " " + texto_op)
 
@@ -229,16 +234,23 @@ def mostrar_decision(stdscr, titulo, texto, opciones,  velocidad = 0.03):
             if offset + visibles < len(opciones):
                 stdscr.addstr(alto - 1, ancho - 3, "▼")
 
+            if aviso:
+                stdscr.addstr(alto - 1, 2, aviso[:ancho - 8], curses.A_BOLD)
+
             stdscr.refresh()
 
             tecla = stdscr.getch()
+            aviso = ""
 
             if tecla in (curses.KEY_UP, ord('k')):
                 idx = (idx - 1) % len(opciones)
             elif tecla in (curses.KEY_DOWN, ord('j')):
                 idx = (idx + 1) % len(opciones)
             elif tecla in (curses.KEY_ENTER, 10, 13):
-                return opciones[idx]
+                if idx in bloqueadas:
+                    aviso = "Esa opción está bloqueada: te falta algo para poder elegirla."
+                else:
+                    return opciones[idx]
             elif tecla in (27, ord('q')):  # Esc o q
                 return None
             elif tecla == curses.KEY_RESIZE:
