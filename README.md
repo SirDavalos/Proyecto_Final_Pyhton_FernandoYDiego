@@ -6,7 +6,9 @@ Librerias necesarias:
  * **windows-curses**
  * **questionary**
 
-Se pueden instalar todo lo necesario con el siguiente comano
+**OJO**: el _pycache no lo necesitan, favor de eliminarlo a la hora de clonar el repositorio
+
+Se pueden instalar todo lo necesario con el siguiente comando
 
 > pip install -r  requirement.txt
 
