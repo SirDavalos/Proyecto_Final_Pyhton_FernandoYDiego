@@ -43,7 +43,6 @@ objetos = {
     "Diario de la tripulación": False,
     "Carta de navegacion": False,
     "Amuleto ceremonial": False,
-    "Daga ceremonial": False,
     "Registro del observatorio": False,
     "Corazon de ebano": False,
     "Mapa completo": False

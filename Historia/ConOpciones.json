@@ -396,7 +396,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Usar el documento de la caja, si lo tienes."
+        "texto": "Usar el documento de la caja, si lo tienes.",
+        "requiere": "Documento cifrado"
       },
       {
         "id": "opcB",
@@ -455,7 +456,7 @@
   {
     "dialogo": "Decision 1.29",
     "titulo": "La brújula",
-    "texto": "Al examinar los instrumentos recuperados, Edward descubrió una brújula antigua con un símbolo templario grabado en su superficie. El objeto parecía demasiado elaborado para ser un instrumento de navegación corriente. Además, algunas de sus marcas no coincidían con las utilizadas en las cartas náuticas convencionales. Edward sospechó que aquella brújula podía estar relacionada con los mecanismos de la antigua civilización.",
+    "texto": "Al examinar todo lo recuperado, Edward descubrió una brújula antigua con un símbolo templario grabado en su superficie. El objeto parecía demasiado elaborado para ser un instrumento de navegación corriente. Además, algunas de sus marcas no coincidían con las utilizadas en las cartas náuticas convencionales. Edward sospechó que aquella brújula podía estar relacionada con los mecanismos de la antigua civilización.",
     "pregunta": "¿Qué debería hacer Edward con la brújula?",
     "opciones": [
       {
@@ -621,7 +622,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Utilizar la llave de cobre."
+        "texto": "Utilizar la llave de cobre.",
+        "requiere": "Llave de cobre"
       },
       {
         "id": "opcB",
