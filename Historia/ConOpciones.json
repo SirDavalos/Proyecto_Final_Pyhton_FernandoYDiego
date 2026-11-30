@@ -449,7 +449,7 @@
       },
       {
         "id": "opcB",
-        "texto": "Recuperar los instrumentos de navegación. Obtienes una brújula antigua. +C => 29."
+        "texto": "Recuperar los instrumentos de navegación. Obtienes una brújula antigua."
       }
     ]
   },
@@ -2286,11 +2286,11 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Seguir el mapa definitivo. Edward utiliza las coordenadas exactas y establece una ruta directa hacia la isla. +C => 143."
+        "texto": "Seguir el mapa definitivo. Edward utiliza las coordenadas exactas y establece una ruta directa hacia la isla."
       },
       {
         "id": "opcB",
-        "texto": "Seguir las coordenadas aproximadas. Edward decide navegar utilizando las referencias incompletas y asume el riesgo de desviarse de la ruta. +R => 143."
+        "texto": "Seguir las coordenadas aproximadas. Edward decide navegar utilizando las referencias incompletas y asume el riesgo de desviarse de la ruta."
       }
     ]
   },
@@ -3302,7 +3302,7 @@
       },
       {
         "id": "opcB",
-        "texto": "Buscar a la persona que escribió el mensaje +H => 206."
+        "texto": "Buscar a la persona que escribió el mensaje"
       }
     ]
   },
@@ -3314,7 +3314,7 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Seguir las indicaciones del mensaje. +C => 207."
+        "texto": "Seguir las indicaciones del mensaje."
       },
       {
         "id": "opcB",
@@ -3674,7 +3674,7 @@
       },
       {
         "id": "opcB",
-        "texto": "Ignorar sus advertencias. +R => 229."
+        "texto": "Ignorar sus advertencias."
       }
     ]
   },
@@ -3686,7 +3686,7 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Investigar su origen. +C => 230."
+        "texto": "Investigar su origen."
       },
       {
         "id": "opcB",
@@ -3718,7 +3718,7 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Proteger el Observatorio. +C => 232."
+        "texto": "Proteger el Observatorio."
       },
       {
         "id": "opcB",
@@ -3738,7 +3738,7 @@
       },
       {
         "id": "opcB",
-        "texto": "Navegar hacia Nassau. +L => 233."
+        "texto": "Navegar hacia Nassau."
       }
     ]
   },
@@ -3963,7 +3963,7 @@
       },
       {
         "id": "opcB",
-        "texto": "Conservar el Corazón para protegerlo. Conservas el artefacto +C => 247."
+        "texto": "Conservar el Corazón para protegerlo. Conservas el artefacto"
       }
     ]
   },
