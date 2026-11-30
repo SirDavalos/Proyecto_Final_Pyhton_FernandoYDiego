@@ -379,7 +379,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Si conservaste la caja, abrirla con herramientas."
+        "texto": "Abrir la caja con herramientas.",
+        "requiere": "Caja"
       },
       {
         "id": "opcB",
@@ -395,7 +396,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Usar el documento de la caja, si lo tienes."
+        "texto": "Usar el documento de la caja, si lo tienes.",
+        "requiere": "Documento cifrado"
       },
       {
         "id": "opcB",
@@ -475,7 +477,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Usar la brújula templaria, si la tienes, para localizar el escondite.(Requiere brújula)"
+        "texto": "Usar la brújula templaria para localizar el escondite.(Requiere brújula)",
+        "requiere": "Brujula"
       },
       {
         "id": "opcB",
@@ -2715,7 +2718,7 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Utilizar el amuleto ceremonial para entrar al altar, lo coloca en la puerta y consigue abrirla sin dificultad. (requiere amuleto ceremonial) +C => 171."
+        "texto": "Utilizar el amuleto ceremonial para entrar al altar, lo coloca en la puerta y consigue abrirla sin dificultad. (requiere amuleto ceremonial)"
       },
       {
         "id": "opcB",

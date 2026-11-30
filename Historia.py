@@ -1,5 +1,8 @@
 import json
 import curses
+
+from prompt_toolkit.formatted_text import fragment_list_to_text
+
 from UI import UI
 
 class Opcion:
@@ -32,10 +35,9 @@ objetos = {
     "Documento cifrado": False,
     "Brujula": False,
     "Mapa fragmentado": False,
-    "Fragmentos del mapa": 0,
-    "Brujula templaria": False,
+    "Fragmento del mapa 1": False,
+    "Fragmento del mapa 2": False,
     "Daga ceremonial": False,
-    "Medallón pirata": False,
     "Pólvora especial": False,
     "Carta cifrada": False,
     "Lente de cristal": False,
@@ -43,7 +45,12 @@ objetos = {
     "Monedas y Joyas": False,
     "Amuleto de jade": False,
     "Diario de la tripulación": False,
-    "Amuleto ceremonial": False
+    "Carta de navegacion": False,
+    "Amuleto ceremonial": False,
+    "Daga ceremonial": False,
+    "Registro del observatorio": False,
+    "Corazon de ebano": False,
+    "Mapa completo": False
 }
 
 def conseguir_dialogo():
@@ -123,8 +130,6 @@ def ejecutar_historia(stdscr):
     #Clave para enseñar la siguiente escena
     clave_escena = "Capitulo 1"
 
-    #NOTA PARA DIEGO:
-    #LO DE ABAJO SON EJEMPLOS. EN EL CODIGO FINAL, SE HARA COPIA Y PEGA DE LAS DECISIONES, ASI QUE ESTA PARTE VA A SER LARGA
     #Eleccion 1
     #DIALOGO SIN DECISION
     mostrar_escena(stdscr, clave_escena , dialogos, opciones)
@@ -389,4 +394,264 @@ def ejecutar_historia(stdscr):
     else:
         conocimiento += 1
         mostrar_consecuencia(stdscr, eleccion, "Obtienes un contacto comercial.\n\nTu conocimiento aumenta")
+
+
+    clave_escena = "Decision 1.22"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Descubres la ubicación de un segundo fragmento. \n\nTu conocimiento aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes reconocimiento entre los piratas.\n\nTu reputacion aumenta")
+
+
+    clave_escena = "Decision 1.22"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Descubres la ubicación de un segundo fragmento. \n\nTu conocimiento aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes reconocimiento entre los piratas.\n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 1.23"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        humanidad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Conservas tu libertad.\n\nTu humanidad aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Tu reputacion aumenta")
+
+    clave_escena = "Decision 1.24"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes un documento cifrado.\n\nTu conocimiento aumenta")
+        objetos["Documento cifrado"] = True
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes información incompleta\n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 1.25"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes una ruta precisa.\n\nTu conocimiento aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes una ruta aproximada.\n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 1.26"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        lealtad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Conservas tus ganancias.\n\nTu lealtad aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Pierdes dinero\n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 1.27"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        lealtad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Pierdes parte de los documentos\n\nTu lealtad aumenta")
+    else:
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Pierdes parte de tu tripulacion y carga\n\nTu conocimiento aumenta")
+
+
+    clave_escena = "Decision 1.28"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        lealtad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes provisiones.\n\nTu lealtad aumenta")
+    else:
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes una brújula antigua.\n\nTu conocimiento aumenta")
+
+
+    clave_escena = "Decision 1.29"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        objetos["Brujula"] = True
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes la brújula templaria.\n\nTu conocimiento aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes dinero.\n\nTu reputacion aumenta")
+
+
+    clave_escena = "Decision 1.30"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        objetos["Fragmento del mapa 1"] = True
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes el primer fragmento del mapa. \n\nTu conocimiento aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Pierdes recursos y obtienes una pista incompleta.\n\nTu reputacion aumenta")
+
+    clave_escena = "Capitulo 2"
+
+    mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    clave_escena = "Decision 2.31"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        lealtad += 1
+        mostrar_consecuencia(stdscr, eleccion, "La tripulacion te admira por tu honestidad. \n\nTu lealtad aumenta")
+    else:
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Crees que es mejor que menos personas sepan.\n\nTu conocimiento aumenta")
+
+    clave_escena = "Decision 2.32"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        lealtad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Vas a conocer a Barbanegra \n\nTu lealtad aumenta")
+    else:
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "No confias en el.\n\nTu conocimiento aumenta")
+
+
+    clave_escena = "Decision 2.33"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        lealtad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Por ahora seran camaradas \n\nTu lealtad aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Logran un acuerdo\n\nTu reputacion aumenta")
+
+
+    clave_escena = "Decision 2.34"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Edward decide atacar de una vez. \n\nTu reputacion aumenta")
+    else:
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Edward decide luchar en otro momento.\n\nTu conocimiento aumenta")
+
+
+    clave_escena = "Decision 2.35"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        humanidad += 1
+        mostrar_consecuencia(stdscr, eleccion, "El hombre le da las gracias y le dice todo lo que sabe \n\nTu humanidad aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Descubres el nombre de un agente \n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 2.36"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Escuchas todo lo que dice el agente. \n\nTu conocimiento aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Lo confrontas directamnte \n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 2.37"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Logras decifrar el mensaje en la cancion. \n\nTu conocimiento aumenta")
+    else:
+        lealtad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Te dice directamente todo lo que sabe. \n\nTu lealtad aumenta")
+
+    clave_escena = "Decision 2.38"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Decides ir por la cueva. \n\nTu conocimiento aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Al ir a la casa, encuentras un papel que te lleva a la cueva. \n\nTu reputacion aumenta")
+
+
+    clave_escena = "Decision 2.39"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        objetos["Mapa fragmentado"] = True
+        mostrar_consecuencia(stdscr, eleccion, "Consigues el mapa fragmentado. \n\nTu conocimiento aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Arriesgas recursos y obtienes una copia incompleta del mapa. \n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 2.40"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        lealtad += 1
+        mostrar_consecuencia(stdscr, eleccion, "El aliado promete guardar la copia. \n\nTu lealtad aumenta")
+    else:
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Prefieres no arriesgar que la informacion salga. \n\nTu conocimiento aumenta")
+
+    clave_escena = "Decision 2.41"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        humanidad += 1
+        mostrar_consecuencia(stdscr, eleccion, "El hombre se salva gracias a ti. \n\nTu humanidad aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Los piratas cuelgan al hombre. \n\nTu reputacion aumenta")
+
+
+    clave_escena = "Decision 2.42"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        humanidad += 1
+        mostrar_consecuencia(stdscr, eleccion, "No quieres juzgar a alguien sin pruebas. \n\nTu humanidad aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Prefieres evitar problemas. \n\nTu reputacion aumenta")
 
