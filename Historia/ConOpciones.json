@@ -4023,19 +4023,23 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Conservar el Corazón de Ébano para usar su poder"
+        "texto": "Conservar el Corazón de Ébano para usar su poder",
+        "atributo": "reputacion"
       },
       {
         "id": "opcB",
-        "texto": "Conservarlo y guardar su secreto."
+        "texto": "Conservarlo y guardar su secreto.",
+        "atributo": "conocimiento"
       },
       {
         "id": "opcC",
-        "texto": "Destruir el Corazon y unirse a la Hermandad de los Asesinos."
+        "texto": "Destruir el Corazon y unirse a la Hermandad de los Asesinos.",
+        "atributo": "humanidad"
       },
       {
         "id": "opcD",
-        "texto": "Destruir el Observatorio"
+        "texto": "Destruir el Observatorio",
+        "atributo": "lealtad"
       }
     ]
   }
