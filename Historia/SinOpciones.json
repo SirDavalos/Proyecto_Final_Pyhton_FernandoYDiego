@@ -53,5 +53,25 @@
     "dialogo": "Final 1",
     "titulo": "El Rey de los Piratas",
     "texto": "Edward conserva el Corazón de Ébano, derrota a sus enemigos y se convierte en el pirata más poderoso del Caribe."
+  },
+  {
+    "dialogo": "Final 2",
+    "titulo": "La Sombra de los Asesinos",
+    "texto": "Edward destruye el artefacto y protege el secreto del Observatorio, aceptando su destino como defensor de la Hermandad de los asesinos."
+  },
+  {
+    "dialogo": "Final 3",
+    "titulo": "El precio de la libertad",
+    "texto": "Edward destruye el Observatorio, salva a sus compañeros y abandona la piratería para comenzar una nueva vida."
+  },
+  {
+    "dialogo": "Final 4",
+    "titulo": "El Guardian del Secreto",
+    "texto": "Edward conserva el Corazón de Ébano y desaparece del Caribe, convirtiéndose en el único guardián de su poder."
+  },
+  {
+    "dialogo": "Fin juego",
+    "titulo": "FIN DEL JUEGO",
+    "texto": "GRACIAS POR JUGAR EL JUEGO, ESPEREMOS MAS AVENTURAS DEL MAR"
   }
 ]
