@@ -710,6 +710,18 @@ def ejecutar_historia(stdscr):
         conocimiento += 1
         mostrar_consecuencia(stdscr, eleccion, "Logras encontrar una entrada alterna. \n\nTu conocimiento aumenta")
 
+    clave_escena = "Decision 2.48"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        reputacion += 1
+        objetos["Pólvora especial"] = True
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes pólvora especial. \n\nTu reputacion aumenta")
+    else:
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Logras encontrar una entrada alterna. \n\nTu conocimiento aumenta")
+
     clave_escena = "Decision 2.49"
 
     eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
@@ -753,4 +765,122 @@ def ejecutar_historia(stdscr):
     else:
         reputacion += 1
         mostrar_consecuencia(stdscr, eleccion, "Obtienes una interpretación parcial. \n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 2.53"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Decides buscar cualquier informacion posible. \n\nTu reputacion aumenta")
+    else:
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Buscas a personas que puedan tener alguna relacion. \n\nTu conocimiento aumenta")
+
+    clave_escena = "Decision 2.54"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Decides confrontarlo de una vez y consigues las llaves a su residencia. \n\nTu reputacion aumenta")
+    else:
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Tras un rato, llegas a la residencia del comandante. \n\nTu conocimiento aumenta")
+
+    clave_escena = "Decision 2.55"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Encuentras documentos de interes. \n\nTu conocimiento aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Encuentras documentos dentro de los objetos. \n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 2.56"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        objetos["Lente de cristal"] = True
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes la lente de cristal. \n\nTu conocimiento aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes una interpretación incompleta. \n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 2.57"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Descubres coordenadas adicionales. \n\nTu conocimiento aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Descubres coordenadas aproximadas. \n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 2.58"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        lealtad += 1
+        mostrar_consecuencia(stdscr, eleccion, "La tripulacion agradece la reparticion de las ganancias. \n\nTu lealtad aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "La Jackdaw ahora es mas letal que nunca. \n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 2.59"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Es mejor salir lo mas rapido posible. \n\nTu reputacion aumenta")
+    else:
+        lealtad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Los aliados adicionales siempre son bienvenidos. \n\nTu lealtad aumenta")
+
+    clave_escena = "Decision 2.60"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Abres la entrada. \n\nTu conocimiento aumenta")
+    else:
+        humanidad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Pierdes parte de las provisiones. \n\nTu humanidad aumenta")
+
+    clave_escena = "Capitulo 3"
+
+    mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    clave_escena = "Decision 3.61"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        objetos["Inscripcion antigua"] = True
+        mostrar_consecuencia(stdscr, eleccion, "Encuentras una inscripción antigua que menciona a los Precursores. \n\nTu conocimiento aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Encuentras un corredor que parece conducir a una cámara subterránea. \n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 3.62"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        lealtad += 1
+        objetos["Inscripcion antigua"] = True
+        mostrar_consecuencia(stdscr, eleccion, "La tripulación gana confianza en Edward. \n\nTu lealtad aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Edward consigue adelantarse, aunque algunos marineros comienzan a desconfiar de sus decisiones. \n\nTu reputacion aumenta")
+
 
