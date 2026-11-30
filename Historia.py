@@ -753,4 +753,3 @@ def ejecutar_historia(stdscr):
     else:
         reputacion += 1
         mostrar_consecuencia(stdscr, eleccion, "Obtienes una interpretación parcial. \n\nTu reputacion aumenta")
-

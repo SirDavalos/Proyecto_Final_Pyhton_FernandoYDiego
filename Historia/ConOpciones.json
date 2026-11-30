@@ -1028,7 +1028,7 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Resolver el mecanismo utilizando las inscripciones antiguas.)",
+        "texto": "Resolver el mecanismo utilizando las inscripciones antiguas.",
         "requiere": "Inscripcion antigua"
       },
       {
