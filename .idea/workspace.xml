@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3416725c-d463-4f3e-a321-8d2e5b37ef10" name="Changes" comment="Primer commit" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;SirDavalos&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/SirDavalos/Proyecto_Final_Pyhton_FernandoYDiego.git&quot;,
+    &quot;accountId&quot;: &quot;acd5c68c-77d7-48ee-819c-17c8bc11e148&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.1604282464438032" />
+      <entry key="MS500" value="1.7701541048383196" />
+      <entry key="S2" value="4.094367769143897" />
+      <entry key="S5" value="7.249143823611566" />
+      <entry key="S10" value="11.442472045041184" />
+      <entry key="S30" value="29.90383564323327" />
+      <entry key="S60" value="53.75883832731231" />
+      <entry key="M2" value="85.87151246816248" />
+      <entry key="M5" value="128.4724153405965" />
+      <entry key="M10" value="155.15004687266588" />
+      <entry key="M15" value="170.0850982862948" />
+      <entry key="M30" value="201.9459489652824" />
+      <entry key="H1" value="271.13279681566394" />
+      <entry key="H2" value="449.0274366884491" />
+      <entry key="H4" value="786.0682383415747" />
+      <entry key="D1" value="2200.777336927371" />
+      <entry key="W1" value="3062.840446532895" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="3.381614912380187E-4" />
+      <entry key="MS500" value="0.2022203370904348" />
+      <entry key="S2" value="0.6705886648818156" />
+      <entry key="S5" value="0.8526446922412116" />
+      <entry key="S10" value="0.9545640140728093" />
+      <entry key="S30" value="1.8767176044772702" />
+      <entry key="S60" value="3.4958401708209386" />
+      <entry key="M2" value="5.607543005189792" />
+      <entry key="M5" value="8.880597277193113" />
+      <entry key="M10" value="12.190094035277298" />
+      <entry key="M15" value="15.159960601729221" />
+      <entry key="M30" value="25.18799796844881" />
+      <entry key="H1" value="46.13543474088404" />
+      <entry key="H2" value="81.1242186956243" />
+      <entry key="H4" value="131.49634149884383" />
+      <entry key="D1" value="328.59824593652206" />
+      <entry key="W1" value="454.04669368066664" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.17163634207605644" />
+      <entry key="MS500" value="1.2643014426278336" />
+      <entry key="S2" value="4.428611866110731" />
+      <entry key="S5" value="7.9385079476479685" />
+      <entry key="S10" value="12.302380319533523" />
+      <entry key="S30" value="31.705255268228715" />
+      <entry key="S60" value="57.18211735857839" />
+      <entry key="M2" value="91.41709330452333" />
+      <entry key="M5" value="137.30649754984424" />
+      <entry key="M10" value="167.30352952754598" />
+      <entry key="M15" value="185.2133879269931" />
+      <entry key="M30" value="227.10910131455947" />
+      <entry key="H1" value="317.24889646441244" />
+      <entry key="H2" value="530.135981769757" />
+      <entry key="H4" value="917.5503198841494" />
+      <entry key="D1" value="2529.3669287349303" />
+      <entry key="W1" value="3516.885288798318" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3Lv2yIW8rFc75yc9YOwPtgyTszu" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.GUI.executor": "Run",
+    "Python.Main.executor": "Run",
+    "Python.UI.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/ferna/PycharmProjects/Proyecto_Final_Pyhton_FernandoYDiego",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\ferna\PycharmProjects\Proyecto_Final_Pyhton_FernandoYDiego\Historia" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <module name="Proyecto_Final_Pyhton_FernandoYDiego" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="C:\Python313\python.exe" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="true" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-6fa658e1df1a-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.8665.369" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3416725c-d463-4f3e-a321-8d2e5b37ef10" name="Changes" comment="" />
+      <created>1794320473424</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794320473424</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Primer commit">
+      <option name="closed" value="true" />
+      <created>1794320900998</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1794320900998</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Primer commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="Primer commit" />
+  </component>
+</project>
