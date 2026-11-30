@@ -1,0 +1,4046 @@
+[
+  {
+    "dialogo": "Decision 1.1",
+    "titulo": "El barco desconocido",
+    "texto": "Mientras la Jackdaw se acercaba al barco abandonado, Edward observó que sus velas estaban desgarradas y que no había señales de actividad en cubierta. Algunos miembros de la tripulación aseguraron haber visto movimiento en el interior. Adewale recomendó actuar con precaución, pues podría tratarse de una trampa preparada por los soldados británicos o españoles. ",
+    "pregunta": "¿Qué debería hacer Edward para descubrir qué ocurrió con el barco?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Abordarlo y registrar sus habitaciones"
+      },
+      {
+        "id": "opcB",
+        "texto": "Investigar los restos del barco desde el agua"
+      }
+
+    ]
+  },
+  {
+    "dialogo": "Decision 1.2",
+    "titulo": "Un superviviente",
+    "texto": "Durante la investigación, Edward escuchó unos gritos procedentes de una pequeña\nembarcación destruida. Entre los restos encontró a un marinero gravemente herido\nque todavía conservaba fuerzas para hablar.\nEl hombre aseguró que su barco había sido atacado por desconocidos que buscaban\nuna caja con documentos antiguos. Antes de continuar hablando, pidió agua y ayuda.\nEdward comprendió que aquel hombre podía conocer información importante sobre\nel ataque.",
+    "pregunta": "¿Cómo debería actuar Edward ante el superviviente?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Curarlo y preguntarle qué sucedió"
+      },
+      {
+        "id": "opcB",
+        "texto": "Interrogarlo bajo presión."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.3",
+    "titulo": "Una caja misteriosa",
+    "texto": "Al registrar la zona inferior del barco, Edward descubrió una caja de madera reforzada\ncon piezas metálicas. Estaba cerrada y tenía grabado un símbolo que no parecía\npertenecer a ninguna compañía comercial conocida.\nAdewale sospechó que podía tratarse de un objeto relacionado con los Templarios. Sin\nembargo, Edward también sabía que cualquier documento comercial podía venderse\npor una buena cantidad de dinero.",
+    "pregunta": "¿Qué debería hacer Edward con la misteriosa caja?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Forzarla con herramientas."
+      },
+      {
+        "id": "opcB",
+        "texto": "Guardarla para abrirla después."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.4",
+    "titulo": "El mensaje",
+    "texto": "Entre los restos de una mesa, Edward encontró un mensaje parcialmente quemado. El documento mencionaba una reunión secreta que tendría lugar en Nassau durante los siguientes días. También aparecían referencias a una mercancía que debía permanecer oculta y a un hombre que trabajaba para una organización desconocida. Edward decidió que aquella reunión podía conducirlo hasta los responsables del ataque.",
+    "pregunta": "¿Qué debería hacer Edward con la información del mensaje?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscar al mensajero"
+      },
+      {
+        "id": "opcB",
+        "texto": "Vender la información a un pirata"
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.5",
+    "titulo": "La reunion",
+    "texto": "Después de llegar a Nassau, Edward siguió las indicaciones del mensaje hasta una construcción cercana al puerto. El lugar parecía ser una casa comercial, pero varios hombres armados vigilaban sus alrededores.Edward observó que algunos comerciantes entraban y salían sin llamar la atención. Todo indicaba que aquella reunión escondía algo más importante que un simple intercambio de mercancías.",
+    "pregunta": "¿Cómo debería infiltrarse Edward en el edificio?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Entrar por la puerta principal. "
+      },
+      {
+        "id": "opcB",
+        "texto": "Entrar por los tejados. "
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.6",
+    "titulo": "El comerciante",
+    "texto": "En el interior del edificio, Edward encontró a un comerciante que parecía conocer los movimientos de los hombres responsables del barco abandonado. El hombre se mostró nervioso al reconocerlo. Después de una breve conversación, explicó que estaba siendo perseguido por una organización que pretendía silenciarlo. A cambio de protección, estaba dispuesto a compartir parte de sus conocimientos.",
+    "pregunta": "¿Qué debería hacer Edward para conseguir la información del comerciante?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Aceptar protegerlo. "
+      },
+      {
+        "id": "opcB",
+        "texto": "Exigirle toda la información. "
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.7",
+    "titulo": "La primera pista",
+    "texto": "El comerciante reveló que los documentos del barco hacían referencia a una isla que no aparecía en las cartas náuticas convencionales.Según sus anotaciones, una expedición había encontrado ruinas antiguas en aquel lugar. Sin embargo, los responsables nunca regresaron para informar de su descubrimiento.Edward comprendió que necesitaba conseguir información precisa para encontrar la isla.",
+    "pregunta": "¿Cómo debería conseguir Edward las indicaciones para llegar hasta ella?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Comprar una carta náutica. "
+      },
+      {
+        "id": "opcB",
+        "texto": "Robar sus documentos. "
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.8",
+    "titulo": "Un antiguo conocido",
+    "texto": "Mientras investigaba las rutas comerciales, Edward se encontró con un antiguo compañero pirata que había participado en varias expediciones por el Caribe.El hombre aseguró conocer algunas de las rutas marítimas utilizadas por los comerciantes templarios. También manifestó su interés por volver a navegar bajo el mando de Edward.Sin embargo, Edward no estaba seguro de si podía confiar nuevamente en él.",
+    "pregunta": "¿Qué debería hacer Edward con su antiguo compañero?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Invitarlo a bordo. "
+      },
+      {
+        "id": "opcB",
+        "texto": "Negociar únicamente información. "
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.9",
+    "titulo": "El ataque nocturno",
+    "texto": "Durante la noche, mientras la tripulación descansaba, varios hombres armados abordaron la Jackdaw. Su objetivo parecía ser robar los documentos que Edward había conseguido durante su investigación. Los atacantes conocían la ubicación de los objetos y se movían con una coordinación poco habitual entre los piratas.Edward tomó sus armas y se preparó para defender el barco.",
+    "pregunta": "¿Cuál debería ser la prioridad de Edward durante el ataque?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Defender a la tripulación. "
+      },
+      {
+        "id": "opcB",
+        "texto": "Perseguir al líder atacante."
+      }
+
+    ]
+  },
+  {
+    "dialogo": "Decision 1.10",
+    "titulo": "La insignia",
+    "texto": "Después del enfrentamiento, Edward encontró una insignia entre las pertenencias del líder atacante. El símbolo estaba relacionado con una antigua organización que había intentado controlar diferentes territorios del Caribe. Adewale reconoció que podía tratarse de un emblema templario. Edward sabía que aquel objeto podía ser una prueba importante, aunque también podía conseguir dinero entregándolo a un comerciante interesado en antigüedades.",
+    "pregunta": "¿Qué debería hacer Edward con la insignia encontrada?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Guardarla."
+      },
+      {
+        "id": "opcB",
+        "texto": "Entregársela a un comerciante. Obtienes dinero."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.11",
+    "titulo": "El mensaje cifrado",
+    "texto": "Al revisar las pertenencias de los atacantes, Edward encontró un mensaje escrito mediante símbolos desconocidos. Algunas palabras podían distinguirse, entre ellas una referencia al Observatorio. Aquel nombre llamó su atención. Edward había escuchado rumores sobre construcciones antiguas que los Templarios buscaban desde hacía años. El mensaje parecía contener información sobre la ubicación de uno de esos lugares.",
+    "pregunta": "¿Cómo debería Edward intentar descubrir el contenido del mensaje?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Intentar descifrarlo."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar a alguien que conozca los códigos templarios."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.12",
+    "titulo": "El informante",
+    "texto": "Edward consiguió localizar a un informante que había trabajado anteriormente para comerciantes relacionados con los Templarios. El hombre aseguró conocer la ubicación de una isla donde se habían realizado investigaciones sobre el Observatorio. Sin embargo, no estaba dispuesto a compartir aquella información gratuitamente. Edward tendría que decidir si pagar por los conocimientos del informante o intentar ganarse su confianza.",
+    "pregunta": "¿Cómo debería Edward conseguir la información del informante?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Pagarle."
+      },
+      {
+        "id": "opcB",
+        "texto": "Convencerlo de colaborar."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.13",
+    "titulo": "La isla desconocida",
+    "texto": "Después de varios días de navegación, la Jackdaw llegó a una isla rodeada de arrecifes y vegetación tropical. Desde el barco podían observarse unas antiguas construcciones parcialmente cubiertas por la selva. Edward ordenó preparar una pequeña expedición. Antes de desembarcar, tuvo que decidir qué zona investigar primero.",
+    "pregunta": "¿Por dónde debería comenzar la exploración de la isla?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Explorar la costa."
+      },
+      {
+        "id": "opcB",
+        "texto": "Explorar el bosque."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.14",
+    "titulo": "El campamento",
+    "texto": "En el interior de la isla, Edward encontró un campamento que parecía haber pertenecido a una expedición anterior. Había tiendas destruidas, herramientas oxidadas y restos de documentos esparcidos por el suelo. Algunas pertenencias indicaban que los exploradores habían descubierto algo importante antes de desaparecer. Edward decidió registrar cuidadosamente el lugar.",
+    "pregunta": "¿Qué debería investigar primero Edward en el campamento?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Revisar los cofres."
+      },
+      {
+        "id": "opcB",
+        "texto": "Examinar los documentos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.15",
+    "titulo": "La llave perdida",
+    "texto": "Mientras investigaba el campamento, Edward encontró a un explorador que había sobrevivido a la desaparición de la expedición. El hombre explicó que una llave de cobre había sido robada durante un enfrentamiento entre los miembros del grupo. Según sus palabras, aquella llave permitía abrir una antigua puerta de piedra situada en las profundidades de la isla. Edward comprendió que necesitaba recuperarla.",
+    "pregunta": "¿Cómo debería Edward comenzar la búsqueda de la llave?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscar al ladrón."
+      },
+      {
+        "id": "opcB",
+        "texto": "Preguntar a los habitantes de la isla."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.16",
+    "titulo": "El ladrón",
+    "texto": "Después de seguir varias pistas, Edward encontró al ladrón escondido en una cueva. El hombre aseguró que había robado la llave para evitar que los exploradores abrieran una cámara peligrosa. Aunque parecía asustado, estaba dispuesto a defenderse si Edward intentaba quitársela por la fuerza. La llave podía ser fundamental para continuar la expedición.",
+    "pregunta": "¿Cómo debería Edward recuperar la llave de cobre?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Negociar con él."
+      },
+      {
+        "id": "opcB",
+        "texto": "Recuperar la llave por la fuerza."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.17",
+    "titulo": "La puerta antigua",
+    "texto": "Con la llave en su poder, Edward llegó hasta una enorme puerta de piedra cubierta de\nsímbolos antiguos. La construcción parecía mucho más antigua que cualquier\nasentamiento conocido del Caribe.\nAdewale observó que los símbolos se parecían a algunos de los encontrados en los\ndocumentos templarios.\nEdward sospechó que aquella puerta protegía información relacionada con la\nexpedición desaparecida.",
+    "pregunta": "¿Qué debería hacer Edward ante la antigua puerta?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Usar la llave de cobre.",
+        "requiere": "Llave de cobre"
+      },
+      {
+        "id": "opcB",
+        "texto": "Abandonar la puerta y explorar el exterior."
+      }
+
+    ]
+  },
+  {
+    "dialogo": "Decision 1.18",
+    "titulo": "La inscripción",
+    "texto": "Al acceder a la estructura, Edward descubrió una inscripción que mencionaba tres fragmentos de un mapa. Según el texto, aquellas piezas habían sido separadas para impedir que alguien encontrara una cámara antigua. La inscripción también contenía símbolos que parecían representar diferentes islas del Caribe. Edward comprendió que el mapa podía conducirlo hasta algo mucho más importante que un simple tesoro.",
+    "pregunta": "¿Qué debería hacer Edward con la inscripción?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Copiar los símbolos."
+      },
+      {
+        "id": "opcB",
+        "texto": "Retirar una pequeña placa de piedra."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.19",
+    "titulo": "El regreso",
+    "texto": "Después de varias horas de exploración, Edward regresó a la playa donde esperaba la tripulación. Los marineros estaban preocupados por el tiempo que llevaban lejos del barco y por la posibilidad de que los enemigos descubrieran su ubicación. Algunos querían regresar inmediatamente a Nassau, mientras que otros consideraban que todavía quedaban secretos por descubrir en la isla. Edward debía decidir si priorizaba la seguridad de su tripulación o continuaba con la investigación.",
+    "pregunta": "¿Qué debería decidir Edward sobre el futuro de la expedición?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Aceptar y reparar el barco."
+      },
+      {
+        "id": "opcB",
+        "texto": "Continuar explorando."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.20",
+    "titulo": "El barco mercante",
+    "texto": "Durante el regreso, Edward encontró un barco mercante que navegaba cerca de la costa. Su capitán ofreció provisiones a cambio de dinero o información comercial. La tripulación de la Jackdaw necesitaba alimentos y materiales para continuar la expedición. Sin embargo, Edward también sabía que podía conseguir nuevos contactos mediante aquel intercambio.",
+    "pregunta": "¿Cómo debería Edward negociar con el capitán mercante?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Comprar suministros."
+      },
+      {
+        "id": "opcB",
+        "texto": "Intercambiar información por provisiones."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.21",
+    "titulo": "El capitán sospechoso",
+    "texto": "Durante la conversación, Edward comenzó a sospechar que el capitán mercante sabía más de lo que aparentaba. Algunas de sus respuestas coincidían con los documentos encontrados en la isla. Además, el hombre parecía reconocer los símbolos relacionados con el mapa. Edward decidió averiguar qué relación tenía con los Templarios.",
+    "pregunta": "¿Cómo debería Edward investigar al capitán mercante?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Preguntarle directamente."
+      },
+      {
+        "id": "opcB",
+        "texto": "Seguirlo discretamente."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.22",
+    "titulo": "La reunión secreta",
+    "texto": "Edward siguió al capitán hasta un edificio cercano al puerto. Desde una ventana observó a varios hombres reunidos alrededor de una mesa. Los desconocidos hablaban de un tesoro escondido y mencionaban que uno de sus fragmentos había sido trasladado a otra isla. Edward comprendió que aquella conversación podía conducirlo hasta la siguiente parte del mapa.",
+    "pregunta": "¿Cómo debería Edward conseguir información sobre el tesoro?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Escuchar desde una ventana."
+      },
+      {
+        "id": "opcB",
+        "texto": "Interrumpir la reunión."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.23",
+    "titulo": "La persecución",
+    "texto": "Cuando Edward intentó abandonar el edificio, uno de los hombres descubrió su presencia. Inmediatamente, los asistentes comenzaron a perseguirlo. Edward llevaba consigo los documentos que había conseguido durante la reunión y sabía que perderlos podía retrasar toda la expedición. La persecución lo condujo hasta las calles cercanas al puerto, donde tendría que decidir cómo escapar.",
+    "pregunta": "¿Qué debería hacer Edward para evitar que los enemigos recuperen sus documentos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Escapar por el puerto."
+      },
+      {
+        "id": "opcB",
+        "texto": "Enfrentarlos para proteger tus documentos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.24",
+    "titulo": "La caja sellada",
+    "texto": "De regreso en la Jackdaw, Edward recordó la caja que había encontrado en el barco abandonado. Si había decidido conservarla, todavía podía contener información importante. La caja parecía estar relacionada con las operaciones comerciales de los Templarios y quizá guardaba un documento capaz de completar las pistas que había conseguido.",
+    "pregunta": "¿Qué debería hacer Edward para conseguir la información de la caja?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Si conservaste la caja, abrirla con herramientas.",
+        "requiere": "Caja"
+      },
+      {
+        "id": "opcB",
+        "texto": "Si no tienes la caja, comprar un documento parecido."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.25",
+    "titulo": "La carta incompleta",
+    "texto": "Al reunir los documentos, Edward descubrió que las indicaciones estaban incompletas. Algunas coordenadas habían sido escritas mediante un sistema de navegación antiguo. Sin una interpretación correcta, la tripulación podía terminar navegando hacia una isla equivocada o quedar atrapada entre arrecifes. Edward necesitaba encontrar una manera de interpretar las indicaciones.",
+    "pregunta": "¿Cómo debería Edward conseguir una ruta que permita continuar la expedición?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Usar el documento de la caja, si lo tienes.",
+        "requiere": "Documento cifrado"
+      },
+      {
+        "id": "opcB",
+        "texto": "Contratar a un navegante."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.26",
+    "titulo": "El navegante",
+    "texto": "El navegante contratado por Edward logró interpretar parte de las coordenadas. Sin embargo, antes de revelar la ruta completa, exigió participar en la expedición. Afirmó que conocía los peligros de aquella región y que podía resultar indispensable para encontrar el siguiente fragmento. Edward tendría que decidir si confiaba en sus conocimientos o prefería pagarle y continuar sin él.",
+    "pregunta": "¿Qué debería hacer Edward con el navegante?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Aceptarlo en la tripulación."
+      },
+      {
+        "id": "opcB",
+        "texto": "Pagarle para que se marche."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.27",
+    "titulo": "La tormenta",
+    "texto": "Mientras la Jackdaw navegaba hacia las coordenadas, el cielo comenzó a oscurecerse. Una tormenta tropical apareció repentinamente y las enormes olas golpearon los costados del barco. Los marineros comenzaron a asegurar las velas y la carga. Edward sabía que los documentos podían ser fundamentales para encontrar el siguiente fragmento, pero también comprendía que la vida de sus hombres dependía de sus decisiones.",
+    "pregunta": "¿Qué debería priorizar Edward para proteger la expedición?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Proteger a los marineros y asegurar la carga."
+      },
+      {
+        "id": "opcB",
+        "texto": "Proteger primero los documentos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.28",
+    "titulo": "El naufragio",
+    "texto": "La tormenta terminó dejando importantes daños en la Jackdaw. Aunque Edward consiguió mantener el barco a flote, una parte de la estructura había quedado destruida y algunos materiales terminaron en el agua. La tripulación logró llegar hasta una pequeña isla donde podían reparar temporalmente la embarcación. Entre los restos había provisiones y varios instrumentos de navegación.",
+    "pregunta": "¿Qué debería recuperar Edward antes de abandonar la isla?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Rescatar los suministros."
+      },
+      {
+        "id": "opcB",
+        "texto": "Recuperar los instrumentos de navegación. Obtienes una brújula antigua."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.29",
+    "titulo": "La brújula",
+    "texto": "Al examinar todo lo recuperado, Edward descubrió una brújula antigua con un símbolo templario grabado en su superficie. El objeto parecía demasiado elaborado para ser un instrumento de navegación corriente. Además, algunas de sus marcas no coincidían con las utilizadas en las cartas náuticas convencionales. Edward sospechó que aquella brújula podía estar relacionada con los mecanismos de la antigua civilización.",
+    "pregunta": "¿Qué debería hacer Edward con la brújula?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Guardarla."
+      },
+      {
+        "id": "opcB",
+        "texto": "Venderla a un coleccionista."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 1.30",
+    "titulo": "El primer fragmento",
+    "texto": "Después de reparar parcialmente la Jackdaw, Edward continuó navegando hasta llegar a una isla señalada en los documentos. Allí encontró restos de una antigua construcción y varias marcas que coincidían con los símbolos de la inscripción. La brújula parecía reaccionar ante determinados puntos de la isla, aunque Edward no estaba seguro de cómo utilizarla. Finalmente, descubrió que el lugar podía esconder el primer fragmento del mapa que había estado buscando desde el comienzo de la expedición.",
+    "pregunta": "¿Cómo debería Edward localizar el escondite del primer fragmento?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Usar la brújula templaria, si la tienes, para localizar el escondite.",
+        "requiere": "Brujula"
+      },
+      {
+        "id": "opcB",
+        "texto": "Si no tienes la brújula, contratar a un explorador para localizar una ruta alternativa."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.31",
+    "titulo": "El regreso a Nassau",
+    "texto": "La Jackdaw entró lentamente en el puerto de Nassau. Los habitantes recibieron a Edward con curiosidad, pues algunos habían escuchado rumores sobre su expedición a una isla desconocida. En la cubierta, los marineros comenzaron a descargar los suministros mientras Adewale se acercaba a Edward para preguntarle qué pensaba hacer con el fragmento del mapa. Algunos miembros de la tripulación querían conocer todos los detalles del descubrimiento. Otros consideraban que era mejor mantener aquella información en secreto para evitar que los Templarios descubrieran sus planes.",
+    "pregunta": "¿Qué debería hacer Edward con el primer fragmento del mapa?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Mostrar el fragmento a la tripulación."
+      },
+      {
+        "id": "opcB",
+        "texto": "Mantenerlo en secreto."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.32",
+    "titulo": "El mensaje de Barbanegra",
+    "texto": "Mientras Edward recorría las calles de Nassau, un mensajero le entregó una carta firmada por Barbanegra. En ella, el capitán lo invitaba a una reunión privada para hablar sobre ciertos movimientos templarios y los rumores de una expedición que había desaparecido años atrás. Edward sabía que Barbanegra era un hombre experimentado y que sus conocimientos podían resultar fundamentales. Sin embargo, también comprendía que el viejo pirata siempre tenía sus propios intereses.",
+    "pregunta": "¿Qué debería hacer Edward antes de reunirse con Barbanegra?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Acudir a la reunión."
+      },
+      {
+        "id": "opcB",
+        "texto": "Investigar primero sus intenciones."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.33",
+    "titulo": "La propuesta",
+    "texto": "Durante la reunión, Barbanegra explicó que había escuchado hablar de las antiguas ruinas encontradas por Edward. También mencionó que algunos comerciantes templarios habían estado ofreciendo grandes cantidades de dinero por cualquier información relacionada con aquellos lugares. Barbanegra propuso compartir información y ayudarse mutuamente para descubrir qué buscaban realmente los Templarios. Edward comprendió que aquella alianza podía facilitar su expedición, aunque también podía convertirse en una oportunidad para conseguir beneficios personales.",
+    "pregunta": "¿Cómo debería responder Edward a la propuesta de Barbanegra?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Aceptar una alianza."
+      },
+      {
+        "id": "opcB",
+        "texto": "Negociar una recompensa individual."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.34",
+    "titulo": "El barco enemigo",
+    "texto": "Poco después de la reunión, un vigía de la Jackdaw informó que un barco armado navegaba cerca del puerto. Su bandera no pertenecía a ninguna compañía comercial conocida y varios hombres a bordo llevaban insignias templarias. Edward sospechó que aquella embarcación transportaba documentos relacionados con el mapa. Adewale recomendó actuar con cuidado, pues atacar directamente podía provocar represalias contra Nassau.",
+    "pregunta": "¿Qué debería hacer Edward con el barco templario?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Atacarlo."
+      },
+      {
+        "id": "opcB",
+        "texto": "Seguirlo para descubrir su destino."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.35",
+    "titulo": "El prisionero",
+    "texto": "Después del encuentro con el barco enemigo, Edward consiguió capturar a uno de sus soldados. El prisionero aseguró que solamente cumplía órdenes y que no conocía los objetivos de la organización. Sin embargo, durante la conversación mencionó a un agente templario que operaba desde una taberna de Nassau. Edward consideró que aquel hombre podía conducirlo hasta una red de colaboradores que trabajaba en secreto dentro de la ciudad.",
+    "pregunta": "¿Cómo debería Edward conseguir más información del prisionero?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Liberarlo a cambio de información."
+      },
+      {
+        "id": "opcB",
+        "texto": "Interrogarlo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.36",
+    "titulo": "El agente",
+    "texto": "La información del prisionero permitió localizar al agente templario en una taberna cercana al puerto. Edward observó que el hombre conversaba con varios comerciantes y que recibía pequeños documentos de diferentes visitantes. Aparentemente, estaba organizando el traslado de información hacia una embarcación que abandonaría Nassau durante la noche. Edward necesitaba descubrir qué documentos estaba transportando.",
+    "pregunta": "¿Cómo debería Edward acercarse al agente templario?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Infiltrarte y escuchar su conversación."
+      },
+      {
+        "id": "opcB",
+        "texto": "Retarlo públicamente."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.37",
+    "titulo": "La taberna",
+    "texto": "Mientras vigilaba al agente, Edward conoció a un músico que actuaba regularmente en la taberna. El hombre afirmó que algunas canciones populares contenían mensajes ocultos utilizados por comerciantes y marineros para transmitir información sin levantar sospechas. También aseguró que conocía a varios informantes capaces de revelar los movimientos de los Templarios. Edward decidió que aquel músico podía convertirse en una pieza importante de su investigación.",
+    "pregunta": "¿Cómo debería Edward aprovechar los conocimientos del músico?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Pagarle por una canción con mensajes ocultos."
+      },
+      {
+        "id": "opcB",
+        "texto": "Contratarlo como informante."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.38",
+    "titulo": "La canción",
+    "texto": "Aquella misma noche, el músico interpretó una melodía que parecía no tener ningún significado especial. Sin embargo, Edward descubrió que ciertas palabras mencionaban una cueva costera y una casa abandonada. El músico explicó que ambas ubicaciones habían sido utilizadas por agentes templarios para esconder documentos y objetos antiguos. Edward decidió investigar una de ellas antes de que los enemigos pudieran retirar cualquier evidencia.",
+    "pregunta": "¿Qué lugar debería investigar Edward siguiendo las indicaciones de la canción?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscar una cueva costera."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar una casa abandonada."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.39",
+    "titulo": "La cueva",
+    "texto": "Después de seguir las indicaciones, Edward encontró una cueva escondida entre los acantilados. En su interior había una caja protegida por un mecanismo antiguo. El cofre tenía una cerradura parecida a la de la puerta de piedra que había encontrado durante su primera expedición. Edward recordó la llave de cobre que había conseguido en la isla desconocida. Si todavía la conservaba, podría utilizarla para abrir la caja.",
+    "pregunta": "¿Cómo debería Edward acceder al contenido del cofre?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar la llave de cobre.",
+        "requiere": "Llave de cobre"
+      },
+      {
+        "id": "opcB",
+        "texto": "Si no tienes la llave, buscar una entrada alternativa por el acantilado."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.40",
+    "titulo": "El mapa fragmentado",
+    "texto": "Dentro de la caja, Edward encontró varios documentos y una parte de un mapa que parecía estar relacionada con las ruinas de la isla anterior. Las indicaciones mencionaban una cámara antigua y contenían referencias a otros lugares del Caribe. Edward comprendió que estaba cada vez más cerca de descubrir la ruta hacia el Observatorio. Sin embargo, compartir aquella información podía poner en peligro la expedición.",
+    "pregunta": "¿Qué debería hacer Edward con la información del mapa?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Entregar una copia a un aliado.",
+        "requiere": "Mapa fragmentado"
+      },
+      {
+        "id": "opcB",
+        "texto": "Guardar toda la información."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.41",
+    "titulo": "El juicio pirata",
+    "texto": "Al regresar a Nassau, Edward encontró a varios piratas reunidos alrededor de un hombre acusado de traicionar a sus compañeros. Según los testimonios, el acusado había compartido información sobre las rutas de navegación con comerciantes que trabajaban para los Templarios. Algunos piratas exigían un castigo inmediato. Otros consideraban que debía celebrarse un juicio para conocer sus verdaderas intenciones. Edward sabía que aquella decisión podía afectar su reputación entre los habitantes de Nassau.",
+    "pregunta": "¿Qué debería hacer Edward ante la acusación de traición?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Defenderlo ante la tripulación."
+      },
+      {
+        "id": "opcB",
+        "texto": "Apoyar el castigo para mantener el orden."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.42",
+    "titulo": "La recompensa",
+    "texto": "Poco después del juicio, un comerciante se acercó a Edward con una oferta. Había escuchado rumores sobre el mapa y estaba dispuesto a pagar una gran cantidad de monedas por conocer su contenido. El hombre aseguró que solamente quería adquirir información comercial, aunque Edward sospechaba que podía trabajar para los Templarios. La recompensa era considerable y podía utilizarse para reparar la Jackdaw y financiar futuras expediciones.",
+    "pregunta": "¿Qué debería hacer Edward ante la oferta del comerciante?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Aceptar el dinero."
+      },
+      {
+        "id": "opcB",
+        "texto": "Rechazar la oferta."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.43",
+    "titulo": "La carta de Kidd",
+    "texto": "Mientras revisaba los documentos encontrados en la cueva, Edward descubrió una carta que mencionaba a James Kidd. El documento contenía referencias a una cámara antigua y a unos símbolos que coincidían con los encontrados en las ruinas. Edward recordó los rumores sobre Kidd y sus conocimientos de las antiguas civilizaciones. La carta podía ser una oportunidad para encontrar nuevas respuestas.",
+    "pregunta": "¿Qué debería hacer Edward con la carta de Kidd?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscar a Kidd."
+      },
+      {
+        "id": "opcB",
+        "texto": "Analizar la carta con un aliado."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.44",
+    "titulo": "La pista de Kidd",
+    "texto": "Las indicaciones de la carta llevaron a Edward hasta una pequeña construcción abandonada. En sus paredes había símbolos relacionados con los antiguos habitantes del Caribe. Al investigar el lugar, encontró una referencia a una cámara subterránea que podía contener información sobre el Observatorio. Sin embargo, las instrucciones no estaban completas y Edward tendría que decidir cómo continuar la investigación.",
+    "pregunta": "¿Cómo debería Edward seguir la pista dejada por Kidd?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Seguir sus indicaciones."
+      },
+      {
+        "id": "opcB",
+        "texto": "Investigar por tu cuenta."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.45",
+    "titulo": "El contacto",
+    "texto": "Durante la investigación, Edward conoció a una mujer que aseguró haber estudiado los símbolos de las antiguas ruinas. La mujer explicó que su familia había conservado durante generaciones información relacionada con los templos y las cámaras subterráneas. También mencionó que los Templarios habían intentado comprar sus documentos, pero ella se había negado a entregarlos. Edward necesitaba comprobar si realmente podía confiar en ella.",
+    "pregunta": "¿Cómo debería Edward tratar a la mujer que afirma conocer los símbolos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Escuchar su historia."
+      },
+      {
+        "id": "opcB",
+        "texto": "Exigir pruebas de sus conocimientos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.46",
+    "titulo": "El medallón",
+    "texto": "La mujer sacó de sus pertenencias un antiguo medallón que tenía grabados símbolos parecidos a los encontrados en las ruinas. Aseguró que el objeto había pertenecido a uno de los exploradores que descubrieron la primera cámara antigua. Según sus explicaciones, el medallón podía servir para identificar determinadas construcciones relacionadas con la antigua civilización. Edward comprendió que aquel objeto podía ser tan importante como los fragmentos del mapa.",
+    "pregunta": "¿Qué debería hacer Edward con el medallón y la información de la mujer?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Aceptarlo."
+      },
+      {
+        "id": "opcB",
+        "texto": "Rechazarlo y negociar información."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.47",
+    "titulo": "El puerto vigilado",
+    "texto": "Al día siguiente, Edward descubrió que los Templarios habían aumentado la vigilancia del puerto. Varios soldados controlaban el acceso a los almacenes y revisaban las mercancías que llegaban a Nassau. Adewale informó que uno de aquellos edificios contenía documentos confiscados a comerciantes que habían colaborado con los piratas. Edward sospechó que entre ellos podía encontrarse información sobre la siguiente cámara antigua.",
+    "pregunta": "¿Cómo debería Edward conseguir acceso al puerto vigilado?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Sobornar a los guardias."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar una ruta por los almacenes."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.48",
+    "titulo": "El almacén",
+    "texto": "Después de entrar en el almacén, Edward encontró cajas llenas de mercancías confiscadas. Entre ellas había barriles de pólvora, documentos comerciales y registros de las embarcaciones que habían visitado el puerto. La pólvora podía resultar útil para abrir accesos bloqueados durante la expedición. Por otro lado, los documentos podían revelar información sobre las operaciones templarias. Edward tendría que elegir qué objeto recuperar.",
+    "pregunta": "¿Qué debería llevarse Edward del almacén?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Recuperar una bolsa de pólvora especial."
+      },
+      {
+        "id": "opcB",
+        "texto": "Recuperar documentos comerciales."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.49",
+    "titulo": "La emboscada",
+    "texto": "Cuando Edward intentaba abandonar el almacén, varios soldados aparecieron en las entradas. Habían descubierto su presencia y comenzaron a cerrar todas las salidas. Durante el enfrentamiento, Edward observó que algunos trabajadores del almacén estaban siendo obligados a colaborar con los Templarios. La situación se volvió peligrosa y la tripulación esperaba una señal para ayudarlo.",
+    "pregunta": "¿Qué debería priorizar Edward durante la emboscada?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Defender a los trabajadores del almacén."
+      },
+      {
+        "id": "opcB",
+        "texto": "Escapar con la mercancía."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.50",
+    "titulo": "El traidor",
+    "texto": "Cuando Edward regresó a la Jackdaw, uno de sus marineros fue acusado de colaborar con los Templarios. Varios miembros de la tripulación afirmaron haberlo visto hablando con un comerciante sospechoso. También aseguraron que había compartido información sobre los movimientos del barco. El acusado negó todas las acusaciones y pidió que Edward investigara antes de tomar una decisión.",
+    "pregunta": "¿Qué debería hacer Edward ante la posible traición de uno de sus hombres?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Investigar antes de castigarlo."
+      },
+      {
+        "id": "opcB",
+        "texto": "Expulsarlo del barco."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.51",
+    "titulo": "Las pruebas",
+    "texto": "Después de investigar, Edward consiguió varias pruebas que podían demostrar si el marinero había colaborado realmente con los Templarios. Sin embargo, también descubrió que el hombre tenía contactos dentro de la organización enemiga. Si decidía utilizarlo como informante, podía obtener información valiosa sobre sus operaciones. La tripulación esperaba una respuesta definitiva.",
+    "pregunta": "¿Qué debería hacer Edward con las pruebas de la posible traición?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Presentar las pruebas ante la tripulación."
+      },
+      {
+        "id": "opcB",
+        "texto": "Ocultarlas para utilizar al traidor como informante."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.52",
+    "titulo": "La carta cifrada",
+    "texto": "Entre los documentos relacionados con el marinero, Edward encontró una carta escrita mediante códigos templarios. El mensaje parecía contener instrucciones dirigidas a un comandante que operaba en otra parte del Caribe. Edward sospechó que el documento podía revelar la identidad de uno de los principales responsables de las investigaciones sobre el Observatorio.",
+    "pregunta": "¿Cómo debería Edward descifrar la carta?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Descifrarla, si lo tienes.",
+        "requiere": "Documento cifrado"
+      },
+      {
+        "id": "opcB",
+        "texto": "Contratar a un criptógrafo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.53",
+    "titulo": "La identidad",
+    "texto": "Después de estudiar el contenido de la carta, Edward consiguió identificar el nombre de un comandante templario. El hombre estaba relacionado con varias operaciones comerciales y tenía autoridad sobre los soldados que vigilaban los puertos. También aparecía mencionado en los documentos encontrados durante la primera expedición. Edward comprendió que localizarlo podía permitirle descubrir qué buscaban realmente los Templarios.",
+    "pregunta": "¿Qué debería investigar Edward para acercarse al comandante?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscarlo."
+      },
+      {
+        "id": "opcB",
+        "texto": "Investigar sus conexiones."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.54",
+    "titulo": "El comandante",
+    "texto": "Edward consiguió descubrir que el comandante participaría en una reunión privada con varios comerciantes. El encuentro tendría lugar en una residencia protegida por soldados. Aquel hombre podía conocer la ubicación de otros fragmentos del mapa y tener información sobre las ruinas. Edward debía decidir si intentaba enfrentarlo directamente o prefería descubrir primero dónde guardaba sus documentos.",
+    "pregunta": "¿Cómo debería Edward acercarse al comandante templario?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Atacarlo durante una reunión."
+      },
+      {
+        "id": "opcB",
+        "texto": "Seguirlo hasta su residencia."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.55",
+    "titulo": "La residencia",
+    "texto": "Después de seguir al comandante, Edward consiguió entrar en su residencia. En una de las habitaciones encontró una puerta oculta que conducía a un pequeño despacho. El lugar contenía varios cofres, estanterías y objetos procedentes de antiguas expediciones. Edward sospechó que allí se guardaban documentos importantes sobre el Observatorio, aunque también podía haber objetos antiguos de gran valor.",
+    "pregunta": "¿Qué debería buscar Edward en la habitación secreta?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscar documentos."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar objetos antiguos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.56",
+    "titulo": "La lente",
+    "texto": "Entre los documentos de la residencia, Edward encontró una inscripción que parecía describir el funcionamiento de un antiguo mecanismo. Sin embargo, algunas partes estaban escritas con una tinta casi invisible. El texto mencionaba una lente especial capaz de revelar los símbolos ocultos. Edward comprendió que necesitaba conseguir aquel objeto para interpretar correctamente el mensaje.",
+    "pregunta": "¿Cómo debería Edward intentar leer la inscripción?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Conseguir una lente de cristal."
+      },
+      {
+        "id": "opcB",
+        "texto": "Intentar leerla sin lente."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.57",
+    "titulo": "La inscripción",
+    "texto": "Con la inscripción frente a él, Edward comenzó a buscar una manera de revelar el texto oculto. Si había conseguido la lente de cristal, podía utilizarla para observar los símbolos que permanecían invisibles a simple vista. De lo contrario, tendría que recurrir a un investigador que pudiera interpretar parte del mensaje. Las palabras visibles hacían referencia a nuevas coordenadas y a una isla donde se encontraba otra estructura antigua.",
+    "pregunta": "¿Cómo debería Edward interpretar el contenido de la inscripción?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar la lente de cristal.",
+        "requiere": "Lente de cristal"
+      },
+      {
+        "id": "opcB",
+        "texto": "Si no la tienes, pagar a un investigador."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.58",
+    "titulo": "El barco preparado",
+    "texto": "Después de reunir los documentos y las coordenadas, Edward regresó a la Jackdaw. La embarcación necesitaba reparaciones y varios marineros reclamaban una parte de las ganancias obtenidas durante las últimas expediciones. Edward también sabía que los Templarios podían enviar nuevos barcos para detenerlo. Mejorar el armamento de la Jackdaw podía resultar fundamental para sobrevivir a los siguientes enfrentamientos.",
+    "pregunta": "¿Cómo debería Edward preparar la Jackdaw para la siguiente expedición?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Reparar el barco y compartir las ganancias."
+      },
+      {
+        "id": "opcB",
+        "texto": "Mejorar las armas y reservar las ganancias."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.59",
+    "titulo": "El destino",
+    "texto": "Las nuevas coordenadas señalaron una isla rodeada de arrecifes y grandes formaciones rocosas. Según los documentos, allí se encontraba una estructura que podía contener información sobre el siguiente fragmento del mapa. Edward estaba preparado para partir, pero algunos de sus aliados recomendaron reunir más barcos y hombres antes de abandonar Nassau. La expedición podía ser peligrosa y los Templarios probablemente ya conocían sus movimientos.",
+    "pregunta": "¿Qué debería hacer Edward antes de dirigirse a la isla?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Navegar directamente."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar aliados antes de partir."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 2.60",
+    "titulo": "La entrada de piedra",
+    "texto": "Después de varios días de navegación, la Jackdaw llegó a la isla señalada en las coordenadas. Edward y un pequeño grupo de exploradores desembarcaron y comenzaron a recorrer las ruinas. Finalmente, encontraron una enorme entrada de piedra que parecía conducir al interior de una construcción subterránea. El acceso estaba bloqueado por un mecanismo antiguo. Algunos documentos sugerían que podía abrirse mediante una carga explosiva, aunque también existían referencias a un túnel submarino que conectaba con el interior. Edward recordó la pólvora especial que podía haber recuperado en el almacén de Nassau.",
+    "pregunta": "¿Cómo debería Edward intentar entrar en la antigua construcción?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar pólvora especial.",
+        "requiere": "Pólvora especial"
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar una entrada submarina."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.61",
+    "titulo": "La entrada submarina",
+    "texto": "Después de localizar la isla gracias a las pistas obtenidas en Nassau, Edward y su tripulación desembarcan cerca de unas ruinas cubiertas por la vegetación. Mientras exploran la zona, descubren que la entrada principal del templo está bloqueada por enormes bloques de piedra. Sin embargo, Edward observa una corriente de agua que parece dirigirse hacia el interior de la montaña. Al acercarse, descubre un túnel submarino que podría conducirlos al corazón de las ruinas.",
+    "pregunta": "¿Qué camino debería elegir Edward para entrar en las ruinas: arriesgarse a explorar un túnel desconocido o utilizar la entrada que ya ha conseguido abrir?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Bucear por el túnel submarino para descubrir qué secretos esconde."
+      },
+      {
+        "id": "opcB",
+        "texto": "Utilizar la entrada que abriste con pólvora para acceder al templo.",
+        "requiere": "Pólvora especial"
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.62",
+    "titulo": "El corredor",
+    "texto": "Edward consigue acceder al interior del templo y descubre un largo corredor cubierto de símbolos extraños. Las paredes están deterioradas y algunas partes del techo amenazan con derrumbarse. Los exploradores comienzan a ponerse nerviosos cuando escuchan ruidos procedentes de las profundidades. Edward sabe que deben avanzar con cuidado, pero también teme que otros buscadores del tesoro lleguen antes que ellos.",
+    "pregunta": "¿Debería Edward priorizar la seguridad de sus hombres o arriesgarse a avanzar rápidamente para conseguir el tesoro antes que sus enemigos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Avanzar lentamente con antorchas, asegurándose de proteger a los exploradores."
+      },
+      {
+        "id": "opcB",
+        "texto": "Avanzar rápidamente para llegar primero a la cámara principal."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.63",
+    "titulo": "Las estatuas",
+    "texto": "Al final del corredor, Edward encuentra una enorme sala custodiada por tres estatuas de piedra. Cada una representa a una figura diferente y sostiene un objeto que parece tener un significado ceremonial. Edward observa que sus rostros están orientados hacia distintos puntos de la habitación. Las estatuas parecen formar parte de un mecanismo diseñado para proteger los secretos del templo.",
+    "pregunta": "¿Debería Edward investigar primero el significado de las estatuas o intentar descubrir directamente el mecanismo que protege la siguiente cámara?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Examinar detenidamente los símbolos grabados en las estatuas."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar un mecanismo oculto entre las bases de las estatuas."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.64",
+    "titulo": "El mecanismo",
+    "texto": "Edward descubre que las tres estatuas están conectadas mediante un antiguo mecanismo de engranajes. En el centro de la habitación hay una plataforma con varios símbolos que coinciden con los encontrados anteriormente. Mientras Edward examina el dispositivo, uno de sus marineros advierte que algunas piezas están muy deterioradas. Un movimiento incorrecto podría provocar que toda la estructura se derrumbara.",
+    "pregunta": "¿Debería Edward dedicar tiempo a comprender el mecanismo?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Resolver el mecanismo utilizando las inscripciones antiguas.",
+        "requiere": "Inscripcion antigua"
+      },
+      {
+        "id": "opcB",
+        "texto": "Forzar los engranajes para abrir la puerta rápidamente."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.65",
+    "titulo": "La cámara secundaria",
+    "texto": "La puerta se abre y Edward entra en una cámara secundaria repleta de objetos antiguos. Hay cofres cubiertos de polvo, tablillas de piedra y documentos escritos en un idioma desconocido. Algunos objetos parecen tener un valor incalculable, mientras que otros podrían revelar información sobre el propósito de las ruinas. Edward recuerda que su principal objetivo es encontrar el mapa, pero también sabe que cualquier descubrimiento podría acercarlo al tesoro.",
+    "pregunta": "¿Debería Edward centrarse en descubrir la historia de los Precursores?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Investigar los escritos y las tablillas de piedra."
+      },
+      {
+        "id": "opcB",
+        "texto": "Registrar los cofres en busca de objetos valiosos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.66",
+    "titulo": "El guardián",
+    "texto": "Mientras Edward continúa explorando, escucha un ruido metálico procedente de un corredor lateral. De repente, aparece una figura armada que parece proteger la entrada a la siguiente cámara. Su vestimenta está deteriorada, pero lleva un arma que no se parece a ninguna que Edward haya visto antes. La figura levanta su arma y bloquea el paso de los exploradores.",
+    "pregunta": "¿Debería Edward intentar comprender las intenciones del guardián?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Intentar comunicarse con el guardián para averiguar quién es y por qué protege el templo."
+      },
+      {
+        "id": "opcB",
+        "texto": "Defenderse del guardián y avanzar por el corredor."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.67",
+    "titulo": "La herida",
+    "texto": "Durante el enfrentamiento, uno de los exploradores recibe una herida grave. El hombre cae al suelo mientras los demás intentan protegerlo. Edward observa que continuar avanzando podría poner en peligro su vida, pero también sabe que están cerca de descubrir el secreto de las ruinas. La tripulación espera que su capitán tome una decisión.",
+    "pregunta": "¿Debería Edward detener su búsqueda para proteger a uno de sus hombres?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Detener la expedición y atender personalmente al explorador herido."
+      },
+      {
+        "id": "opcB",
+        "texto": "Enviar al herido de regreso al barco con provisiones y continuar la exploración."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.68",
+    "titulo": "La placa de jade",
+    "texto": "Al entrar en una nueva habitación, Edward descubre una placa de jade incrustada en una pared. Está cubierta de símbolos similares a los encontrados en las ruinas anteriores. Al acercarse, nota que algunos de los símbolos brillan ligeramente cuando la luz de las antorchas los ilumina. Edward sospecha que la placa podría ser una pieza fundamental para acceder a las cámaras interiores.",
+    "pregunta": "¿Decidirás llevarse el amuleto de jade para utilizarlo en la expedición?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Retirar cuidadosamente la placa de jade de la pared."
+      },
+      {
+        "id": "opcB",
+        "texto": "Dibujar los símbolos y dejar la placa en su lugar."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.69",
+    "titulo": "La puerta interior",
+    "texto": "Edward llega a una enorme puerta de piedra que bloquea el acceso a la cámara principal. En el centro hay una cavidad con la misma forma que el amuleto de jade. Al examinar los bordes, también descubre un antiguo mecanismo de seguridad que parece tener relación con la llave de cobre encontrada durante la primera expedición. La tripulación espera mientras Edward busca la manera de abrirla.",
+    "pregunta": "¿Debería Edward utilizar el amuleto de jade para abrir directamente la puerta?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar el amuleto de jade, si lo conserva, para desbloquear la puerta.",
+        "requiere": "Amuleto de jade"
+      },
+      {
+        "id": "opcB",
+        "texto": "Si no tiene el amuleto, buscar el mecanismo exterior."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.70",
+    "titulo": "El segundo fragmento",
+    "texto": "Al cruzar la puerta, Edward descubre una cámara iluminada por pequeñas aberturas en el techo. En el centro hay un pedestal de piedra sobre el que descansa una pieza de un antiguo mapa. La pieza contiene símbolos que coinciden con los documentos encontrados anteriormente. Edward comprende que se trata del segundo fragmento necesario para reconstruir la ubicación del gran secreto.",
+    "pregunta": "¿Debería Edward llevarse el segundo fragmento para acercarse al tesoro?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Tomar el fragmento del pedestal y guardarlo cuidadosamente."
+      },
+      {
+        "id": "opcB",
+        "texto": "Copiar los símbolos del mapa sin retirar la pieza."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.71",
+    "titulo": "La cámara del eco",
+    "texto": "Después de descubrir el fragmento, Edward escucha un sonido extraño que parece repetirse por toda la habitación. Al golpear ligeramente una de las paredes, descubre que el sonido es diferente en una sección de piedra. La tripulación sospecha que detrás de ella podría existir otra habitación. Sin embargo, también han encontrado un túnel que parece conducir directamente hacia el exterior.",
+    "pregunta": "¿Debería Edward continuar investigando los misterios del templo?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Investigar el sonido y buscar una abertura oculta en la pared."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar una salida inmediata para regresar al barco."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.72",
+    "titulo": "El diario antiguo",
+    "texto": "En la habitación secreta, Edward encuentra un diario cubierto de polvo. Sus páginas pertenecieron a un explorador que visitó las ruinas muchos años atrás. El diario describe un objeto llamado Corazón de Ébano y menciona que los Templarios llevan décadas intentando encontrarlo. También contiene advertencias sobre el peligro de utilizar su poder.",
+    "pregunta": "¿Debería Edward conocer toda la historia del Corazón de Ébano?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Leer el diario completo para comprender el origen del Corazón de Ébano."
+      },
+      {
+        "id": "opcB",
+        "texto": "Arrancar las páginas que contienen información sobre el tesoro y guardarlas."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.73",
+    "titulo": "La advertencia",
+    "texto": "Al continuar leyendo el diario, Edward encuentra una advertencia escrita con letras más grandes que el resto del texto. El antiguo explorador explica que el Corazón de Ébano no es un simple tesoro, sino un dispositivo capaz de revelar secretos de personas situadas a grandes distancias. También advierte que utilizarlo sin comprender sus mecanismos podría poner en peligro a miles de personas.",
+    "pregunta": "¿Debería Edward detenerse a investigar los peligros del artefacto?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Investigar por qué el artefacto representa una amenaza y buscar más información sobre sus capacidades."
+      },
+      {
+        "id": "opcB",
+        "texto": "Ignorar la advertencia y continuar buscando el artefacto."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.74",
+    "titulo": "La expedición desaparecida",
+    "texto": "Al abandonar la habitación, Edward encuentra restos de un campamento situado cerca de una antigua salida. Hay armas oxidadas, herramientas rotas y pertenencias personales esparcidas por el suelo. Todo indica que una expedición anterior intentó llegar a la cámara principal, pero ninguno de sus miembros consiguió regresar. Edward comienza a sospechar que el templo esconde peligros mucho mayores de lo que imaginaba.",
+    "pregunta": "¿Debería Edward aprovechar los recursos abandonados por la expedición?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Recuperar las pertenencias de la expedición para buscar objetos que puedan resultar útiles."
+      },
+      {
+        "id": "opcB",
+        "texto": "Investigar las causas de la desaparición."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.75",
+    "titulo": "La ruta oculta",
+    "texto": "Edward descubre que el siguiente corredor está protegido por trampas y mecanismos antiguos. En las paredes aparecen marcas que parecen indicar diferentes caminos, pero no todas conducen al mismo lugar. El diario de la expedición anterior podría contener información para atravesar la zona sin activar las defensas.",
+    "pregunta": "¿Debería Edward confiar en los conocimientos de la expedición anterior?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar el diario de la tripulación, para localizar una ruta segura",
+        "requiere": "Diario de la tripulación"
+      },
+      {
+        "id": "opcB",
+        "texto": "Si no tiene el diario, seguir las marcas de las paredes."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.76",
+    "titulo": "El tesoro abandonado",
+    "texto": "Al superar las trampas, Edward encuentra una cámara llena de monedas, joyas y objetos antiguos. La riqueza acumulada podría financiar la reconstrucción del barco y permitir nuevas expediciones por el Caribe. Algunos miembros de la tripulación proponen repartir el tesoro entre todos, mientras que otros creen que debería reservarse para financiar la búsqueda del Corazón de Ébano.",
+    "pregunta": "¿Debería Edward repartir las riquezas entre sus compañeros?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Compartir el tesoro con los exploradores y la tripulación."
+      },
+      {
+        "id": "opcB",
+        "texto": "Reservar el tesoro para financiar futuras expediciones."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.77",
+    "titulo": "El barco desconocido",
+    "texto": "Mientras la tripulación se prepara para abandonar la isla, un vigía anuncia la llegada de un barco desconocido. La embarcación se aproxima lentamente y lleva una bandera que Edward no reconoce. Sus movimientos parecen demasiado precisos para tratarse de un simple barco mercante. Edward ordena mantener la vigilancia mientras intenta descubrir las intenciones de sus ocupantes.",
+    "pregunta": "¿Debería Edward intentar establecer una relación pacífica con los desconocidos",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Enviar una señal de paz para intentar establecer contacto con el barco."
+      },
+      {
+        "id": "opcB",
+        "texto": "Preparar los cañones y colocar a la tripulación en posiciones defensivas."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.78",
+    "titulo": "El capitán enemigo",
+    "texto": "El capitán del barco desconocido finalmente se presenta. Afirma trabajar para los Templarios, pero asegura que no comparte todos sus ideales. Explica que conoce la existencia del Corazón de Ébano y que lleva tiempo siguiendo los movimientos de Edward. También ofrece información sobre las fuerzas que buscan controlar el artefacto.",
+    "pregunta": "¿Debería Edward escuchar a un enemigo que podría convertirse en un aliado",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Escuchar su propuesta de alianza y descubrir qué información posee."
+      },
+      {
+        "id": "opcB",
+        "texto": "Rechazar su propuesta y defender el barco ante cualquier amenaza."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.79",
+    "titulo": "La información",
+    "texto": "El capitán revela que el segundo fragmento del mapa no es suficiente para encontrar el Corazón de Ébano. Según sus informaciones, una persona que vive en Nassau conoce el paradero del último fragmento. También afirma que los Templarios han enviado agentes para encontrarlo antes que Edward.",
+    "pregunta": "¿Debería Edward confiar en el intercambio de información para conseguir un aliado?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Intercambiar información con el capitán para descubrir quién conoce la ubicación del último fragmento."
+      },
+      {
+        "id": "opcB",
+        "texto": "Exigir que entregue todos sus documentos y registros antes de permitirle marcharse."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.80",
+    "titulo": "La retirada",
+    "texto": "Tras el encuentro, Edward reúne a su tripulación para decidir el siguiente movimiento. Algunos marineros quieren regresar a Nassau para reparar el barco y preparar una nueva expedición. Otros creen que deberían aprovechar las pistas recién obtenidas y continuar navegando antes de que los Templarios encuentren el último fragmento.",
+    "pregunta": "¿Debería Edward regresar a Nassau para preparar una expedición segura?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Regresar a Nassau para reparar el barco, reunir provisiones y preparar la siguiente expedición."
+      },
+      {
+        "id": "opcB",
+        "texto": "Continuar directamente hacia la isla señalada por el capitán."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.81",
+    "titulo": "El mapa completo",
+    "texto": "Una vez que Edward reúne sus documentos, comienza a comparar los fragmentos encontrados durante las expediciones. Los símbolos parecen formar parte de un mapa mucho más grande que señala una ubicación desconocida. Sin embargo, las piezas están incompletas y algunas marcas resultan difíciles de interpretar. Edward sabe que reconstruir el mapa será fundamental para encontrar el Corazón de Ébano.",
+    "pregunta": "¿Debería Edward confiar en los fragmentos originales para reconstruir la ubicación exacta?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Unir los fragmentos que posee.",
+        "requiere": "Fragmento del mapa 2"
+      },
+      {
+        "id": "opcB",
+        "texto": "Si le falta algún fragmento, contratar a un cartógrafo para reconstruir las coordenadas."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.82",
+    "titulo": "La ubicación",
+    "texto": "El mapa señala una región alejada de las rutas comerciales habituales. Las coordenadas indican que el destino se encuentra cerca de un conjunto de islas rodeadas por arrecifes y aguas peligrosas. Edward debe decidir si sigue las indicaciones exactas del mapa o si utiliza las referencias aproximadas para encontrar una ruta alternativa.",
+    "pregunta": "¿Debería Edward confiar en las coordenadas exactas del mapa?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Seguir las coordenadas exactas",
+        "requiere": "Fragmento del mapa 2"
+      },
+      {
+        "id": "opcB",
+        "texto": "Seguir las referencias aproximadas y explorar las islas cercanas."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.83",
+    "titulo": "El encuentro",
+    "texto": "Durante la navegación, Edward descubre una pequeña embarcación cerca de una isla. Su único ocupante es un explorador que parece conocer perfectamente la región. Cuando Edward se acerca, el hombre asegura haber visitado las ruinas donde se encuentra el último fragmento. También advierte que los Templarios han establecido un campamento en las proximidades.",
+    "pregunta": "¿Debería Edward incorporar al explorador a su tripulación y confiar en sus conocimientos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Ofrecerle formar parte de la expedición como aliado y guía."
+      },
+      {
+        "id": "opcB",
+        "texto": "Pagarle para que revele el camino y entregue toda la información que posee."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.84",
+    "titulo": "La advertencia del explorador",
+    "texto": "Antes de continuar, el explorador explica que el camino hacia las ruinas está vigilado por los Templarios. Afirma que los soldados buscan capturar a cualquiera que conozca la ubicación del Corazón de Ébano. También advierte que el acceso principal está protegido y que existe una ruta secundaria entre las montañas. Edward comprende que una decisión equivocada podría alertar a sus enemigos.",
+    "pregunta": "¿Debería Edward confiar en la experiencia del explorador?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Escuchar sus advertencias y estudiar cuidadosamente las posibles rutas."
+      },
+      {
+        "id": "opcB",
+        "texto": "Ignorar sus advertencias y acelerar el viaje para llegar antes que los Templarios."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.85",
+    "titulo": "El campamento templario",
+    "texto": "Al acercarse a las ruinas, Edward descubre un campamento militar instalado junto a un antiguo camino de piedra. Los soldados transportan cajas, documentos y armas hacia una estructura situada en el interior de la isla. Edward sospecha que los Templarios conocen la existencia del último fragmento y que podrían estar muy cerca de encontrarlo.",
+    "pregunta": "¿Debería Edward infiltrarse silenciosamente para descubrir los planes enemigos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Infiltrarse en el campamento para obtener información sin alertar a los soldados."
+      },
+      {
+        "id": "opcB",
+        "texto": "Atacar desde el exterior para abrirse paso entre los soldados."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.86",
+    "titulo": "Los documentos robados",
+    "texto": "Dentro del campamento, Edward encuentra una tienda donde se almacenan varios documentos. Algunos contienen registros de movimientos militares, mientras que otros parecen describir investigaciones relacionadas con el Corazón de Ébano. Entre los papeles aparece una referencia a una cámara oculta situada bajo las ruinas.",
+    "pregunta": "¿Debería Edward concentrarse en encontrar la ubicación del artefacto?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscar referencias relacionadas con el Corazón de Ébano."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar los nombres de los colaboradores que trabajan para los Templarios."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.87",
+    "titulo": "El interrogatorio",
+    "texto": "Mientras intenta abandonar el campamento, Edward encuentra a un soldado que ha quedado separado del resto de sus compañeros. El prisionero asegura conocer la ubicación de la entrada principal a las ruinas, pero teme que los Templarios lo castiguen si revela información. Edward comprende que podría ser una oportunidad para descubrir cómo acceder a la cámara.",
+    "pregunta": "¿Debería Edward ofrecer protección al prisionero para conseguir su colaboración?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Negociar con el prisionero y ofrecerle protección a cambio de su colaboración."
+      },
+      {
+        "id": "opcB",
+        "texto": "Interrogarlo para descubrir la ubicación de la entrada principal."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.88",
+    "titulo": "La entrada principal",
+    "texto": "Edward llega hasta las ruinas señaladas por el prisionero. Frente a él aparece una enorme estructura de piedra cubierta por símbolos templarios y antiguos grabados. El explorador advierte que la entrada principal podría estar vigilada, mientras que el mapa aproximado muestra una posible abertura lateral entre las rocas.",
+    "pregunta": "¿Debería Edward confiar en la información del prisionero para entrar directamente?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar la información del prisionero para acceder por la entrada principal."
+      },
+      {
+        "id": "opcB",
+        "texto": "Utilizar el mapa aproximado para encontrar una entrada lateral."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.89",
+    "titulo": "El altar",
+    "texto": "Tras atravesar las ruinas, Edward llega a una enorme cámara subterránea. En el centro encuentra un altar construido con un material desconocido. Sobre él descansa un objeto oscuro rodeado de extraños símbolos luminosos. Edward reconoce inmediatamente que se trata del Corazón de Ébano. La tripulación permanece en silencio mientras el capitán se acerca lentamente al artefacto.",
+    "pregunta": "¿Debería Edward estudiar el artefacto antes de?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Examinar el Corazón de Ébano sin tocarlo para comprender su funcionamiento."
+      },
+      {
+        "id": "opcB",
+        "texto": "Intentar retirar el Corazón de Ébano del altar para llevárselo inmediatamente."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 3.90",
+    "titulo": "La primera revelación",
+    "texto": "Mientras Edward observa el Corazón de Ébano, el mecanismo del altar comienza a activarse. Una luz intensa ilumina las paredes y aparecen imágenes de personas, ciudades y acontecimientos que suceden a miles de kilómetros de distancia. Edward comprende que el artefacto permite acceder a información sobre individuos de cualquier parte del mundo. No se trata de un simple tesoro, sino de una tecnología capaz de cambiar el destino de los imperios. Sus pensamientos se dirigen inmediatamente a los Templarios y a lo que podrían hacer con semejante poder.",
+    "pregunta": "¿Debería Edward considerar el Corazón de Ébano una amenaza para la humanidad?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Considerar el Corazón de Ébano una amenaza y comprender que debe impedir que caiga en manos equivocadas."
+      },
+      {
+        "id": "opcB",
+        "texto": "Considerar el Corazón de Ébano una oportunidad para obtener un poder que ningún pirata ha poseído jamás."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.91",
+    "titulo": "El regreso",
+    "texto": "Después de descubrir el verdadero poder del Corazón de Ébano, Edward ordena regresar a Nassau. Durante el viaje, los marineros comienzan a hablar sobre lo ocurrido en las ruinas. Algunos consideran que han encontrado el mayor tesoro de la historia, mientras que otros temen que los Templarios los persigan para arrebatárselo. Edward comprende que revelar toda la verdad podría provocar miedo y desconfianza entre sus hombres.",
+    "pregunta": "¿Debería Edward compartir el descubrimiento con sus hombres y confiar en ellos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Mostrar el fragmento y explicar a la tripulación lo que han descubierto."
+      },
+      {
+        "id": "opcB",
+        "texto": "Mantener en secreto la existencia del Corazón de Ébano y ocultar sus verdaderas capacidades."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.92",
+    "titulo": "La discusión",
+    "texto": "Al llegar a Nassau, varios marineros se reúnen en la cubierta para discutir las decisiones de Edward. Algunos creen que el capitán está poniendo en peligro sus vidas por perseguir un objeto desconocido. Otros consideran que el Corazón de Ébano podría proporcionarles riquezas suficientes para abandonar la piratería. La discusión comienza a subir de tono y Edward debe intervenir antes de que se convierta en una pelea.",
+    "pregunta": "¿Debería Edward escuchar las preocupaciones de sus marineros?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Escuchar las preocupaciones de los marineros y permitir que expresen sus opiniones."
+      },
+      {
+        "id": "opcB",
+        "texto": "Recordarles que él es el capitán y que sus órdenes deben cumplirse."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.93",
+    "titulo": "La propuesta de alianza",
+    "texto": "Mientras Edward se encuentra en una taberna de Nassau, recibe dos mensajes diferentes. El primero procede de un representante de la Hermandad de los Asesinos, que quiere conocer los detalles del descubrimiento. El segundo llega de varios capitanes piratas interesados en utilizar el Corazón de Ébano para proteger sus territorios y ampliar su influencia. Edward comprende que ambas facciones podrían convertirse en aliados importantes.",
+    "pregunta": "¿Debería Edward acercarse a la Hermandad de los Asesinos para proteger el conocimiento del artefacto?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscar el apoyo de los Asesinos para investigar el artefacto y evitar que los Templarios se apoderen de él."
+      },
+      {
+        "id": "opcB",
+        "texto": "Negociar con los capitanes piratas de Nassau para conseguir barcos, armas y hombres."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.94",
+    "titulo": "El mensajero",
+    "texto": "Edward decide que necesita establecer contacto con una de las facciones antes de continuar su investigación. Para ello, busca a un mensajero de confianza que pueda viajar sin levantar sospechas. El hombre le advierte que los Templarios tienen informantes repartidos por todo Nassau y que cualquier mensaje podría terminar en manos equivocadas.",
+    "pregunta": "¿Debería Edward contactar primero con los Asesinos para conseguir conocimientos sobre el artefacto?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Enviar un mensaje a la Hermandad de los Asesinos solicitando una reunión secreta."
+      },
+      {
+        "id": "opcB",
+        "texto": "Enviar un mensaje a los principales capitanes piratas para convocar una reunión en Nassau."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.95",
+    "titulo": "El encuentro",
+    "texto": "El mensajero regresa con una respuesta. Los representantes de la facción elegida aceptan reunirse con Edward, aunque exigen que el encuentro se realice en un lugar discreto. Edward se prepara para acudir acompañado de algunos hombres de confianza. Antes de partir, comprende que las personas que encontrará podrían influir decisivamente en el futuro de su expedición.",
+    "pregunta": "¿Debería Edward reunirse con los Asesinos para conocer sus investigaciones?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Reunirse con el representante de los Asesinos en una antigua guarida situada a las afueras de Nassau."
+      },
+      {
+        "id": "opcB",
+        "texto": "Reunirse con los capitanes piratas en una taberna cercana al puerto."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.96",
+    "titulo": "La petición",
+    "texto": "Durante la reunión, el representante de los Asesinos explica que el Corazón de Ébano pertenece a una tecnología antigua que nunca debería utilizarse para controlar a las personas. Solicita que Edward entregue temporalmente el artefacto para que la Hermandad pueda estudiarlo y encontrar una manera de impedir que los Templarios lo utilicen. Edward comprende que aceptar podría significar perder el control sobre su descubrimiento.",
+    "pregunta": "¿Debería Edward confiar en los Asesinos y entregarles temporalmente el artefacto?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Entregar temporalmente el Corazón de Ébano a los Asesinos para que investiguen su funcionamiento. "
+      },
+      {
+        "id": "opcB",
+        "texto": "Negarse a entregar el artefacto y conservarlo bajo su propia protección."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.97",
+    "titulo": "La propuesta pirata",
+    "texto": "Después de conocer la situación, varios capitanes piratas se acercan a Edward con una propuesta. Le ofrecen barcos, hombres y recursos para proteger el Corazón de Ébano a cambio de compartir las riquezas que puedan conseguir. Sin embargo, algunos de ellos quieren que Edward se convierta en el líder de una nueva alianza pirata y que todas las decisiones pasen por sus manos.",
+    "pregunta": "¿Debería Edward construir una alianza basada en el reparto de riquezas?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Compartir el tesoro y los beneficios con los capitanes a cambio de su protección."
+      },
+      {
+        "id": "opcB",
+        "texto": "Exigir que los capitanes acepten su autoridad y obedezcan sus órdenes."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.98",
+    "titulo": "El motín",
+    "texto": "Durante los días siguientes, la tensión dentro del barco aumenta. Algunos marineros creen que Edward está utilizando a la tripulación para conseguir poder y riquezas, mientras que otros consideran que las alianzas con los Asesinos y los piratas podrían terminar involucrándolos en una guerra. Una noche, varios hombres se reúnen en cubierta y comienzan a cuestionar públicamente las decisiones del capitán.",
+    "pregunta": "¿Debería Edward resolver el conflicto mediante el diálogo?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Escuchar a los marineros y negociar una solución que permita mantener unida la tripulación."
+      },
+      {
+        "id": "opcB",
+        "texto": "Castigar públicamente a los responsables de desafiar su autoridad."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.99",
+    "titulo": "El mapa robado",
+    "texto": "Poco después del conflicto, Edward descubre que uno de los marineros ha robado una copia de las coordenadas relacionadas con el Corazón de Ébano. El ladrón ha escapado del barco y parece haber entregado la información a un desconocido en el puerto. Edward sospecha que alguien está pagando a los miembros de su tripulación para obtener los secretos de la expedición.",
+    "pregunta": "¿Debería Edward recuperar inmediatamente el mapa robado?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Perseguir al marinero y recuperar inmediatamente el documento robado."
+      },
+      {
+        "id": "opcB",
+        "texto": "Permitir que el marinero escape y seguirlo discretamente para descubrir quién está comprando la información."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.100",
+    "titulo": "El comprador",
+    "texto": "Edward consigue localizar al hombre que recibió las coordenadas. Se trata de un comerciante que mantiene relaciones con varios agentes templarios. En su establecimiento encuentra documentos que demuestran que lleva meses comprando información sobre los movimientos de los piratas. El comerciante intenta escapar cuando descubre que Edward conoce sus actividades.",
+    "pregunta": "¿Debería Edward investigar la red de espionaje para descubrir hasta dónde llega la influencia templaria?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Identificar al comprador y revisar sus documentos para descubrir la red templaria."
+      },
+      {
+        "id": "opcB",
+        "texto": "Recuperar el dinero que el comerciante pagó por las coordenadas y quedarse con sus riquezas."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.101",
+    "titulo": "La emboscada",
+    "texto": "Cuando Edward regresa al barco, descubre que varios soldados templarios han preparado una emboscada cerca del puerto. Sus aliados están rodeados y la tripulación intenta abrirse paso entre los atacantes. Durante el enfrentamiento, Edward observa que algunos soldados se dirigen hacia el lugar donde guarda el Corazón de Ébano.",
+    "pregunta": "¿Debería Edward priorizar la seguridad de sus aliados?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Defender a sus aliados y organizar la retirada de los marineros que están en peligro."
+      },
+      {
+        "id": "opcB",
+        "texto": "Concentrar sus esfuerzos en recuperar el Corazón de Ébano y evitar que los enemigos se apoderen de él."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.102",
+    "titulo": "La pérdida",
+    "texto": "Después de la emboscada, Edward reúne a los supervivientes y descubre que uno de sus aliados ha desaparecido. Nadie sabe si fue capturado por los Templarios o si consiguió escapar durante el combate. Algunos marineros afirman haber escuchado disparos cerca de los almacenes del puerto. Edward comprende que podría tratarse de una trampa, pero también sabe que abandonar a un compañero podría destruir la confianza de sus hombres.",
+    "pregunta": "¿Debería Edward arriesgarse a buscar al aliado desaparecido?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Organizar una búsqueda para encontrar al aliado desaparecido."
+      },
+      {
+        "id": "opcB",
+        "texto": "Continuar con la misión y evitar perder más tiempo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.103",
+    "titulo": "El rescate",
+    "texto": "Siguiendo las pistas encontradas cerca de los almacenes, Edward descubre que su aliado está retenido en una antigua fortificación. Los Templarios pretenden utilizarlo para conseguir información sobre el Corazón de Ébano. Edward se acerca al lugar y observa que los guardias están preparados para cualquier intento de rescate.",
+    "pregunta": "¿Debería Edward arriesgarse a rescatar directamente a su aliado?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Organizar un rescate para liberar personalmente al aliado."
+      },
+      {
+        "id": "opcB",
+        "texto": "Negociar con los Templarios la liberación del prisionero a cambio de información sobre la expedición."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.104",
+    "titulo": "La traición confirmada",
+    "texto": "Tras regresar al barco, Edward descubre pruebas que relacionan al marinero acusado anteriormente con los agentes templarios. El hombre asegura que fue obligado a colaborar porque los enemigos amenazaron a su familia. Afirma que puede entregar documentos que demuestran la existencia de una operación secreta contra Nassau. La tripulación exige que Edward tome una decisión.",
+    "pregunta": "¿Debería Edward perdonar al marinero si demuestra que actuó bajo amenazas?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Perdonar al traidor si entrega las pruebas y explica todo lo que sabe."
+      },
+      {
+        "id": "opcB",
+        "texto": "Expulsarlo definitivamente del barco y prohibirle regresar."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.105",
+    "titulo": "La carta del comandante",
+    "texto": "Entre los documentos recuperados aparece una carta relacionada con el comandante templario que dirigió las operaciones contra Edward. La carta está escrita mediante un código que parece coincidir con el utilizado en los mensajes encontrados durante la primera expedición. Edward sospecha que contiene información sobre un ataque contra Nassau y sobre el verdadero propósito de los Templarios.",
+    "pregunta": "¿Debería Edward intentar descifrar personalmente los documentos para conocer toda la operación templaria?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar la carta cifrada, si la conserva, para descifrar el mensaje.",
+        "requiere": "Carta cifrada"
+      },
+      {
+        "id": "opcB",
+        "texto": "Si no tiene la carta cifrada, recurrir al informante de Nassau para obtener información sobre los planes enemigos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.106",
+    "titulo": "La operación",
+    "texto": "Edward descubre que los Templarios están preparando una operación secreta que podría debilitar a los piratas de Nassau. Sus barcos transportan suministros y documentos hacia una fortaleza cercana. Según la información obtenida, la operación está dirigida por un comandante que pretende establecer el control templario sobre las rutas comerciales.",
+    "pregunta": "¿Debería Edward atacar los recursos enemigos para detener sus operaciones inmediatamente?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Sabotear los suministros enemigos para impedir que puedan continuar sus operaciones."
+      },
+      {
+        "id": "opcB",
+        "texto": "Robar los planos de la operación para descubrir todos los objetivos de los Templarios."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.107",
+    "titulo": "El almacén de armas",
+    "texto": "Siguiendo las pistas de los documentos, Edward llega a un almacén utilizado por los Templarios. Dentro encuentra barriles de pólvora, armas y varias personas encadenadas que trabajan bajo vigilancia. Los prisioneros aseguran que fueron capturados durante diferentes ataques a barcos mercantes. Edward comprende que tiene la oportunidad de debilitar al enemigo, pero también de liberar a personas inocentes.",
+    "pregunta": "¿Debería Edward aprovechar los recursos militares del almacén para fortalecer su barco?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Recuperar la pólvora almacenada para reforzar el armamento de su barco."
+      },
+      {
+        "id": "opcB",
+        "texto": "Liberar a los trabajadores prisioneros y ayudarlos a escapar del almacén."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.108",
+    "titulo": "El documento",
+    "texto": "Entre los objetos del almacén, Edward encuentra unos planos que describen las operaciones de los Templarios. Los documentos contienen información sobre sus rutas, sus contactos y las próximas expediciones relacionadas con el Corazón de Ébano. Uno de los símbolos parece indicar que existe una conexión directa entre el comandante enemigo y el Observatorio.",
+    "pregunta": "¿Debería Edward estudiar personalmente los documentos para mantener el control de la información?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Leer cuidadosamente los planos para descubrir el funcionamiento de la operación."
+      },
+      {
+        "id": "opcB",
+        "texto": "Entregar los documentos a los representantes de los Asesinos para que investiguen su contenido."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.109",
+    "titulo": "La amenaza",
+    "texto": "Un mensajero llega al barco con una noticia preocupante: el comandante templario ha enviado una advertencia a los habitantes de Nassau. Si los piratas no entregan la información relacionada con el Corazón de Ébano, la ciudad será atacada. Edward comprende que los enemigos ya no buscan únicamente el artefacto, sino que pretenden utilizar a los habitantes como medio de presión.",
+    "pregunta": "¿Debería Edward concentrarse en proteger a los habitantes de Nassau?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Advertir a los habitantes de Nassau y organizar su evacuación en caso de ataque."
+      },
+      {
+        "id": "opcB",
+        "texto": "Preparar una defensa pirata y reunir a los capitanes para proteger la ciudad."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.110",
+    "titulo": "La defensa",
+    "texto": "Mientras los piratas preparan sus posiciones, Edward recibe información sobre el paradero del comandante responsable de la amenaza. El hombre se encuentra en una fortificación cercana y podría estar organizando el ataque contra Nassau. Algunos aliados consideran que eliminar esa amenaza es la mejor manera de proteger la ciudad, mientras que otros creen que abandonar las defensas sería demasiado peligroso.",
+    "pregunta": "¿Debería Edward permanecer en Nassau para proteger a sus habitantes?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Proteger el puerto y organizar la defensa junto a los capitanes piratas."
+      },
+      {
+        "id": "opcB",
+        "texto": "Perseguir al comandante antes de que pueda iniciar el ataque."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.111",
+    "titulo": "El comandante capturado",
+    "texto": "Durante una operación contra los Templarios, Edward consigue capturar al comandante responsable de las amenazas. El prisionero lleva documentos relacionados con las actividades de la organización y parece conocer la ubicación de varios centros de investigación. Sin embargo, se niega a colaborar y afirma que sus superiores nunca permitirán que Edward descubra el verdadero propósito del Observatorio.",
+    "pregunta": "¿Debería Edward utilizar al comandante para liberar a sus compañeros",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Ofrecerle un intercambio de prisioneros para conseguir la liberación de algunos aliados capturados."
+      },
+      {
+        "id": "opcB",
+        "texto": "Exigirle información sobre el Observatorio y los planes de los líderes templarios."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.112",
+    "titulo": "El secreto del comandante",
+    "texto": "Después de varias horas de conversación, el comandante revela que los Templarios están buscando un acceso secreto al Observatorio. Explica que la instalación contiene registros capaces de revelar información sobre los principales líderes del mundo. También asegura que el Corazón de Ébano es una pieza fundamental para activar su sistema principal.",
+    "pregunta": "¿Debería Edward centrarse en localizar la entrada del Observatorio?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Preguntar por la ubicación del último acceso al Observatorio."
+      },
+      {
+        "id": "opcB",
+        "texto": "Preguntar por los líderes templarios y descubrir quién está detrás de toda la operación."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.113",
+    "titulo": "El precio de la información",
+    "texto": "El comandante asegura que puede proporcionar más detalles, pero exige algo a cambio. Explica que no está dispuesto a entregar todos sus secretos gratuitamente y que su vida podría correr peligro si colabora con Edward. El capitán debe decidir si utiliza sus recursos para obtener la información o si intenta conseguirla mediante un acuerdo.",
+    "pregunta": "¿Debería Edward pagar por la información y asegurarse de obtenerla inmediatamente?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Pagarle con monedas para que revele los detalles de la ubicación."
+      },
+      {
+        "id": "opcB",
+        "texto": "Ofrecerle libertad a cambio de su colaboración y de información sobre los Templarios."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.114",
+    "titulo": "La pista definitiva",
+    "texto": "Gracias a la información obtenida, Edward descubre una ubicación que podría contener documentos relacionados con el Observatorio. Sin embargo, también encuentra referencias a varios líderes templarios que parecen estar preparando una nueva operación. Sus aliados le advierten que actuar sin conocer todas las conexiones podría llevarlo directamente a una emboscada.",
+    "pregunta": "¿Debería Edward aprovechar la pista para acercarse al Observatorio?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Registrar la ubicación indicada por el comandante para encontrar pruebas sobre el Observatorio."
+      },
+      {
+        "id": "opcB",
+        "texto": "Investigar primero a los líderes templarios para conocer sus verdaderos objetivos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.115",
+    "titulo": "La cámara del capitán",
+    "texto": "Edward llega a una antigua residencia utilizada por el comandante. En su interior encuentra una habitación privada llena de documentos, cartas y objetos personales. La estancia parece haber sido utilizada para organizar operaciones secretas durante años. Edward comienza a registrar los muebles y descubre que algunos contienen compartimentos ocultos.",
+    "pregunta": "¿Debería Edward concentrarse en encontrar documentos sobre el artefacto?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscar documentos relacionados con el Corazón de Ébano y el Observatorio."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar cartas personales y comunicaciones con sus aliados."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.116",
+    "titulo": "La llave de la cámara",
+    "texto": "Al registrar la habitación, Edward encuentra un cofre cerrado que parece contener los documentos más importantes del comandante. El cierre es antiguo y tiene un mecanismo similar al de algunos cofres encontrados durante sus expediciones. Edward recuerda la llave de cobre que consiguió en la isla desconocida, aunque no sabe si todavía la conserva.",
+    "pregunta": "¿Debería Edward utilizar la llave de cobre para abrir el cofre?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar la llave de cobre, para abrir el cofre y recuperar su contenido.",
+        "requiere": "Llave de cobre"
+      },
+      {
+        "id": "opcB",
+        "texto": "Si no tiene la llave, contratar a un cerrajero para abrir el cofre."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.117",
+    "titulo": "Los documentos",
+    "texto": "Dentro del cofre, Edward encuentra varios documentos que revelan los planes de los Templarios. Entre ellos hay unos planos detallados de una instalación situada en una isla remota. También aparece una lista con los nombres de varios comerciantes, soldados y piratas que colaboran secretamente con la organización. Edward comprende que ambos documentos podrían ser importantes para la guerra que se aproxima.",
+    "pregunta": "¿Debería Edward priorizar los planos del Observatorio para encontrar el lugar donde se encuentra el secreto?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Obtener los planos del Observatorio para descubrir cómo llegar hasta la instalación."
+      },
+      {
+        "id": "opcB",
+        "texto": "Obtener la lista de colaboradores templarios para identificar a sus agentes en el Caribe."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.118",
+    "titulo": "La decisión del capitán",
+    "texto": "Edward regresa al barco con los documentos recuperados. Sus aliados le aconsejan que comparta la información con la Hermandad de los Asesinos, ya que podrían ayudarlo a comprender el funcionamiento del Observatorio. Sin embargo, algunos piratas consideran que los documentos tienen un enorme valor y que podrían utilizarse para negociar con otras facciones.",
+    "pregunta": "¿Debería Edward compartir sus descubrimientos con los Asesinos para conseguir su ayuda",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Compartir los documentos con la Hermandad para que investigue los secretos del Observatorio."
+      },
+      {
+        "id": "opcB",
+        "texto": "Guardar los documentos y utilizarlos como moneda de cambio en futuras negociaciones."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.119",
+    "titulo": "La partida",
+    "texto": "Con los preparativos casi terminados, Edward reúne a sus hombres y anuncia que la siguiente expedición tendrá como destino el Observatorio. Los documentos indican que la instalación se encuentra en una región protegida por las fuerzas templarias. Algunos aliados proponen partir inmediatamente, mientras que otros creen que deberían reunir más barcos antes de enfrentarse a una organización tan poderosa.",
+    "pregunta": "¿Debería Edward partir inmediatamente para evitar que los Templarios se adelanten?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Navegar directamente hacia el Observatorio para aprovechar la información obtenida."
+      },
+      {
+        "id": "opcB",
+        "texto": "Reunir más barcos y tripulación antes de partir."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 4.120",
+    "titulo": "El horizonte",
+    "texto": "La tripulación se prepara finalmente para abandonar Nassau. Desde la cubierta del Jackdaw, Edward observa cómo la ciudad desaparece lentamente en el horizonte. Sabe que el Observatorio guarda secretos capaces de cambiar el destino del Caribe y que los Templarios harán todo lo posible para impedir que llegue hasta él. El navegante presenta dos rutas posibles: una más corta, pero peligrosa, y otra más larga que atraviesa aguas conocidas.",
+    "pregunta": "¿Debería Edward arriesgar el Jackdaw siguiendo la ruta más corta para llegar antes al Observatorio?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Seguir la ruta más corta para llegar cuanto antes al Observatorio."
+      },
+      {
+        "id": "opcB",
+        "texto": "Seguir una ruta más segura para conservar las provisiones y proteger a la tripulación."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.121",
+    "titulo": "La isla de los naufragios",
+    "texto": "Al llegar a la isla, Edward observa numerosos barcos destruidos contra los arrecifes. Algunos parecen llevar años abandonados, mientras que otros muestran señales de haber sido atacados recientemente. La tripulación sospecha que los Templarios han estado buscando algo en ese lugar.",
+    "pregunta": "¿Consideras que explorar los barcos hundidos es la mejor manera de descubrir qué ocurrió en la isla?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Explorar los barcos hundidos."
+      },
+      {
+        "id": "opcB",
+        "texto": "Explorar la playa."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.122",
+    "titulo": "Los sobrevivientes",
+    "texto": "Los supervivientes explican que su barco fue atacado por una embarcación templaria. Durante el ataque, los soldados buscaban una caja que pertenecía a un explorador desaparecido. Los hombres están agotados y temen que los enemigos regresen.",
+    "pregunta": "¿Piensas que Edward debe arriesgar recursos y tiempo para salvar a personas que apenas conoce?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Rescatarlos y llevarlos a Nassau."
+      },
+      {
+        "id": "opcB",
+        "texto": "Preguntarles por los Templarios."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.123",
+    "titulo": "El barco hundido",
+    "texto": "Mientras continúa explorando la costa, Edward encuentra un barco mercante hundido. En su interior parece haber una caja protegida por varios compartimentos metálicos. La tripulación cree que podría contener instrumentos utilizados por los antiguos exploradores.",
+    "pregunta": "¿Arriesgarías tu vida bajo el agua por recuperar un objeto cuyo contenido desconoces?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Bucear y recuperar una caja."
+      },
+      {
+        "id": "opcB",
+        "texto": "Registrar los restos desde la superficie."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.124",
+    "titulo": "La caja",
+    "texto": "Edward lleva la caja a bordo del Jackdaw. Al examinarla, descubre que contiene varios compartimentos y un mecanismo antiguo. Los objetos que guarda podrían ayudar a abrir algunas de las estructuras del Observatorio.",
+    "pregunta": "¿Consideras que recuperar herramientas antiguas es más importante que conservar intactos los objetos históricos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Abrirla y recuperar sus instrumentos."
+      },
+      {
+        "id": "opcB",
+        "texto": "Entregarla a los sobrevivientes."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.125",
+    "titulo": "La tormenta tropical",
+    "texto": "Mientras el Jackdaw abandona la isla, el cielo comienza a oscurecerse. Una enorme tormenta tropical se aproxima desde el horizonte. Las olas golpean el casco y los marineros advierten que continuar navegando podría destruir el barco.",
+    "pregunta": "¿Piensas que un capitán debe priorizar la seguridad de su tripulación, aunque eso retrase sus objetivos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscar refugio en una bahía."
+      },
+      {
+        "id": "opcB",
+        "texto": "Navegar a través de la tormenta."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.126",
+    "titulo": "El daño del barco",
+    "texto": "Después de atravesar la tormenta, Edward descubre que varios elementos del Jackdaw han quedado dañados. Los mástiles presentan grietas y algunos cañones necesitan reparaciones. La tripulación dispone de recursos limitados y debe decidir qué reparar primero.",
+    "pregunta": "¿Crees que garantizar la seguridad del barco debe estar por encima de mejorar su capacidad de combate?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Reparar los mástiles."
+      },
+      {
+        "id": "opcB",
+        "texto": "Reforzar los cañones."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.127",
+    "titulo": "La isla de los símbolos",
+    "texto": "La tripulación llega a una isla cubierta de vegetación. Entre los árboles aparecen piedras talladas con símbolos similares a los encontrados en los documentos templarios. Edward sospecha que esas marcas señalan el camino hacia una antigua construcción.",
+    "pregunta": "¿Piensas que investigar los símbolos antiguos puede revelar secretos que los Templarios todavía desconocen?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Seguir los símbolos tallados."
+      },
+      {
+        "id": "opcB",
+        "texto": "Seguir los restos de una expedición."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.128",
+    "titulo": "El puente derrumbado",
+    "texto": "Durante la exploración, Edward encuentra un puente de piedra destruido que conecta dos partes de la isla. Al otro lado se distingue una construcción cubierta por la vegetación. La tripulación necesita encontrar una forma de cruzar.",
+    "pregunta": "¿Consideras que resolver los obstáculos utilizando inteligencia y recursos disponibles es mejor que buscar otro camino?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar una cuerda y cruzar."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar un camino inferior."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.129",
+    "titulo": "La inscripción",
+    "texto": "Al llegar a la construcción, Edward descubre una enorme inscripción cubierta de símbolos. Algunos coinciden con los documentos recuperados del comandante templario, pero otros parecen pertenecer a una lengua desconocida. Para comprenderla, necesita utilizar una lente especial.",
+    "pregunta": "¿Consideras que utilizar conocimientos y objetos antiguos es fundamental para descubrir la verdad sobre los Precursores?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar la lente de cristal, si la tienes.",
+        "requiere": "Lente de cristal"
+      },
+      {
+        "id": "opcB",
+        "texto": "Si no tienes la lente, buscar a un investigador local."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.130",
+    "titulo": "El templo",
+    "texto": "Siguiendo las indicaciones de la inscripción, Edward descubre un enorme templo construido en el interior de la montaña. Su entrada está custodiada por dos figuras de piedra y presenta numerosos mecanismos. La tripulación sospecha que los Templarios también podrían conocer su ubicación.",
+    "pregunta": "¿Crees que afrontar directamente los obstáculos demuestra valentía o puede convertirse en una imprudencia?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Entrar por la puerta principal."
+      },
+      {
+        "id": "opcB",
+        "texto": "Encontrar una entrada secundaria."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.131",
+    "titulo": "El guardián de piedra",
+    "texto": "En el interior del templo, Edward encuentra una enorme figura de piedra que sostiene una espada. En su base hay varias inscripciones que parecen explicar su función. La estatua forma parte de un mecanismo que bloquea el acceso a las cámaras interiores.",
+    "pregunta": "¿Piensas que comprender la historia de un mecanismo es más importante que intentar activarlo sin conocer su funcionamiento?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Examinar las inscripciones de su base."
+      },
+      {
+        "id": "opcB",
+        "texto": "Activar el mecanismo que lo rodea."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.132",
+    "titulo": "El acertijo",
+    "texto": "Tras superar al guardián, Edward encuentra una puerta cubierta de símbolos. En el centro hay un acertijo que parece relacionar tres elementos: el sol, el mar y la oscuridad. La solución podría revelar cómo acceder a la siguiente cámara.",
+    "pregunta": "¿Consideras que reunir información antes de tomar decisiones facilita resolver problemas complejos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Resolverlo con los documentos obtenidos."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar las pistas en las paredes."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.133",
+    "titulo": "La cámara de los espejos",
+    "texto": "Edward entra en una habitación circular donde varios espejos antiguos reflejan la luz que entra por una abertura del techo. En el centro hay una puerta cerrada que parece reaccionar a la posición de los reflejos.",
+    "pregunta": "¿Piensas que utilizar la lógica y la observación es la mejor manera de superar los desafíos de los antiguos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Ajustar los espejos para abrir la puerta."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar un mecanismo manual alternativo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.134",
+    "titulo": "La puerta sellada",
+    "texto": "La siguiente cámara está protegida por una enorme puerta de piedra. En el centro aparece un símbolo similar al del amuleto de jade encontrado durante la expedición anterior. Edward sospecha que el objeto podría ser la llave para acceder al archivo antiguo.",
+    "pregunta": "¿Crees que conservar los objetos encontrados durante las expediciones anteriores puede marcar la diferencia entre avanzar o fracasar?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Usar el amuleto de jade, si lo tienes.",
+        "requiere": "Amuleto de jade"
+      },
+      {
+        "id": "opcB",
+        "texto": "Sin el amuleto, encontrar el mecanismo oculto bajo el suelo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.135",
+    "titulo": "El archivo antiguo",
+    "texto": "Edward entra en una enorme biblioteca subterránea. Las paredes están cubiertas de grabados y estanterías que contienen tablillas de piedra. Entre los objetos aparecen referencias a una civilización que existió mucho antes de la humanidad actual.",
+    "pregunta": "¿Piensas que conocer el pasado es indispensable para comprender los peligros del presente?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Investigar los documentos."
+      },
+      {
+        "id": "opcB",
+        "texto": "Recuperar los objetos de valor."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.136",
+    "titulo": "El nombre prohibido",
+    "texto": "Entre los documentos, Edward encuentra una inscripción que menciona a los Precursores, una civilización que habría desarrollado tecnologías extraordinarias. También descubre referencias a una organización que ha protegido sus secretos durante siglos: los Templarios.",
+    "pregunta": "¿Consideras que descubrir el origen de una tecnología es más importante que conocer quién pretende utilizarla?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscar referencias a los Precursores."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar información sobre los Templarios."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.137",
+    "titulo": "El explorador desaparecido",
+    "texto": "Mientras continúa investigando, Edward encuentra señales de que otro explorador llegó al templo antes que él. Hay marcas de lucha y herramientas abandonadas. La tripulación teme que el hombre haya sido capturado por los Templarios.",
+    "pregunta": "¿Piensas que Edward debe arriesgar la expedición para encontrar a una persona desaparecida?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscar sus huellas."
+      },
+      {
+        "id": "opcB",
+        "texto": "Continuar hacia la cámara principal."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.138",
+    "titulo": "La prisión",
+    "texto": "Edward llega a una antigua prisión subterránea donde encuentra a varios hombres encerrados. Entre ellos podría encontrarse el explorador desaparecido. Los prisioneros aseguran que los Templarios los capturaron para obligarlos a revelar la ubicación del Observatorio.",
+    "pregunta": "¿Crees que liberar a los prisioneros debe ser una prioridad, aunque algunos puedan convertirse en una amenaza para la expedición?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Liberar a los prisioneros."
+      },
+      {
+        "id": "opcB",
+        "texto": "Interrogarlos antes de liberarlos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.139",
+    "titulo": "La advertencia",
+    "texto": "Los prisioneros explican que el templo contiene mecanismos capaces de provocar derrumbamientos. También advierten que los Templarios han preparado trampas para impedir que alguien llegue al archivo principal. Edward debe decidir si modifica el recorrido.",
+    "pregunta": "¿Piensas que escuchar las advertencias de otras personas demuestra prudencia, incluso cuando no existen pruebas de que tengan razón?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Creer a los prisioneros y cambiar la ruta."
+      },
+      {
+        "id": "opcB",
+        "texto": "Continuar con el plan original."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.140",
+    "titulo": "El último fragmento",
+    "texto": "Al llegar a una cámara protegida por columnas, Edward descubre una pieza de piedra que contiene símbolos similares a los de los dos fragmentos anteriores. La inscripción indica que se trata del último fragmento necesario para reconstruir el mapa que conduce al Observatorio.",
+    "pregunta": "¿Consideras que recuperar una pieza histórica justifica retirarla de su lugar original?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Recuperar el fragmento del mapa."
+      },
+      {
+        "id": "opcB",
+        "texto": "Copiar sus símbolos y dejarlo en su lugar."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.141",
+    "titulo": "La reconstrucción",
+    "texto": "Con los documentos y fragmentos reunidos durante sus viajes, Edward comprende que finalmente puede reconstruir el mapa del Observatorio. Sin embargo, algunos símbolos están dañados y podrían provocar errores al interpretar las coordenadas.",
+    "pregunta": "¿Piensas que contar con toda la información antes de actuar es fundamental para evitar errores?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Unir los tres fragmentos, si los tienes",
+        "requiere": "Mapa completo"
+      },
+      {
+        "id": "opcB",
+        "texto": "Si falta alguno, pedir ayuda a un cartógrafo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.142",
+    "titulo": "La ruta definitiva",
+    "texto": "El mapa revela la ubicación de una isla escondida entre arrecifes y corrientes peligrosas. Según los documentos, el Observatorio se encuentra en su interior. Edward debe decidir cómo llegar hasta allí.",
+    "pregunta": "¿Cómo debería Edward utilizar las coordenadas para llegar hasta el Observatorio?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Seguir el mapa definitivo. Edward utiliza las coordenadas exactas y establece una ruta directa hacia la isla."
+      },
+      {
+        "id": "opcB",
+        "texto": "Seguir las coordenadas aproximadas. Edward decide navegar utilizando las referencias incompletas y asume el riesgo de desviarse de la ruta."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.143",
+    "titulo": "El barco templario",
+    "texto": "Durante la navegación, el vigía descubre un barco templario patrullando las aguas cercanas a la isla. Edward reconoce su insignia y comprende que los enemigos también están buscando el Observatorio. El Jackdaw debe evitar ser descubierto.",
+    "pregunta": "¿Piensas que la discreción puede ser más efectiva que la fuerza cuando se enfrenta a un enemigo superior?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Intentar infiltrarte."
+      },
+      {
+        "id": "opcB",
+        "texto": "Atacarlo directamente."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.144",
+    "titulo": "El capitán enemigo",
+    "texto": "Después del encuentro, Edward consigue acercarse al capitán del barco templario. El hombre parece conocer la ubicación del Observatorio y lleva consigo varios documentos que podrían revelar los planes de la Orden.",
+    "pregunta": "¿Consideras que obtener información de un enemigo es más valioso que derrotarlo definitivamente?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Capturarlo para interrogarlo."
+      },
+      {
+        "id": "opcB",
+        "texto": "Derrotarlo y recuperar sus documentos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.145",
+    "titulo": "La carta de navegación",
+    "texto": "Entre los documentos recuperados, Edward encuentra una carta náutica templaria. El documento contiene referencias a corrientes marítimas, arrecifes y accesos ocultos que podrían facilitar la llegada al Observatorio.",
+    "pregunta": "¿Piensas que guardar información importante para utilizarla en el momento adecuado es una decisión inteligente?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Guardarla."
+      },
+      {
+        "id": "opcB",
+        "texto": "Compartirla con los aliados."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.146",
+    "titulo": "La tripulación enemiga",
+    "texto": "Al registrar el barco templario, Edward encuentra a varios marineros encerrados en las bodegas. Los hombres aseguran que fueron obligados a trabajar para la Orden y que desconocían sus verdaderos objetivos.",
+    "pregunta": "¿Qué debería hacer Edward con los marineros encontrados en el barco templario?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Liberar a los marineros capturados."
+      },
+      {
+        "id": "opcB",
+        "texto": "Reclutarlos para tu barco."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.147",
+    "titulo": "La última isla",
+    "texto": "El Jackdaw llega finalmente a la isla señalada en la carta. Desde el barco, Edward observa una montaña cubierta de niebla y ruinas que parecen extenderse por toda la costa. La tripulación debe elegir el momento adecuado para desembarcar.",
+    "pregunta": "¿Piensas que actuar durante la noche ofrece una ventaja suficiente para compensar los peligros de la poca visibilidad?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Desembarcar de noche."
+      },
+      {
+        "id": "opcB",
+        "texto": "Desembarcar al amanecer."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.148",
+    "titulo": "La montaña",
+    "texto": "Una vez en tierra, Edward descubre que el Observatorio se encuentra en lo alto de una montaña. Hay dos posibles caminos: una ruta exterior empinada y un túnel natural entre las rocas que podría conducir directamente hacia las ruinas.",
+    "pregunta": "¿Crees que enfrentar directamente las dificultades puede ser una muestra de determinación, aunque implique mayores riesgos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Escalar por la ruta principal."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar un túnel entre las rocas."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.149",
+    "titulo": "El Observatorio exterior",
+    "texto": "Edward llega finalmente a una enorme estructura construida con materiales desconocidos. Sus paredes están cubiertas de símbolos antiguos y varias torres parecen funcionar como sistemas de vigilancia. La tripulación comprende que ha encontrado el lugar que los Templarios llevan años buscando.",
+    "pregunta": "¿Piensas que conocer las defensas de un lugar antes de entrar aumenta las posibilidades de completar una misión con éxito?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Investigar sus defensas."
+      },
+      {
+        "id": "opcB",
+        "texto": "Preparar una ofensiva."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 5.150",
+    "titulo": "La entrada definitiva",
+    "texto": "Frente a las puertas del Observatorio, Edward descubre que la entrada principal está protegida por un mecanismo antiguo. La carta de navegación templaria podría contener las indicaciones necesarias para localizar un acceso secreto. Sin embargo, si no conserva el documento, tendrá que encontrar otra forma de entrar.",
+    "pregunta": "¿Consideras que conservar documentos e información de expediciones anteriores puede ser decisivo para alcanzar un objetivo?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar la carta de navegación templaria",
+        "requiere": "Carta de navegacion"
+      },
+      {
+        "id": "opcB",
+        "texto": "Si no tienes la carta, utilizar el mapa y buscar una entrada secundaria."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.151",
+    "titulo": "El interior del Observatorio",
+    "texto": "Edward y sus compañeros atraviesan la entrada secreta del Observatorio. El interior está cubierto de símbolos antiguos y enormes mecanismos que parecen seguir funcionando a pesar de los siglos. Al fondo se escucha un extraño sonido que proviene de una cámara iluminada por una luz azulada.",
+    "pregunta": "¿Edward debería arriesgarse a explorar el Observatorio solo para proteger a sus compañeros?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Entrar solo para evitar poner en peligro a los aliados."
+      },
+      {
+        "id": "opcB",
+        "texto": "Entrar acompañado de la tripulación."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.152",
+    "titulo": "La sala de vigilancia",
+    "texto": "Al entrar encuentran una sala llena de mecanismos que parecen detectar cualquier movimiento. Edward observa que unas pequeñas luces se encienden cada vez que alguien cruza el corredor. Comprende que los Templarios podrían estar vigilando cada rincón del edificio.",
+    "pregunta": "¿Edward debería investigar cómo funcionan los mecanismos para evitar ser descubierto?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Desactivar los mecanismos de vigilancia."
+      },
+      {
+        "id": "opcB",
+        "texto": "Atravesar la sala rápidamente."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.153",
+    "titulo": "El archivo central",
+    "texto": "Edward descubre una enorme biblioteca subterránea. En sus estanterías hay documentos escritos en lenguas desconocidas, mapas de territorios lejanos y registros relacionados con civilizaciones antiguas. Algunos documentos contienen el símbolo del Corazón de Ébano.",
+    "pregunta": "¿Edward debería concentrarse en descubrir el origen y el funcionamiento del Corazón de Ébano?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscar los registros del Corazón."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar registros de antiguos experimentos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.154",
+    "titulo": "El prisionero",
+    "texto": "Mientras registra el archivo, Edward escucha unos golpes detrás de una puerta metálica. Al abrirla encuentra a un hombre encadenado que asegura haber trabajado para los Templarios. El prisionero afirma conocer el funcionamiento del artefacto y advierte que los Templarios están a punto de activar una de sus funciones más peligrosas.",
+    "pregunta": "¿Edward debería liberar al prisionero y confiar en su palabra?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Liberarlo."
+      },
+      {
+        "id": "opcB",
+        "texto": "Pedirle información antes de liberarlo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.155",
+    "titulo": "El funcionamiento",
+    "texto": "El prisionero explica que el Corazón de Ébano está conectado a una estructura mucho mayor. Mediante unos antiguos mecanismos, el artefacto puede transmitir información sobre personas que se encuentran a enormes distancias. Sin embargo, también advierte que los registros relacionados con su funcionamiento podrían permitir que cualquiera controlara el sistema.",
+    "pregunta": "¿Edward debería aprender los secretos del artefacto para comprender su peligro?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Aprender cómo funciona el artefacto."
+      },
+      {
+        "id": "opcB",
+        "texto": "Destruir los documentos relacionados."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.156",
+    "titulo": "El verdadero objetivo",
+    "texto": "Al continuar investigando, Edward encuentra un documento firmado por un alto comandante templario. En él se explica que la Orden pretende utilizar el Observatorio para conocer los secretos de los gobernantes, anticiparse a sus decisiones y controlar los territorios del Caribe sin necesidad de conquistar cada ciudad. Edward comprende que el Corazón de Ébano no es simplemente un tesoro, sino una herramienta capaz de cambiar el equilibrio de poder del mundo.",
+    "pregunta": "¿Edward debería arriesgarlo todo para impedir que los Templarios controlen el Caribe?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Impedirlo."
+      },
+      {
+        "id": "opcB",
+        "texto": "Utilizar sus conocimientos para negociar con ellos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.157",
+    "titulo": "La oferta",
+    "texto": "Un grupo de soldados aparece en el corredor y conduce a Edward ante el líder templario. Este hombre, vestido con elegantes ropas y acompañado por varios guardias, reconoce la inteligencia de Edward y le propone compartir el control del Observatorio. A cambio, Edward deberá entregar el Corazón de Ébano y ayudar a la Orden a mantener el control de los territorios del Caribe.",
+    "pregunta": "¿Edward debería aceptar temporalmente la alianza para obtener información desde dentro?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Aceptar una alianza provisional."
+      },
+      {
+        "id": "opcB",
+        "texto": "Rechazar la oferta."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.158",
+    "titulo": "El ataque",
+    "texto": "Antes de que el líder pueda responder, una explosión sacude el Observatorio. Los soldados templarios irrumpen en los pasillos y comienzan a atacar a todos los que se encuentran dentro. Edward comprende que alguien ha traicionado al comandante y que las diferentes facciones templarias están luchando por controlar el artefacto.",
+    "pregunta": "¿Edward debería proteger los conocimientos del Observatorio, que podrían cambiar el futuro?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Proteger el archivo."
+      },
+      {
+        "id": "opcB",
+        "texto": "Proteger a la tripulación."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.159",
+    "titulo": "El pasillo",
+    "texto": "Edward encuentra a varios miembros de su tripulación atrapados en un corredor. Los soldados enemigos se acercan desde ambos extremos y las salidas comienzan a quedar bloqueadas. Sus compañeros esperan sus órdenes mientras el combate se intensifica.",
+    "pregunta": "¿Edward debería abandonar su posición para poner a salvo a sus compañeros?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Guiar a los aliados hacia la salida."
+      },
+      {
+        "id": "opcB",
+        "texto": "Defender el acceso al archivo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.160",
+    "titulo": "La cámara de control",
+    "texto": "Después del enfrentamiento, Edward encuentra una enorme sala circular. En el centro hay una estructura mecánica conectada a varias columnas de piedra. El prisionero explica que se trata de la cámara de control, desde donde se puede activar o desactivar el Observatorio.",
+    "pregunta": "¿Edward debería investigar primero el mecanismo para comprender su funcionamiento?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Investigar el mecanismo principal."
+      },
+      {
+        "id": "opcB",
+        "texto": "Desactivar sus conexiones."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.161",
+    "titulo": "El símbolo del jade",
+    "texto": "En una de las paredes aparece un símbolo idéntico al grabado en el amuleto de jade que Edward encontró durante su expedición. El prisionero explica que los Precursores utilizaban esos objetos como llaves para activar determinados mecanismos del Observatorio.",
+    "pregunta": "¿Edward debería utilizar el amuleto de jade para descubrir los secretos del mecanismo?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar el amuleto de jade para activar un mecanismo.",
+        "requiere": "Amuleto de jade"
+      },
+      {
+        "id": "opcB",
+        "texto": "Sin él, utilizar la inscripción copiada anteriormente"
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.162",
+    "titulo": "La secuencia",
+    "texto": "El compartimento revela una serie de símbolos que deben introducirse en un orden determinado. Edward observa que algunos de ellos coinciden con las inscripciones encontradas en las ruinas de la primera isla.",
+    "pregunta": "¿Edward debería confiar en las pistas que ha descubierto durante su viaje?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Seguir la secuencia descubierta."
+      },
+      {
+        "id": "opcB",
+        "texto": "Introducir una secuencia alternativa."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.163",
+    "titulo": "La revelación",
+    "texto": "La cámara comienza a iluminarse y una enorme esfera aparece suspendida en el centro de la sala. Sobre sus paredes se proyectan imágenes de ciudades, barcos y personas de diferentes lugares del mundo. El prisionero explica que el Observatorio puede localizar individuos y mostrar información sobre sus movimientos y relaciones. Edward comprende que los Templarios podrían vigilar a cualquier persona sin importar dónde se encuentre.",
+    "pregunta": "¿Edward debería investigar las limitaciones del Observatorio para encontrar una manera de detenerlo?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Investigar los límites del sistema."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar información sobre los líderes mundiales."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.164",
+    "titulo": "El nombre de Edward",
+    "texto": "De repente, una de las proyecciones cambia y aparece el nombre de Edward Kenway. El sistema comienza a mostrar imágenes de su pasado, sus antiguos compañeros y algunos acontecimientos que él creía olvidados. Edward descubre que los Templarios han estado recopilando información sobre él desde mucho antes de que encontrara el primer fragmento del mapa.",
+    "pregunta": "¿Edward debería conocer todos los secretos que el Observatorio guarda sobre su pasado?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Investigar su pasado."
+      },
+      {
+        "id": "opcB",
+        "texto": "Cerrar el sistema."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.165",
+    "titulo": "La visión",
+    "texto": "Las imágenes muestran una red de estructuras similares al Observatorio repartidas por diferentes regiones del mundo. El prisionero explica que la cámara en la que se encuentran es solamente una parte de una red mucho más antigua, construida por los Precursores. Edward comprende que destruir una sola instalación podría no ser suficiente para detener el poder que los Templarios desean controlar.",
+    "pregunta": "¿Edward debería investigar el origen de toda la red para comprender su verdadero propósito?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscar el origen de la red."
+      },
+      {
+        "id": "opcB",
+        "texto": "Concentrarse en destruirla."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.166",
+    "titulo": "El comandante templario",
+    "texto": "Mientras Edward investiga, aparece el comandante que había dirigido las operaciones en Nassau. El hombre asegura que todavía es posible llegar a un acuerdo y explica que los Templarios no pretenden destruir el Caribe, sino imponer un orden que evite las guerras y los conflictos entre piratas. Edward desconfía de sus palabras, pues sabe que ese supuesto orden podría significar la pérdida de libertad de miles de personas.",
+    "pregunta": "¿Edward debería intentar convencer al comandante de abandonar sus ideales?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Intentar convencerlo de abandonar su misión."
+      },
+      {
+        "id": "opcB",
+        "texto": "Enfrentarlo para detenerlo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.167",
+    "titulo": "La batalla",
+    "texto": "El comandante se niega a retroceder y ordena a sus soldados atacar. Edward se prepara para luchar mientras sus aliados llegan a la cámara y se unen al enfrentamiento. La batalla se extiende por los corredores y varios soldados templarios intentan llegar hasta el Corazón de Ébano.",
+    "pregunta": "¿Edward debería permanecer junto a sus compañeros y luchar como parte de un equipo?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Luchar junto a los aliados."
+      },
+      {
+        "id": "opcB",
+        "texto": "Perseguir al comandante."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.168",
+    "titulo": "El documento final",
+    "texto": "Tras el enfrentamiento, Edward descubre que el comandante ha dejado caer un documento protegido por una cubierta metálica. En su interior hay información sobre el funcionamiento del Observatorio, sus conexiones y el verdadero propósito del Corazón de Ébano.",
+    "pregunta": "¿Edward debería conservar el documento para comprender el poder del Observatorio?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Recuperar el documento que explica el artefacto."
+      },
+      {
+        "id": "opcB",
+        "texto": "Destruir el documento para evitar que sea utilizado."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.169",
+    "titulo": "La cámara secreta",
+    "texto": "Al examinar la sala, Edward observa que detrás de una de las paredes hay un pequeño símbolo grabado. Al presionarlo, descubre que una sección del suelo se desplaza y revela un corredor que conduce a una cámara desconocida.",
+    "pregunta": "¿Edward debería explorar la cámara secreta para descubrir nuevos conocimientos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscar el acceso oculto."
+      },
+      {
+        "id": "opcB",
+        "texto": "Proteger la entrada principal."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.170",
+    "titulo": "La puerta de los guardianes",
+    "texto": "Al final del corredor aparece una enorme puerta de piedra decorada con figuras de antiguos guerreros. En el centro hay un espacio con la misma forma que el amuleto ceremonial encontrado durante la batalla. El prisionero explica que esa puerta conduce al altar donde se puede controlar el Corazón de Ébano.",
+    "pregunta": "¿Edward debería utilizar el amuleto ceremonial para abrir la puerta?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar el amuleto ceremonial para entrar al altar, lo coloca en la puerta y consigue abrirla sin dificultad.",
+        "requiere": "Amuleto ceremonial"
+      },
+      {
+        "id": "opcB",
+        "texto": "Si no tienes el amuleto, utilizar el mecanismo de apertura exterior."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.171",
+    "titulo": "El altar",
+    "texto": "Edward entra en una enorme cámara iluminada por una luz que parece proceder del propio Corazón de Ébano. En el centro se encuentra un altar rodeado de símbolos antiguos. El artefacto puede colocarse sobre él para establecer una conexión directa con el Observatorio.",
+    "pregunta": "¿Edward debería colocar el Corazón de Ébano en el altar para descubrir todo su potencial?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Colocar el Corazón de Ébano en el altar."
+      },
+      {
+        "id": "opcB",
+        "texto": "Mantenerlo fuera del mecanismo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.172",
+    "titulo": "La última advertencia",
+    "texto": "Cuando Edward se acerca al altar, una voz antigua comienza a escucharse por toda la cámara. El mensaje explica que el Observatorio fue creado para almacenar y transmitir conocimientos, pero advierte que utilizarlo para controlar a otros puede provocar consecuencias devastadoras. El mensaje termina con una advertencia: ningún hombre debería poseer el conocimiento absoluto sobre los demás.",
+    "pregunta": "¿Edward debería respetar las advertencias de los antiguos y comprender sus motivos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Escuchar el mensaje de los antiguos."
+      },
+      {
+        "id": "opcB",
+        "texto": "Ignorar el mensaje y continuar."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.173",
+    "titulo": "El sacrificio",
+    "texto": "El altar comienza a funcionar y una intensa descarga de energía recorre la cámara. El prisionero descubre que el mecanismo necesita absorber energía de todos los dispositivos conectados y que, si continúa activo demasiado tiempo, podría provocar un derrumbe que atraparía a cualquiera que permanezca en el interior.",
+    "pregunta": "¿Edward debería detener el mecanismo para proteger a quienes lo acompañan?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Detener el proceso."
+      },
+      {
+        "id": "opcB",
+        "texto": "Permitir que continúe."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.174",
+    "titulo": "El aliado herido",
+    "texto": "Durante el caos provocado por el mecanismo, uno de los aliados de Edward resulta herido por la caída de una estructura de piedra. Sus compañeros piden ayuda mientras la cámara comienza a llenarse de humo y polvo.",
+    "pregunta": "¿Edward debería detener su investigación para ayudar personalmente al aliado herido?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Ayudarlo y retrasar la operación."
+      },
+      {
+        "id": "opcB",
+        "texto": "Pedirle que permanezca atrás mientras continúas."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.175",
+    "titulo": "El regreso del enemigo",
+    "texto": "Cuando Edward consigue salir de la cámara, descubre que el comandante templario ha reunido a los soldados que todavía permanecen en el Observatorio. El enemigo propone una tregua temporal para evitar que el edificio termine destruido y que todos mueran en su interior.",
+    "pregunta": "¿Edward debería confiar en la propuesta de tregua del comandante?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Negociar una tregua."
+      },
+      {
+        "id": "opcB",
+        "texto": "Preparar una última defensa."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.176",
+    "titulo": "La propuesta final",
+    "texto": "El representante de la Hermandad de los Asesinos aparece en el Observatorio y explica que la Orden lleva mucho tiempo investigando el artefacto. Solicita que Edward comparta los conocimientos descubiertos para impedir que los Templarios vuelvan a utilizarlo.",
+    "pregunta": "¿Edward debería confiar en la Hermandad y compartir los descubrimientos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Compartir el conocimiento con la Hermandad."
+      },
+      {
+        "id": "opcB",
+        "texto": "Mantener el conocimiento en secreto."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.177",
+    "titulo": "La decisión de la tripulación",
+    "texto": "Los marineros comienzan a discutir sobre el futuro de la expedición. Algunos quieren abandonar el Observatorio, mientras que otros creen que todavía deben ayudar a Edward a terminar la investigación. La tensión aumenta y el capitán comprende que no puede exigirles que arriesguen sus vidas sin escuchar sus opiniones.",
+    "pregunta": "¿Edward debería respetar la libertad de cada miembro de su tripulación?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Permitir que cada marinero decida si continúa."
+      },
+      {
+        "id": "opcB",
+        "texto": "Exigir que todos permanezcan hasta el final."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.178",
+    "titulo": "El último mensaje",
+    "texto": "Antes de abandonar la cámara, Edward descubre un dispositivo de comunicación conectado a diferentes puntos del Caribe. Comprende que podría utilizarlo para avisar a sus aliados sobre lo sucedido en el Observatorio.",
+    "pregunta": "¿Edward debería advertir directamente a los habitantes de Nassau para protegerlos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Enviar una advertencia a Nassau."
+      },
+      {
+        "id": "opcB",
+        "texto": "Enviar información a los aliados."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.179",
+    "titulo": "El camino de regreso",
+    "texto": "El Observatorio comienza a mostrar señales de inestabilidad. Algunas paredes se agrietan y los mecanismos dejan de funcionar correctamente. Edward comprende que permanecer demasiado tiempo podría poner en peligro a todos los que todavía se encuentran dentro.",
+    "pregunta": "¿Edward debería priorizar la vida de todos los que se encuentran en el Observatorio?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Preparar una ruta para evacuar a todos."
+      },
+      {
+        "id": "opcB",
+        "texto": "Asegurar primero el Corazón."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 6.180",
+    "titulo": "El Observatorio despierta",
+    "texto": "Edward llega a la cámara principal y observa cómo el sistema vuelve a iluminarse. El Corazón de Ébano comienza a emitir una luz intensa y las paredes muestran imágenes de lugares que Edward nunca había visitado. El prisionero le explica que todavía existe la posibilidad de activar completamente el Observatorio. Edward comprende que está ante una decisión que podría cambiar el futuro del Caribe y que los Templarios no dejarán de perseguir el artefacto mientras siga existiendo.",
+    "pregunta": "¿Edward debería activar completamente el Observatorio para descubrir los secretos de los antiguos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Activar el sistema para obtener toda su información."
+      },
+      {
+        "id": "opcB",
+        "texto": "Mantener el sistema apagado."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.181",
+    "titulo": "El mensaje de emergencia",
+    "texto": "Después de abandonar el Observatorio, Edward recibe noticias de que una enorme flota templaria se dirige hacia Nassau. Los enemigos han descubierto que el Corazón de Ébano continúa fuera de su control y pretenden recuperarlo antes de que los piratas puedan organizar una defensa. Edward reúne a sus aliados y comprende que necesita actuar rápidamente para evitar que Nassau caiga en manos de los Templarios.",
+    "pregunta": "¿Edward debería reunir a todos sus aliados para preparar una defensa conjunta?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Advertir a todos los aliados."
+      },
+      {
+        "id": "opcB",
+        "texto": "Enviar un mensaje falso a los Templarios."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.182",
+    "titulo": "La flota enemiga",
+    "texto": "Desde la cubierta del Jackdaw, Edward observa una flota de barcos templarios acercándose al horizonte. Sus embarcaciones están mejor armadas y cuentan con numerosos soldados. Los capitanes aliados esperan las órdenes de Edward antes de comenzar el enfrentamiento.",
+    "pregunta": "¿Edward debería enfrentarse directamente a la flota templaria utilizando toda su fuerza?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Preparar los cañones."
+      },
+      {
+        "id": "opcB",
+        "texto": "Intentar rodear la flota."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.183",
+    "titulo": "El primer combate",
+    "texto": "La batalla comienza cuando los primeros barcos templarios abren fuego contra las embarcaciones piratas. El mar se llena de humo y los cañones retumban mientras el Jackdaw avanza entre los barcos enemigos. Edward debe decidir cómo dirigir el combate para evitar que la flota aliada sea destruida.",
+    "pregunta": "¿Edward debería proteger a los piratas que luchan a su lado?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Proteger los barcos aliados."
+      },
+      {
+        "id": "opcB",
+        "texto": "Atacar el barco insignia enemigo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.184",
+    "titulo": "El barco dañado",
+    "texto": "Durante el enfrentamiento, uno de los barcos aliados recibe varios impactos y comienza a hundirse. Sus marineros piden ayuda mientras parte de su carga queda flotando sobre el agua. Edward sabe que el tiempo es limitado y que no podrá recuperar todo.",
+    "pregunta": "¿Edward debería arriesgar su barco para salvar a los marineros enemigos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Rescatar a los marineros."
+      },
+      {
+        "id": "opcB",
+        "texto": "Recuperar los suministros militares."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.185",
+    "titulo": "El capitán aliado",
+    "texto": "Después del combate, un capitán pirata llamado Thomas Reed solicita reunirse con Edward. Reed asegura conocer una debilidad en las defensas templarias y propone una nueva estrategia para atacar sus posiciones. Sin embargo, algunos capitanes consideran que sus ideas son demasiado arriesgadas.",
+    "pregunta": "¿Edward debería confiar en la experiencia de otros capitanes y escuchar sus propuestas?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Escuchar su propuesta de ataque."
+      },
+      {
+        "id": "opcB",
+        "texto": "Tomar el mando de la flota."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.186",
+    "titulo": "El puerto bloqueado",
+    "texto": "Al acercarse a una importante base pirata, Edward descubre que los Templarios han bloqueado el puerto con varios barcos de guerra. Ninguna embarcación puede entrar o salir sin exponerse al fuego enemigo. Los aliados necesitan atravesar el bloqueo para conseguir provisiones y preparar el siguiente ataque.",
+    "pregunta": "¿Edward debería buscar una ruta secreta para evitar enfrentarse al enemigo?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscar una ruta alternativa."
+      },
+      {
+        "id": "opcB",
+        "texto": "Destruir el bloqueo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.187",
+    "titulo": "La isla del refugio",
+    "texto": "Después de atravesar el bloqueo, Edward llega a una pequeña isla que los piratas utilizaban antiguamente como refugio. Allí encuentra varios marineros heridos y familias que han escapado de los ataques templarios. Sin embargo, la isla también podría servir como una posición estratégica para preparar futuras operaciones.",
+    "pregunta": "¿Edward debería utilizar la isla para proteger a los supervivientes de la guerra?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Llevar allí a los heridos."
+      },
+      {
+        "id": "opcB",
+        "texto": "Utilizarla como base militar."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.188",
+    "titulo": "El escondite del Asesino",
+    "texto": "Mientras explora la isla, Edward descubre una entrada oculta entre las rocas. Al descender encuentra una antigua guarida de la Hermandad de los Asesinos. En su interior hay armas ceremoniales, documentos y símbolos que parecen indicar que aquel lugar fue utilizado por importantes miembros de la organización.",
+    "pregunta": "¿Edward debería recuperar la daga ceremonial para contar con un objeto importante de la Hermandad?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Explorarla."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar los documentos de sus antiguos habitantes."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.189",
+    "titulo": "El mensaje de la Hermandad",
+    "texto": "Al salir de la guarida, Edward encuentra un mensaje dejado por un representante de los Asesinos. En él se explica que la Hermandad está dispuesta a participar en la guerra, pero exige que Edward entregue parte de la información obtenida en el Observatorio. Algunos piratas desconfían de la organización y consideran que sus verdaderas intenciones podrían ser diferentes.",
+    "pregunta": "¿Edward debería aceptar la ayuda de la Hermandad para aumentar las posibilidades de victoria?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Aceptar la ayuda de los Asesinos."
+      },
+      {
+        "id": "opcB",
+        "texto": "Rechazar su intervención."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.190",
+    "titulo": "La recompensa",
+    "texto": "Tras varias victorias contra los Templarios, los piratas recuperan una importante cantidad de riquezas y mercancías. Los capitanes comienzan a discutir sobre cómo repartir el botín. Algunos quieren recibir una recompensa por sus esfuerzos, mientras que otros prefieren guardar los recursos para financiar futuras batallas.",
+    "pregunta": "¿Edward debería repartir las riquezas entre quienes han luchado a su lado?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Compartir el tesoro con los aliados."
+      },
+      {
+        "id": "opcB",
+        "texto": "Reservar las riquezas para financiar tu propia flota."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.191",
+    "titulo": "El ataque al puerto",
+    "texto": "Los exploradores informan de que una importante base templaria está preparando un nuevo ataque contra Nassau. Desde aquella instalación se organizan los movimientos de los barcos enemigos y se almacenan suministros militares. Edward comprende que debe actuar antes de que los Templarios consigan reunir suficientes fuerzas para conquistar el puerto.",
+    "pregunta": "¿Edward debería regresar a Nassau para proteger a sus habitantes?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Defender Nassau."
+      },
+      {
+        "id": "opcB",
+        "texto": "Atacar la base enemiga."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.192",
+    "titulo": "Los prisioneros",
+    "texto": "Durante el enfrentamiento contra la base enemiga, los piratas capturan a varios soldados templarios. Entre ellos se encuentra un oficial que podría conocer información sobre los siguientes movimientos de la Orden. Los capitanes aliados discuten sobre qué hacer con los prisioneros.",
+    "pregunta": "¿Edward debería liberar a los prisioneros por consideración hacia sus vidas?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Liberarlos."
+      },
+      {
+        "id": "opcB",
+        "texto": "Intercambiarlos por información."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.193",
+    "titulo": "El informante templario",
+    "texto": "Uno de los prisioneros solicita hablar con Edward en privado. El hombre asegura que ha trabajado como informante para los Templarios, pero que comenzó a cuestionar sus métodos después de presenciar los experimentos realizados con el Observatorio. Afirma conocer secretos sobre el comandante principal y ofrece colaborar con los piratas.",
+    "pregunta": "¿Edward debería escuchar personalmente la confesión del informante para descubrir los secretos de la Orden?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Escuchar su confesión."
+      },
+      {
+        "id": "opcB",
+        "texto": "Entregarlo a los Asesinos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.194",
+    "titulo": "El plan enemigo",
+    "texto": "Gracias a la información obtenida, Edward descubre que los Templarios preparan una operación para recuperar el Corazón de Ébano. Sus barcos transportan documentos, soldados y materiales hacia una fortaleza situada cerca del Observatorio. Edward debe decidir cómo debilitar sus operaciones antes del enfrentamiento definitivo.",
+    "pregunta": "¿Edward debería obtener información sobre los planes enemigos para adelantarse a sus movimientos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Interceptar los mensajes templarios."
+      },
+      {
+        "id": "opcB",
+        "texto": "Destruir sus barcos de abastecimiento."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.195",
+    "titulo": "La decisión del aliado",
+    "texto": "Después de varias semanas de enfrentamientos, Thomas Reed vuelve a reunirse con Edward. El capitán está cansado de la guerra y asegura que muchos marineros han perdido la vida. Considera que continuar luchando podría provocar la destrucción de todos los barcos piratas. Reed propone abandonar el conflicto y regresar a una vida tranquila.",
+    "pregunta": "¿Edward debería respetar el deseo de Reed de abandonar la guerra?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Permitirle retirarse."
+      },
+      {
+        "id": "opcB",
+        "texto": "Convencerlo de permanecer."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.196",
+    "titulo": "La última provisión",
+    "texto": "La tripulación del Jackdaw descubre que las provisiones comienzan a escasear. Los barcos aliados necesitan alimentos, agua y materiales para continuar navegando, pero el próximo enfrentamiento podría exigir todos los recursos disponibles. Edward debe tomar una decisión antes de partir hacia la última batalla.",
+    "pregunta": "¿Edward debería repartir las provisiones para cuidar a su tripulación?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Compartir los suministros con la tripulación."
+      },
+      {
+        "id": "opcB",
+        "texto": "Reservarlos para el enfrentamiento final."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.197",
+    "titulo": "El mapa naval",
+    "texto": "Antes de partir, Edward descubre que los Templarios han colocado varias patrullas alrededor de la zona donde se encuentra su fortaleza principal. La ruta habitual está vigilada y cualquier barco que intente atravesarla podría ser interceptado. Edward recuerda la carta de navegación templaria que consiguió durante su expedición.",
+    "pregunta": "¿Edward debería confiar en la carta de navegación templaria para encontrar una ruta secreta?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar la carta de navegación templaria.",
+        "requiere": "Carta de navegacion"
+      },
+      {
+        "id": "opcB",
+        "texto": "Sin ella, consultar a un navegante de Nassau."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.198",
+    "titulo": "El barco fantasma",
+    "texto": "Durante la travesía, la tripulación observa un barco abandonado que navega lentamente entre la niebla. No lleva ninguna bandera y parece haber sufrido importantes daños. Algunos marineros aseguran que podría tratarse de una embarcación relacionada con las antiguas expediciones templarias. Edward decide acercarse para descubrir qué ocurrió.",
+    "pregunta": "¿Edward debería investigar la historia del barco para descubrir posibles conexiones con los Templarios?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Investigar su origen."
+      },
+      {
+        "id": "opcB",
+        "texto": "Abordarlo para recuperar su carga."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.199",
+    "titulo": "El capitán desaparecido",
+    "texto": "Al registrar el barco, Edward descubre que su capitán desapareció durante la travesía. En el camarote encuentra señales de una lucha y varios objetos personales abandonados. No hay ningún cuerpo, pero una de las puertas parece haber sido cerrada desde el exterior.",
+    "pregunta": "¿Edward debería investigar los documentos del capitán para descubrir sus conexiones con los Templarios?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Buscar sus registros."
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar a su tripulación."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.200",
+    "titulo": "El último aliado",
+    "texto": "Después de investigar el barco, Edward consigue localizar al capitán desaparecido, quien había logrado escapar de los Templarios y esconderse durante varios días. El hombre explica que conoce la ubicación de la fortaleza donde se encuentra el líder enemigo. Sin embargo, no está dispuesto a participar en otra batalla sin conocer las intenciones de Edward.",
+    "pregunta": "¿Edward debería ofrecerle un lugar entre sus aliados para fortalecer la flota?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Reclutar al capitán para la batalla final."
+      },
+      {
+        "id": "opcB",
+        "texto": "Pedirle que revele la ubicación del enemigo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.201",
+    "titulo": "La cámara de documentos",
+    "texto": "La información obtenida permite a Edward localizar una instalación donde los Templarios almacenan sus documentos más importantes. Al infiltrarse en el edificio, descubre una cámara llena de mapas, cartas y registros relacionados con el Observatorio. Entre los documentos podría encontrarse información sobre los verdaderos planes del líder templario.",
+    "pregunta": "¿Edward debería conservar los documentos para descubrir los planes definitivos de la Orden?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Recuperar los planes de los Templarios."
+      },
+      {
+        "id": "opcB",
+        "texto": "Destruir los archivos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.202",
+    "titulo": "La identidad del líder",
+    "texto": "Entre los documentos recuperados aparece un registro que contiene información sobre el máximo responsable de las operaciones templarias en el Caribe. Edward descubre que se trata de un hombre que ha permanecido oculto durante años y que mantiene contactos con importantes comerciantes y gobernantes. Su identidad podría cambiar el rumbo de la guerra.",
+    "pregunta": "¿Edward debería revelar la identidad del líder para desenmascarar sus planes?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Descubrir su identidad."
+      },
+      {
+        "id": "opcB",
+        "texto": "Utilizar sus documentos para chantajearlo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.203",
+    "titulo": "El prisionero importante",
+    "texto": "Durante una operación contra los Templarios, Edward captura a uno de los principales colaboradores del líder. El prisionero asegura que conoce la ubicación de la fortaleza definitiva y que podría ayudar a terminar la guerra. Sin embargo, exige garantías de que no será ejecutado y que podrá abandonar el Caribe una vez terminada su colaboración.",
+    "pregunta": "¿Edward debería aprovechar la captura para obtener información sobre el líder templario?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Interrogarlo sobre el líder."
+      },
+      {
+        "id": "opcB",
+        "texto": "Liberarlo a cambio de una tregua."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 7.204",
+    "titulo": "La decisión de Edward",
+    "texto": "Después de meses de enfrentamientos, Edward reúne a los capitanes piratas y a los representantes de la Hermandad. Frente a ellos se encuentra el mapa de la fortaleza templaria, donde se prepara el enfrentamiento definitivo. Los aliados esperan que Edward decida qué camino deben seguir. El pirata observa el horizonte y recuerda todo lo que ha perdido desde que comenzó la búsqueda del mapa perdido. Comprende que esta guerra ya no se trata solamente de riquezas, sino del futuro de todos los habitantes del Caribe.",
+    "pregunta": "¿Edward debería luchar para liberar al Caribe y devolver la libertad a sus habitantes?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Luchar por la libertad del Caribe."
+      },
+      {
+        "id": "opcB",
+        "texto": "Luchar para convertirse en su gobernante."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.205",
+    "titulo": "El mensaje enterrado",
+    "texto": "Mientras Edward inspecciona los alrededores del Observatorio, encuentra una pequeña caja enterrada bajo unas piedras. En su interior hay un mensaje escrito por un antiguo guardián que advierte sobre una cámara secreta donde se encuentra información relacionada con el verdadero funcionamiento del Corazón de Ébano.",
+    "pregunta": "¿Debería Edward confiar en las palabras de un antiguo guardián para descubrir los secretos del Observatorio?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Desenterrar y leer cuidadosamente el mensaje"
+      },
+      {
+        "id": "opcB",
+        "texto": "Buscar a la persona que escribió el mensaje"
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.206",
+    "titulo": "La ruta secreta",
+    "texto": "El mensaje contiene indicaciones sobre un pasadizo oculto que conecta el Observatorio con una antigua cámara subterránea. La ruta parece peligrosa, pero podría conducir a Edward hasta una parte del complejo que los Templarios todavía desconocen.",
+    "pregunta": "¿Debería Edward arriesgarse por una ruta desconocida que podría revelar información importante?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Seguir las indicaciones del mensaje."
+      },
+      {
+        "id": "opcB",
+        "texto": "Seguir el camino que ya conoce."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.207",
+    "titulo": "El cofre antiguo",
+    "texto": "Al llegar a una pequeña sala, Edward descubre un cofre protegido por un mecanismo de cobre. El cofre contiene documentos pertenecientes a los primeros exploradores que encontraron el Observatorio. Su cerradura parece necesitar una llave especial.",
+    "pregunta": "¿Debería Edward utilizar los objetos recuperados durante sus aventuras para descubrir los secretos de los antiguos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar la llave de cobre, si la tienes.",
+        "requiere": "Llave de cobre"
+      },
+      {
+        "id": "opcB",
+        "texto": "Si no tienes la llave, pedir ayuda al explorador."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.208",
+    "titulo": "El documento antiguo",
+    "texto": "Edward descubre que los documentos explican cómo los antiguos construyeron el Observatorio y por qué decidieron ocultarlo. También encuentra referencias a una antigua disputa entre quienes querían utilizar su conocimiento y quienes deseaban mantenerlo fuera del alcance de la humanidad.",
+    "pregunta": "¿Debería Edward conocer completamente el pasado del artefacto antes de decidir qué hacer con él?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Leer el documento para conocer toda la historia."
+      },
+      {
+        "id": "opcB",
+        "texto": "Entregar el documento a los Asesinos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.209",
+    "titulo": "La verdad del artefacto",
+    "texto": "Después de estudiar los documentos, Edward comprende que el Corazón de Ébano no es solamente una herramienta para obtener información. También existe un mecanismo capaz de desconectarlo definitivamente. Sin embargo, hacerlo podría provocar la pérdida de conocimientos que jamás volverían a recuperarse.",
+    "pregunta": "¿Debería Edward renunciar a todo ese conocimiento para evitar que alguien lo utilice con malas intenciones?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Investigar cómo apagar el artefacto definitivamente."
+      },
+      {
+        "id": "opcB",
+        "texto": "Investigar cómo utilizar todo su poder."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.210",
+    "titulo": "La propuesta del líder",
+    "texto": "El líder templario consigue reunirse con Edward en una habitación cercana al Observatorio. Le ofrece riquezas, territorios y una posición de poder dentro de una nueva organización. A cambio, Edward deberá entregarles el Corazón de Ébano y ayudarles a controlar el conocimiento del Observatorio.",
+    "pregunta": "¿Debería Edward aceptar una alianza con los Templarios si eso le garantiza poder y riquezas para dominar el Caribe?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Aceptar la propuesta."
+      },
+      {
+        "id": "opcB",
+        "texto": "Rechazar la propuesta."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.211",
+    "titulo": "La última pista",
+    "texto": "Poco después, Edward recibe información de que uno de sus antiguos aliados ha desaparecido. Antes de marcharse, el hombre había investigado una sección del Observatorio y podría conocer una entrada secreta que permitiría acceder a una cámara todavía inexplorada.",
+    "pregunta": "¿Debería Edward confiar en los registros de sus compañeros para encontrar al desaparecido y descubrir su paradero?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar el diario de la tripulación",
+        "requiere": "Diario de la tripulación"
+      },
+      {
+        "id": "opcB",
+        "texto": "Si no tienes el diario, investigar los registros del campamento."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.212",
+    "titulo": "El rescate",
+    "texto": "Edward encuentra al aliado prisionero en un campamento templario. El hombre está herido y varios soldados vigilan el lugar. Al reconocer a Edward, le pide que no arriesgue a toda su tripulación para salvarlo.",
+    "pregunta": "¿Debería Edward arriesgar su propia seguridad para salvar a un compañero que ha demostrado su lealtad?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Rescatarlo y regresar juntos."
+      },
+      {
+        "id": "opcB",
+        "texto": "Pedirle que escape mientras distraes a los enemigos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.213",
+    "titulo": "El último mecanismo",
+    "texto": "Al regresar al Observatorio, Edward descubre un mecanismo que bloquea el acceso a una cámara inferior. En el centro hay una ranura con la forma de una antigua daga ceremonial. Las inscripciones indican que el mecanismo fue diseñado para abrirse únicamente mediante una herramienta utilizada por los guardianes.",
+    "pregunta": "¿Debería Edward utilizar un objeto antiguo de la Hermandad para abrir una cámara que podría contener información peligrosa?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar la daga ceremonial",
+        "requiere": "Daga ceremonial"
+      },
+      {
+        "id": "opcB",
+        "texto": "Si no tienes la daga, pedir ayuda al explorador de la tripulación."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.214",
+    "titulo": "La visión del futuro",
+    "texto": "Al abrirse la cámara, el Corazón de Ébano comienza a emitir una luz intensa. Edward descubre que el artefacto puede mostrar acontecimientos futuros mediante el análisis de información recopilada por el Observatorio. Las imágenes muestran ciudades, guerras y territorios que todavía no han sufrido los conflictos que podrían destruirlos.",
+    "pregunta": "¿Debería Edward utilizar ese conocimiento para anticiparse a los acontecimientos y descubrir qué futuro espera al Caribe?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Observar las posibilidades que muestra el artefacto."
+      },
+      {
+        "id": "opcB",
+        "texto": "Cerrar la conexión para evitar riesgos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.215",
+    "titulo": "El destino de Nassau",
+    "texto": "Entre las imágenes aparece Nassau, el hogar de numerosos piratas y comerciantes. Edward descubre que los Templarios planean controlar sus rutas comerciales y utilizar la información del Observatorio para dominar a sus habitantes.",
+    "pregunta": "¿Debería Edward aprovechar el conocimiento del Observatorio para impedir que los Templarios destruyan la independencia de los piratas?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar la información para proteger Nassau."
+      },
+      {
+        "id": "opcB",
+        "texto": "Utilizarla para controlar las rutas comerciales."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.216",
+    "titulo": "El destino de la Hermandad",
+    "texto": "Edward recibe un mensaje de la Hermandad de los Asesinos. Sus representantes solicitan que les entregue los documentos descubiertos para estudiar el funcionamiento del Observatorio y evitar que los Templarios vuelvan a utilizarlo.",
+    "pregunta": "¿Debería Edward confiar en los Asesinos y permitir que la Hermandad se encargue de proteger estos secretos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Entregarles el conocimiento descubierto."
+      },
+      {
+        "id": "opcB",
+        "texto": "Mantenerlo fuera de su alcance."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.217",
+    "titulo": "La traición final",
+    "texto": "Mientras la tripulación prepara el siguiente movimiento, Edward descubre que uno de sus hombres ha estado enviando información a los Templarios desde el comienzo de la expedición. El traidor asegura que fue obligado a colaborar porque los enemigos amenazaron con asesinar a su familia.",
+    "pregunta": "¿Debería Edward darle una segunda oportunidad a alguien que lo traicionó si sus conocimientos pueden ayudar a detener a los Templarios?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Perdonarlo y pedirle información."
+      },
+      {
+        "id": "opcB",
+        "texto": "Rechazarlo y proteger el artefacto."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.218",
+    "titulo": "La última batalla terrestre",
+    "texto": "Los Templarios descubren la ubicación de la cámara principal y envían soldados para recuperar el artefacto. Edward debe organizar una defensa junto a sus aliados. Tanto los piratas como los Asesinos están dispuestos a luchar, pero cada grupo tiene sus propios intereses.",
+    "pregunta": "¿Debería Edward confiar en sus antiguos compañeros y defender el Observatorio junto a quienes han compartido sus aventuras?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Luchar junto a los piratas."
+      },
+      {
+        "id": "opcB",
+        "texto": "Luchar junto a los Asesinos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.219",
+    "titulo": "La última confesión",
+    "texto": "Después de la batalla, Edward encuentra al traidor capturado por los supervivientes. El hombre solicita hablar con él antes de que se decida su destino. Afirma que conoce un secreto sobre el líder templario y que podría cambiar el resultado de la guerra.",
+    "pregunta": "¿Debería Edward conocer las razones que llevaron al hombre a traicionarlo antes de decidir si merece perdón?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Escuchar sus motivos."
+      },
+      {
+        "id": "opcB",
+        "texto": "Preguntarle por los planes templarios."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.220",
+    "titulo": "La cámara principal",
+    "texto": "Edward llega finalmente a la entrada de la cámara principal del Observatorio. Las enormes puertas de piedra están decoradas con símbolos antiguos y parecen conducir al centro del complejo. Sus aliados esperan sus órdenes, conscientes de que lo que encuentren podría cambiar el destino del Caribe.",
+    "pregunta": "¿Debería Edward compartir el peligro con quienes han permanecido a su lado durante toda la expedición?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Entrar con los aliados."
+      },
+      {
+        "id": "opcB",
+        "texto": "Entrar solo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.221",
+    "titulo": "El Corazón de Ébano",
+    "texto": "En el centro de la cámara aparece el Corazón de Ébano, rodeado por antiguos mecanismos y enormes columnas de piedra. El artefacto parece reaccionar ante la presencia de Edward, mostrando imágenes de diferentes lugares del mundo. Su poder es mucho mayor de lo que los Templarios habían explicado.",
+    "pregunta": "¿Debería Edward tomar el artefacto y asumir la responsabilidad de decidir quién puede utilizar su poder?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Recuperarlo."
+      },
+      {
+        "id": "opcB",
+        "texto": "Preparar su destrucción."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.222",
+    "titulo": "El mecanismo de seguridad",
+    "texto": "Al acercarse al artefacto, Edward descubre un sistema de seguridad que impide manipularlo sin conocer una secuencia especial. Los documentos del Observatorio podrían contener las instrucciones necesarias, aunque también existe la posibilidad de solicitar ayuda a los Asesinos o al antiguo prisionero.",
+    "pregunta": "¿Debería Edward confiar en los conocimientos recuperados durante su aventura para controlar el mecanismo sin depender de otras personas?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Utilizar el registro del Observatorio",
+        "requiere": "Registro del observatorio"
+      },
+      {
+        "id": "opcB",
+        "texto": "Si no tienes el registro, solicitar ayuda a los Asesinos o al antiguo prisionero."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.223",
+    "titulo": "La última oportunidad",
+    "texto": "Edward comprende que los Templarios están cada vez más cerca de descubrir la ubicación del Corazón de Ébano. Tiene la oportunidad de enviar el artefacto lejos del Caribe, ocultándolo en un lugar desconocido, o conservarlo bajo su protección para evitar que caiga en manos enemigas.",
+    "pregunta": "¿Debería Edward renunciar a su posesión?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Enviar el artefacto lejos del Caribe."
+      },
+      {
+        "id": "opcB",
+        "texto": "Mantenerlo bajo tu protección."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 8.224",
+    "titulo": "La decisión de la tripulación",
+    "texto": "Antes de abandonar el Observatorio, Edward reúne a todos los marineros del Jackdaw. Muchos están cansados de luchar y desean regresar a Nassau. Otros creen que deben permanecer junto a su capitán hasta terminar con la amenaza templaria. Edward sabe que sus decisiones han puesto en peligro a todos y que ha llegado el momento de decidir qué lugar ocupa la tripulación en su futuro.",
+    "pregunta": "¿Debería Edward respetar la libertad de sus hombres?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Permitir que cada marinero elija su destino."
+      },
+      {
+        "id": "opcB",
+        "texto": "Pedirles que permanezcan contigo. la tripulación que continua luchando a su lado."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 9.225",
+    "titulo": "La propuesta de paz",
+    "texto": "Un mensajero templario llega al Jackdaw con una propuesta de negociación. El líder enemigo ofrece detener los ataques contra Nassau si Edward acepta reunirse con él y discutir el futuro del Caribe.",
+    "pregunta": "¿Debería Edward intentar terminar con la guerra mediante el diálogo?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Negociar una tregua con los Templarios."
+      },
+      {
+        "id": "opcB",
+        "texto": "Exigir su rendición."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 9.226",
+    "titulo": "El acuerdo",
+    "texto": "Durante la reunión, los representantes templarios presentan sus condiciones. Están dispuestos a abandonar algunos territorios, pero exigen conservar parte de sus riquezas y propiedades. Edward debe decidir si acepta un acuerdo que beneficie a los habitantes o si aprovecha la situación para conseguir más recursos.",
+    "pregunta": "¿Debería Edward priorizar la seguridad de las personas que viven en el Caribe?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Aceptar condiciones que protejan a los habitantes."
+      },
+      {
+        "id": "opcB",
+        "texto": "Exigir territorios y recursos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 9.227",
+    "titulo": "La respuesta de los Asesinos",
+    "texto": "La Hermandad envía una carta a Edward. Sus representantes ofrecen enviar hombres y recursos para ayudar a terminar con los últimos grupos templarios. Sin embargo, también solicitan participar en las decisiones relacionadas con el Corazón de Ébano.",
+    "pregunta": "¿Debería Edward confiar en la Hermandad?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Aceptar su colaboración."
+      },
+      {
+        "id": "opcB",
+        "texto": "Rechazar su participación."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 9.228",
+    "titulo": "El guardián del Observatorio",
+    "texto": "Un antiguo guardián aparece en Nassau y solicita hablar con Edward. Le advierte que el Corazón de Ébano todavía conserva conexiones con otros sistemas antiguos y que cualquier intento de utilizarlo podría provocar consecuencias inesperadas.",
+    "pregunta": "¿Debería Edward prestar atención a alguien que conoce los secretos del artefacto?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Escuchar sus advertencias."
+      },
+      {
+        "id": "opcB",
+        "texto": "Ignorar sus advertencias."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 9.229",
+    "titulo": "El secreto de los antiguos",
+    "texto": "El guardián entrega a Edward una serie de documentos que explican el origen del Observatorio y la existencia de otras instalaciones repartidas por diferentes regiones del mundo. Según los escritos, el Corazón de Ébano forma parte de una red mucho más extensa.",
+    "pregunta": "¿Debería Edward continuar investigando?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Investigar su origen."
+      },
+      {
+        "id": "opcB",
+        "texto": "Dejar el pasado atrás."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 9.230",
+    "titulo": "El último registro",
+    "texto": "Edward encuentra un registro que contiene información sobre los experimentos realizados en el Observatorio. Algunos documentos revelan cómo utilizar el Corazón, mientras que otros describen los peligros de mantenerlo activo.",
+    "pregunta": "¿Debería Edward guardar el registro para impedir que sus conocimientos desaparezcan?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Conservarlo."
+      },
+      {
+        "id": "opcB",
+        "texto": "Destruirlo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 9.231",
+    "titulo": "La última defensa",
+    "texto": "Los exploradores informan que una flota templaria se aproxima a la región. Edward debe decidir cómo organizar sus fuerzas para proteger los últimos territorios aliados.",
+    "pregunta": "¿Debería Edward concentrar sus esfuerzos en defender el lugar que contiene los secretos del Corazón de Ébano?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Proteger el Observatorio."
+      },
+      {
+        "id": "opcB",
+        "texto": "Proteger la flota. salvas los barcos y a los hombres que han luchado junto a Edward."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 9.232",
+    "titulo": "La isla del destino",
+    "texto": "Después de recibir noticias de un nuevo movimiento templario, Edward descubre que debe tomar una decisión sobre el próximo destino de su tripulación. La isla del Observatorio continúa siendo un lugar estratégico, pero Nassau necesita ayuda para prepararse ante un posible ataque.",
+    "pregunta": "¿Debería Edward regresar al Observatorio",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Regresar a la isla del Observatorio."
+      },
+      {
+        "id": "opcB",
+        "texto": "Navegar hacia Nassau."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 9.233",
+    "titulo": "El último secreto",
+    "texto": "Al revisar los documentos recuperados, Edward encuentra información que podría revelar la ubicación de otras instalaciones antiguas. La Hermandad considera que esos conocimientos deben permanecer protegidos, mientras que algunos piratas quieren utilizarlos para descubrir nuevos tesoros.",
+    "pregunta": "¿Debería Edward mantener los conocimientos antiguos para impedir que desaparezcan y utilizarlos únicamente cuando sea necesario?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Conservar los documentos del Observatorio."
+      },
+      {
+        "id": "opcB",
+        "texto": "Destruirlos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 9.234",
+    "titulo": "La última decisión de confianza",
+    "texto": "Los representantes de la Hermandad llegan a Nassau y solicitan que Edward les entregue el Corazón de Ébano. Aseguran que lo mantendrán oculto y protegido, aunque no pueden garantizar que nunca vuelvan a utilizarlo.",
+    "pregunta": "¿Debería Edward confiar en la Hermandad?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Entregar el Corazón a los Asesinos. (pierdes el corazon)"
+      },
+      {
+        "id": "opcB",
+        "texto": "Conservarlo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 9.235",
+    "titulo": "El futuro del Caribe",
+    "texto": "Los principales capitanes piratas se reúnen en Nassau para discutir el futuro de sus territorios. Algunos proponen establecer una alianza en la que todos los capitanes tengan voz y voto. Otros creen que el Caribe necesita un líder capaz de imponer orden.",
+    "pregunta": "¿Debería Edward defender la independencia de los capitanes?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Promover una alianza entre piratas."
+      },
+      {
+        "id": "opcB",
+        "texto": "Convertirte en el líder de los territorios piratas."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 9.236",
+    "titulo": "El futuro de Edward",
+    "texto": "Después de tantos enfrentamientos, Edward comienza a reflexionar sobre su vida como pirata. Recuerda las pérdidas que ha sufrido, las riquezas que ha conseguido y las personas que han confiado en él. Por primera vez, considera abandonar la piratería y buscar una vida diferente.",
+    "pregunta": "¿Debería Edward dejar su oficio como pirata?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Abandonar la piratería."
+      },
+      {
+        "id": "opcB",
+        "texto": "Continuar navegando."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 9.237",
+    "titulo": "El último viaje de Nassau",
+    "texto": "Edward regresa al puerto y encuentra a numerosos habitantes intentando reconstruir sus hogares. La guerra ha dejado edificios destruidos, barcos hundidos y familias sin recursos. Al mismo tiempo, varios comerciantes ofrecen financiar una nueva flota pirata.",
+    "pregunta": "¿Debería Edward invertir sus riquezas en recuperar Nassau?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Ayudar a reconstruir el puerto."
+      },
+      {
+        "id": "opcB",
+        "texto": "Invertir en una nueva flota."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 9.238",
+    "titulo": "La última reunión con los Asesinos",
+    "texto": "Edward recibe una última invitación de la Hermandad. Sus representantes reconocen sus acciones y le ofrecen unirse oficialmente a ellos. Aseguran que podría contribuir a proteger la libertad de las personas y luchar contra quienes intenten controlar el mundo.",
+    "pregunta": "¿Debería Edward abandonar su independencia?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Aceptar formar parte de la Hermandad."
+      },
+      {
+        "id": "opcB",
+        "texto": "Mantener tu independencia."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 9.239",
+    "titulo": "El destino del Corazón",
+    "texto": "Antes de abandonar Nassau, Edward recibe una última visita del representante de los Asesinos. La Hermandad ha encontrado un lugar seguro donde podría ocultarse el Corazón de Ébano. Sin embargo, Edward todavía conserva documentos y herramientas que permitirían utilizarlo nuevamente.",
+    "pregunta": "¿Debería Edward confiar definitivamente en la Hermandad para proteger el artefacto?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Entregarlo para su custodia."
+      },
+      {
+        "id": "opcB",
+        "texto": "Mantenerlo escondido."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 10.240",
+    "titulo": "La última amenaza",
+    "texto": "Un grupo de antiguos soldados templarios llega a las costas de Nassau. Aunque su organización ha perdido gran parte de su influencia, todavía cuentan con hombres armados y recursos suficientes para atacar el puerto. Edward recibe noticias de que planean saquear las viviendas y recuperar las riquezas que perdieron durante la guerra.",
+    "pregunta": "¿Debería Edward enfrentarse a los enemigos para proteger a quienes no pueden defenderse por sí mismos?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Defender a los habitantes de Nassau."
+      },
+      {
+        "id": "opcB",
+        "texto": "Defender tus riquezas."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 10.241",
+    "titulo": "La última prueba de lealtad",
+    "texto": "Antes de enfrentarse a los últimos enemigos, Edward reúne a los marineros del Jackdaw. Algunos compañeros le recuerdan que siempre han confiado en él, mientras que otros consideran que ha tomado decisiones demasiado arriesgadas.",
+    "pregunta": "¿Debería Edward reconocer que sus compañeros y confiarles la última misión?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Confiar en tu tripulación."
+      },
+      {
+        "id": "opcB",
+        "texto": "Confiar únicamente en ti mismo."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 10.242",
+    "titulo": "La última recompensa",
+    "texto": "Después de la última victoria, Edward descubre un escondite templario que contiene una gran cantidad de monedas, joyas y objetos valiosos. La tripulación considera que todos merecen recibir una parte del botín por los sacrificios realizados.",
+    "pregunta": "¿Debería Edward recompensar la lealtad de sus compañeros?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Repartir las riquezas entre los marineros."
+      },
+      {
+        "id": "opcB",
+        "texto": "Guardar el tesoro."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 10.243",
+    "titulo": "El destino de los Templarios",
+    "texto": "Edward recibe noticias de que los últimos líderes templarios están abandonando el Caribe. Antes de marcharse, ofrecen revelar información sobre sus antiguas operaciones a cambio de que Edward no persiga a sus seguidores.",
+    "pregunta": "¿Debería Edward hacer públicos los planes templarios para que los habitantes del Caribe conozcan la verdad y puedan protegerse?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Revelar sus secretos."
+      },
+      {
+        "id": "opcB",
+        "texto": "Permitirles retirarse del Caribe."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 10.244",
+    "titulo": "La última decisión económica",
+    "texto": "Con la guerra prácticamente terminada, Edward dispone de suficientes riquezas para comenzar una nueva etapa. Los comerciantes de Nassau le ofrecen invertir en la reconstrucción del puerto, mientras que varios capitanes proponen financiar una nueva flota.",
+    "pregunta": "¿Debería Edward utilizar su fortuna para mejorar la vida de los habitantes?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Invertir en Nassau."
+      },
+      {
+        "id": "opcB",
+        "texto": "Invertir en tu flota."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 10.245",
+    "titulo": "La última decisión sobre el Observatorio",
+    "texto": "Edward regresa mentalmente a la isla donde descubrió los secretos de los antiguos. Sabe que el Observatorio podría convertirse en una fuente de conocimiento para las futuras generaciones, pero también representa un peligro si alguien consigue utilizarlo con fines egoístas.",
+    "pregunta": "¿Debería Edward conservar el Observatorio bajo vigilancia?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Mantenerlo protegido."
+      },
+      {
+        "id": "opcB",
+        "texto": "Destruir sus accesos."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 10.246",
+    "titulo": "El destino del artefacto",
+    "texto": "El Corazón de Ébano sigue siendo uno de los objetos más poderosos descubiertos por Edward. La Hermandad insiste en que debería permanecer bajo su protección, aunque Edward sabe que entregarlo significa renunciar al control sobre su destino.",
+    "pregunta": "¿Debería Edward confiar definitivamente en la Hermandad?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Entregar el Corazón a los Asesinos.",
+        "requiere": "Corazon de ebano"
+      },
+      {
+        "id": "opcB",
+        "texto": "Conservar el Corazón para protegerlo. Conservas el artefacto"
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 10.247",
+    "titulo": "El destino de la tripulación",
+    "texto": "Los marineros del Jackdaw se reúnen por última vez para hablar sobre su futuro. Algunos quieren continuar navegando con Edward, mientras que otros desean abandonar la vida pirata y regresar con sus familias.",
+    "pregunta": "¿Qué debería hacer Edward?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Permanecer con ellos."
+      },
+      {
+        "id": "opcB",
+        "texto": "Liberarlos para que cada uno elija su futuro."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 10.248",
+    "titulo": "El destino de Nassau",
+    "texto": "Los habitantes de Nassau solicitan a Edward que participe en la reconstrucción de la ciudad. Algunos comerciantes y capitanes consideran que debería convertirse en su protector, mientras que otros proponen nombrarlo gobernante para mantener el orden y controlar los territorios.",
+    "pregunta": "¿Debería Edward ayudar a Nassau?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Convertirte en su protector."
+      },
+      {
+        "id": "opcB",
+        "texto": "Convertirte en su gobernante."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 10.249",
+    "titulo": "La última elección",
+    "texto": "Edward se encuentra solo en la cubierta del Jackdaw mientras observa el mar Caribe. Recuerda sus primeros días como pirata, cuando soñaba con conseguir riquezas y convertirse en un hombre poderoso. Ahora comprende que sus decisiones han cambiado su vida y la de muchas personas.",
+    "pregunta": "¿Qué hacer ahora?",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Elegir la libertad por encima del poder."
+      },
+      {
+        "id": "opcB",
+        "texto": "Elegir el poder por encima de la libertad."
+      }
+    ]
+  },
+  {
+    "dialogo": "Decision 10.250",
+    "titulo": "La decisión final de Edward Kenway",
+    "texto": "Edward llega a una antigua plataforma situada frente al mar. El Corazón de Ébano permanece en sus manos y los representantes de las distintas facciones esperan su decisión. La Hermandad de los Asesinos quiere protegerlo, los Templarios desean recuperarlo y los piratas esperan que Edward utilice su poder para garantizar el futuro del Caribe. Después de tantos años de aventuras, pérdidas, traiciones y descubrimientos, Edward comprende que esta decisión determinará el legado que dejará en el mundo.",
+    "pregunta": "Ultima decisión:",
+    "opciones": [
+      {
+        "id": "opcA",
+        "texto": "Conservar el Corazón de Ébano para usar su poder",
+        "atributo": "reputacion"
+      },
+      {
+        "id": "opcB",
+        "texto": "Conservarlo y guardar su secreto.",
+        "atributo": "conocimiento"
+      },
+      {
+        "id": "opcC",
+        "texto": "Destruir el Corazon y unirse a la Hermandad de los Asesinos.",
+        "atributo": "humanidad"
+      },
+      {
+        "id": "opcD",
+        "texto": "Destruir el Observatorio",
+        "atributo": "lealtad"
+      }
+    ]
+  }
+]
