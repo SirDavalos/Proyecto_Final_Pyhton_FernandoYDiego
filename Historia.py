@@ -157,7 +157,7 @@ def ejecutar_historia(stdscr):
     stdscr.erase()
     if eleccion.id == "opcA":
         conocimiento += 1
-        mostrar_consecuencia(stdscr, eleccion,"Obtienes información sobre su tripulación\n\nTu conocimiento aumenta")
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes información sobre su tripulación\n\nTu conocimiento aumenta")
     else:
         reputacion += 1
         mostrar_consecuencia(stdscr, eleccion, "Elegiste investigar desde el agua\n\nTu reputacion aumenta")
