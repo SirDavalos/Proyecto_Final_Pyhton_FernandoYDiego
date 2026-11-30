@@ -27,15 +27,21 @@ class Opciones:
 
 #Diccionario para objetos
 objetos = {
+    "Caja": False,
     "Llave de cobre": False,
+    "Documento cifrado": False,
+    "Brujula": False,
     "Mapa fragmentado": False,
+    "Fragmentos del mapa": 0,
     "Brujula templaria": False,
     "Daga ceremonial": False,
     "Medallón pirata": False,
     "Pólvora especial": False,
     "Carta cifrada": False,
-    "Amuleto de jade": False,
     "Lente de cristal": False,
+    "Inscripcion antigua": False,
+    "Monedas y Joyas": False,
+    "Amuleto de jade": False,
     "Diario de la tripulación": False,
     "Amuleto ceremonial": False
 }
@@ -135,10 +141,10 @@ def ejecutar_historia(stdscr):
     stdscr.erase()
     if eleccion.id == "opcA":
         conocimiento += 1
-        mostrar_consecuencia(stdscr, eleccion, "Obtienes información sobre su tripulación\n\nConocimiento aumenta en 2")
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes información sobre su tripulación\n\nTu conocimiento aumenta")
     else:
         reputacion += 1
-        mostrar_consecuencia(stdscr, eleccion, "Elegiste investigar desde el agua\n\nReputación aumenta en 2")
+        mostrar_consecuencia(stdscr, eleccion, "Elegiste investigar desde el agua\n\nTu reputacion aumenta")
 
     #Cambiar de escena
     clave_escena = "Decision 1.2"
@@ -148,12 +154,170 @@ def ejecutar_historia(stdscr):
     #Mostrar la consecuencia
     if eleccion.id == "opcA":
         humanidad += 1
-        mostrar_consecuencia(stdscr, eleccion, "Elegiste curarlo y preguntarle qué sucedió\n\nHumanidad aumenta en 1")
+        mostrar_consecuencia(stdscr, eleccion, "Elegiste curarlo y preguntarle qué sucedió\n\nTu humanidad aumenta")
     else:
         reputacion += 1
-        mostrar_consecuencia(stdscr, eleccion, "Interrogarlo bajo presión\n\nReputación aumenta en 1")
+        mostrar_consecuencia(stdscr, eleccion, "Interrogarlo bajo presión\n\nTu reputacion aumenta")
 
-    #Aqui me salte hasta las decisiones 1.16 y 1.17, para probar los objetos
+    # Cambiar de escena
+    clave_escena = "Decision 1.3"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    # Mostrar la consecuencia
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes documentos comerciales\n\nTu conocimiento aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Conservas una caja sellada\n\nTu reputacion aumenta")
+        objetos["Caja"] = True
+
+    #Cambiar de escena
+    clave_escena = "Decision 1.4"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    #Mostrar la consecuencia
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Descubres una posible conexión templaria.\n\nTu conocimiento aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes monedas y reputación.\n\nTu reputacion aumenta")
+
+    #Cambiar de escena
+    clave_escena = "Decision 1.5"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    #Mostrar la consecuencia
+    if eleccion.id == "opcA":
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Un comerciante reconoce tu presencia.\n\nTu reputacion aumenta")
+    else:
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Descubres una habitación secreta.\n\nTu conocimiento aumenta")
+
+    clave_escena = "Decision 1.6"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    # Mostrar la consecuencia
+    if eleccion.id == "opcA":
+        humanidad += 1
+        mostrar_consecuencia(stdscr, eleccion, "El comerciante se convierte en contacto comercial.\n\nTu humanidad aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Descubres el nombre de un templario.\n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 1.7"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    # Mostrar la consecuencia
+    if eleccion.id == "opcA":
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes una pista de navegación.\n\nTu reputacion aumenta")
+    else:
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes una copia de sus anotaciones.\n\nTu conocimiento aumenta")
+
+    clave_escena = "Decision 1.8"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    # Mostrar la consecuencia
+    if eleccion.id == "opcA":
+        lealtad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes un aliado.\n\nTu lealtad aumenta")
+    else:
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, " Descubres una ruta marítima\n\nTu conocimiento aumenta")
+
+    clave_escena = "Decision 1.9"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    # Mostrar la consecuencia
+    if eleccion.id == "opcA":
+        lealtad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Lograste repeler a los atacantes.\n\nTu lealtad aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes una insignia desconocida\n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 1.10"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    # Mostrar la consecuencia
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes la insignia templaria.\n\nTu conocimiento aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes dinero\n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 1.11"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    # Mostrar la consecuencia
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Tu conocimiento aumenta")
+    else:
+        lealtad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes un contacto\n\nTu lealtad aumenta")
+
+    clave_escena = "Decision 1.12"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    # Mostrar la consecuencia
+    if eleccion.id == "opcA":
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes coordenadas parciales.\n\nTu reputacion aumenta")
+    else:
+        lealtad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes su confianza.\n\nTu lealtad aumenta")
+
+    clave_escena = "Decision 1.13"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    # Mostrar la consecuencia
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Encuentras una entrada oculta.\n\nTu conocimiento aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Encuentras un campamento abandonado.\n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 1.14"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    # Mostrar la consecuencia
+    if eleccion.id == "opcA":
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes una herramienta oxidada\n\nTu conocimiento aumenta")
+    else:
+        mostrar_consecuencia(stdscr, eleccion, "Descubres una referencia a una llave.\n\nTu conocimiento aumenta")
+
+    conocimiento += 1
+
+    clave_escena = "Decision 1.15"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    # Mostrar la consecuencia
+    if eleccion.id == "opcA":
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Logras localizar al ladron.\n\nTu reputacion aumenta")
+    else:
+        humanidad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Los habitantes te guian hacia el ladron.\n\nTu humanidad aumenta")
 
     clave_escena = "Decision 1.16"
 
@@ -164,23 +328,65 @@ def ejecutar_historia(stdscr):
 
     if eleccion.id == "opcA":
         humanidad += 1
-        mostrar_consecuencia(stdscr, eleccion, "Obtienes la llave de cobre\n\nHumanidad aumenta en 1")
-        objetos["Llave de cobre"] = True
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes la llave de cobre\n\nTu humanidad aumenta")
     else:
         reputacion += 1
-        mostrar_consecuencia(stdscr, eleccion, "NO Obtienes la llave de cobre\n\nReputación aumenta en 1")
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes la llave de cobre\n\nTu reputacion aumenta")
+
+    objetos["Llave de cobre"] = True
 
     clave_escena = "Decision 1.17"
 
-    #En el JSON, la opcion que necesita la llave lleva: "requiere": "Llave de cobre"
     eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
-
-    if eleccion is None:
-        return None
 
     if eleccion.id == "opcA":
         conocimiento += 1
-        mostrar_consecuencia(stdscr, eleccion, "Descubres una inscripción\n\nConocimiento aumenta en 1")
+        mostrar_consecuencia(stdscr, eleccion, "Descubres una inscripción\n\nTu conocimiento aumenta")
     else:
         reputacion += 1
-        mostrar_consecuencia(stdscr, eleccion, "Encuentras otra pista\n\nReputación aumenta en 1")
+        mostrar_consecuencia(stdscr, eleccion, "Encuentras otra pista\n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 1.18"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes información histórica.\n\nTu conocimiento aumenta")
+    else:
+        reputacion += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes una pieza antigua\n\nTu reputacion aumenta")
+
+    clave_escena = "Decision 1.19"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        lealtad += 1
+        mostrar_consecuencia(stdscr, eleccion, "El barco queda reparado.\n\nTu lealtad aumenta")
+    else:
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Pierdes la confianza de algunos marineros\n\nTu conocimiento aumenta")
+
+    clave_escena = "Decision 1.20"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        lealtad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes provisiones. \n\nTu lealtad aumenta")
+    else:
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes un contacto comercial.\n\nTu conocimiento aumenta")
+
+    clave_escena = "Decision 1.21"
+
+    eleccion = mostrar_escena(stdscr, clave_escena, dialogos, opciones)
+
+    if eleccion.id == "opcA":
+        lealtad += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes provisiones. \n\nTu lealtad aumenta")
+    else:
+        conocimiento += 1
+        mostrar_consecuencia(stdscr, eleccion, "Obtienes un contacto comercial.\n\nTu conocimiento aumenta")
+
