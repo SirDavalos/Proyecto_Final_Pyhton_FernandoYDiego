@@ -42,7 +42,6 @@ objetos = {
     "Carta cifrada": False,
     "Lente de cristal": False,
     "Inscripcion antigua": False,
-    "Monedas y Joyas": False,
     "Amuleto de jade": False,
     "Diario de la tripulación": False,
     "Carta de navegacion": False,
