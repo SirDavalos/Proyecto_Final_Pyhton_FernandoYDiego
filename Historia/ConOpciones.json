@@ -379,7 +379,7 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Abrir la caja con herramientas.",
+        "texto": "Si conservaste la caja, abrirla con herramientas.",
         "requiere": "Caja"
       },
       {
@@ -4023,19 +4023,19 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Destruir el Corazón de Ébano para que nadie pueda volver a utilizarlo."
+        "texto": "Conservar el Corazón de Ébano para usar su poder"
       },
       {
         "id": "opcB",
-        "texto": "Conservarlo y decidir quién podrá conocer su secreto."
+        "texto": "Conservarlo y guardar su secreto."
       },
       {
         "id": "opcC",
-        "texto": "Entregarlo a la Hermandad de los Asesinos."
+        "texto": "Destruir el Corazon y unirse a la Hermandad de los Asesinos."
       },
       {
         "id": "opcD",
-        "texto": "Entregarlo a los Templarios."
+        "texto": "Destruir el Observatorio"
       }
     ]
   }
