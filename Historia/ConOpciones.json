@@ -2285,7 +2285,7 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Seguir el mapa definitivo. Edward utiliza las coordenadas exactas y establece una ruta directa hacia la isla. +C => 143."
+        "texto": "Seguir el mapa definitivo. Edward utiliza las coordenadas exactas y establece una ruta directa hacia la isla."
       },
       {
         "id": "opcB",
