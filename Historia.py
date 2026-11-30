@@ -32,18 +32,21 @@ objetos = {
     "Documento cifrado": False,
     "Brujula": False,
     "Mapa fragmentado": False,
-    "Fragmentos del mapa": 0,
-    "Brujula templaria": False,
+    "Fragmento del mapa 1": False,
+    "Fragmento del mapa 2": False,
     "Daga ceremonial": False,
-    "Medallón pirata": False,
     "Pólvora especial": False,
     "Carta cifrada": False,
     "Lente de cristal": False,
     "Inscripcion antigua": False,
-    "Monedas y Joyas": False,
     "Amuleto de jade": False,
     "Diario de la tripulación": False,
-    "Amuleto ceremonial": False
+    "Carta de navegacion": False,
+    "Amuleto ceremonial": False,
+    "Daga ceremonial": False,
+    "Registro del observatorio": False,
+    "Corazon de ebano": False,
+    "Mapa completo": False
 }
 
 def conseguir_dialogo():

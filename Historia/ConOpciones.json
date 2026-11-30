@@ -379,7 +379,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Si conservaste la caja, abrirla con herramientas."
+        "texto": "Si conservaste la caja, abrirla con herramientas.",
+        "requiere": "Caja"
       },
       {
         "id": "opcB",
@@ -475,7 +476,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Usar la brújula templaria, si la tienes, para localizar el escondite.(Requiere brújula)"
+        "texto": "Usar la brújula templaria, si la tienes, para localizar el escondite.",
+        "requiere": "Brujula"
       },
       {
         "id": "opcB",
@@ -635,7 +637,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Entregar una copia a un aliado."
+        "texto": "Entregar una copia a un aliado.",
+        "requiere": "Mapa fragmentado"
       },
       {
         "id": "opcB",
@@ -827,7 +830,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Descifrarla, si lo tienes. (requiere documento cifrado)."
+        "texto": "Descifrarla, si lo tienes.",
+        "requiere": "Documento cifrado"
       },
       {
         "id": "opcB",
@@ -907,7 +911,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Utilizar la lente de cristal. (Requiere lente de cristal)."
+        "texto": "Utilizar la lente de cristal.",
+        "requiere": "Lente de cristal"
       },
       {
         "id": "opcB",
@@ -955,7 +960,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Utilizar pólvora especial (requiere polvora especial)."
+        "texto": "Utilizar pólvora especial.",
+        "requiere": "Pólvora especial"
       },
       {
         "id": "opcB",
@@ -975,7 +981,8 @@
       },
       {
         "id": "opcB",
-        "texto": "Utilizar la entrada que abriste con pólvora para acceder al templo.(requiere polvora especial)."
+        "texto": "Utilizar la entrada que abriste con pólvora para acceder al templo.",
+        "requiere": "Pólvora especial"
       }
     ]
   },
@@ -1019,7 +1026,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Resolver el mecanismo utilizando las inscripciones antiguas.(requieres inscripciones)"
+        "texto": "Resolver el mecanismo utilizando las inscripciones antiguas.)",
+        "requiere": "Inscripcion antigua"
       },
       {
         "id": "opcB",
@@ -1099,7 +1107,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Utilizar el amuleto de jade, si lo conserva, para desbloquear la puerta. (requiere amuleto de jade)"
+        "texto": "Utilizar el amuleto de jade, si lo conserva, para desbloquear la puerta.",
+        "requiere": "Amuleto de jade"
       },
       {
         "id": "opcB",
@@ -1195,7 +1204,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Utilizar el diario de la tripulación, para localizar una ruta segura.(requiere diario)"
+        "texto": "Utilizar el diario de la tripulación, para localizar una ruta segura",
+        "requiere": "Diario de la tripulación"
       },
       {
         "id": "opcB",
@@ -1291,7 +1301,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Unir los fragmentos que posee.(requiere dos fragmentos de mapa)"
+        "texto": "Unir los fragmentos que posee.",
+        "requiere": "Fragmento del mapa 2"
       },
       {
         "id": "opcB",
@@ -1307,7 +1318,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Seguir las coordenadas exactas (requiere dos fragmentos de mapa)"
+        "texto": "Seguir las coordenadas exactas",
+        "requiere": "Fragmento del mapa 2"
       },
       {
         "id": "opcB",
@@ -1675,7 +1687,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Utilizar la carta cifrada, si la conserva, para descifrar el mensaje.(requiere carta cifrada)"
+        "texto": "Utilizar la carta cifrada, si la conserva, para descifrar el mensaje.",
+        "requiere": "Carta cifrada"
       },
       {
         "id": "opcB",
@@ -1851,7 +1864,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Utilizar la llave de cobre, para abrir el cofre y recuperar su contenido.(requiere llave de cobre)"
+        "texto": "Utilizar la llave de cobre, para abrir el cofre y recuperar su contenido.",
+        "requiere": "Llave de cobre"
       },
       {
         "id": "opcB",
@@ -2059,7 +2073,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Utilizar la lente de cristal, si la tienes. (requiere lente de cristal)"
+        "texto": "Utilizar la lente de cristal, si la tienes.",
+        "requiere": "Lente de cristal"
       },
       {
         "id": "opcB",
@@ -2139,7 +2154,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Usar el amuleto de jade, si lo tienes. (requiere amuleto de jade)"
+        "texto": "Usar el amuleto de jade, si lo tienes.",
+        "requiere": "Amuleto de jade"
       },
       {
         "id": "opcB",
@@ -2251,7 +2267,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Unir los tres fragmentos, si los tienes (requieres los tres fragmentos del mapa)."
+        "texto": "Unir los tres fragmentos, si los tienes",
+        "requiere": "Mapa completo"
       },
       {
         "id": "opcB",
@@ -2395,7 +2412,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Utilizar la carta de navegación templaria (requiere carta de navegación)"
+        "texto": "Utilizar la carta de navegación templaria",
+        "requiere": "Carta de navegacion"
       },
       {
         "id": "opcB",
@@ -2571,7 +2589,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Utilizar el amuleto de jade para activar un mecanismo. (requiere amuleto de jade)"
+        "texto": "Utilizar el amuleto de jade para activar un mecanismo.",
+        "requiere": "Amuleto de jade"
       },
       {
         "id": "opcB",
@@ -2715,7 +2734,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Utilizar el amuleto ceremonial para entrar al altar, lo coloca en la puerta y consigue abrirla sin dificultad. (requiere amuleto ceremonial) +C => 171."
+        "texto": "Utilizar el amuleto ceremonial para entrar al altar, lo coloca en la puerta y consigue abrirla sin dificultad.",
+        "requiere": "Amuleto ceremonial"
       },
       {
         "id": "opcB",
@@ -3147,7 +3167,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Utilizar la carta de navegación templaria. (requiere carta de navegacion)"
+        "texto": "Utilizar la carta de navegación templaria.",
+        "requiere": "Carta de navegacion"
       },
       {
         "id": "opcB",
@@ -3307,7 +3328,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Utilizar la llave de cobre, si la tienes. (requiere llave de cobre)"
+        "texto": "Utilizar la llave de cobre, si la tienes.",
+        "requiere": "Llave de cobre"
       },
       {
         "id": "opcB",
@@ -3371,7 +3393,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Utilizar el diario de la tripulación(requieres diario de la tripulacion)."
+        "texto": "Utilizar el diario de la tripulación",
+        "requiere": "Diario de la tripulación"
       },
       {
         "id": "opcB",
@@ -3403,7 +3426,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Utilizar la daga ceremonial (requieres daga ceremonial)"
+        "texto": "Utilizar la daga ceremonial",
+        "requiere": "Daga ceremonial"
       },
       {
         "id": "opcB",
@@ -3547,7 +3571,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Utilizar el registro del Observatorio (requiere registro observatorio)"
+        "texto": "Utilizar el registro del Observatorio",
+        "requiere": "Registro del observatorio"
       },
       {
         "id": "opcB",
@@ -3931,7 +3956,8 @@
     "opciones": [
       {
         "id": "opcA",
-        "texto": "Entregar el Corazón a los Asesinos. (requiere tener aun el corazon)"
+        "texto": "Entregar el Corazón a los Asesinos.",
+        "requiere": "Corazon de ebano"
       },
       {
         "id": "opcB",
